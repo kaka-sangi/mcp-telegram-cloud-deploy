@@ -81,8 +81,8 @@ function Sidebar({
       {!collapsed && <div className="fixed inset-0 z-40 bg-black/50 lg:hidden" onClick={onClose} />}
       <aside
         className={[
-          "fixed left-0 top-0 z-50 flex h-full flex-col border-r",
-          "bg-[var(--dash-bg-alt,#0B1020)] border-[var(--dash-border,rgba(148,163,184,0.20))]",
+          "fixed left-0 top-0 z-50 flex h-full flex-col border-r dash-sidebar",
+          "border-[var(--dash-border,rgba(148,163,184,0.20))]",
           "transition-transform duration-200 ease-in-out",
           collapsed ? "-translate-x-full" : "translate-x-0",
           "lg:relative lg:translate-x-0 lg:w-64",
