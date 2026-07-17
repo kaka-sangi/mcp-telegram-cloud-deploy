@@ -1,18 +1,3 @@
-import {
-  AlertDialog,
-  Banner,
-  Button,
-  Card,
-  EmptyState,
-  Heading,
-  IconButton,
-  pixel,
-  proportional,
-  Spinner,
-  Table,
-  Text,
-  Timestamp,
-} from "@astryxdesign/core";
 import { KeyRound, Link2, Lock, LogOut, ShieldCheck, Trash2 } from "lucide-react";
 import React, { useCallback, useEffect, useState } from "react";
 import {
@@ -23,61 +8,37 @@ import {
   revokeToken,
 } from "../../dashboard/api-client";
 
-/**
- * Row type for Astryx Table — needs index signature for
- * `Table<T extends Record<string, unknown>>`.
- */
-interface TokenRow extends Record<string, unknown> {
-  id: string;
-  clientId: string;
-  clientName: string;
-  expiresAt: number;
-}
-
 export function AccessView({ session }: { session: DashboardSession }) {
-  /* ── CSRF self-diagnostic state ─────────────────────────────── */
   const [browserOrigin, setBrowserOrigin] = useState<string | null>(null);
   const [originMatch, setOriginMatch] = useState<boolean | null>(null);
-
-  /* ── Token list state ───────────────────────────────────────── */
   const [tokens, setTokens] = useState<AccessTokenInfo[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-
-  /* ── Single-revoke confirmation ─────────────────────────────── */
   const [revokeTargetId, setRevokeTargetId] = useState<string | null>(null);
   const [revoking, setRevoking] = useState(false);
-
-  /* ── "Sign out everywhere" confirmation ──────────────────────── */
   const [revokeAllOpen, setRevokeAllOpen] = useState(false);
   const [revokingAll, setRevokingAll] = useState(false);
-
-  /* ── Success / info banner ──────────────────────────────────── */
   const [successMsg, setSuccessMsg] = useState<string | null>(null);
 
-  /* ── Derive the selected token from id for the AlertDialog ──── */
   const selectedToken = revokeTargetId ? tokens.find((t) => t.id === revokeTargetId) : null;
 
-  /* ═══════════════════════════════════════════════════════════════
-     EFFECTS
-     ═══════════════════════════════════════════════════════════════ */
-
-  /* CSRF diagnostic: compare browser origin vs configured ISSUER. */
+  /* CSRF diagnostic */
   useEffect(() => {
     const origin = window.location.origin;
     setBrowserOrigin(origin);
-    setOriginMatch(origin === session.issuerOrigin);
+    if (session.issuerOrigin) {
+      setOriginMatch(origin.startsWith(session.issuerOrigin));
+    }
   }, [session.issuerOrigin]);
 
-  /* Load live OAuth token list on mount. */
   const loadTokens = useCallback(async () => {
+    setLoading(true);
+    setError(null);
     try {
-      setLoading(true);
-      setError(null);
       const data = await getAccess();
       setTokens(data.tokens);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to load access tokens");
+    } catch (e) {
+      setError((e as Error).message);
     } finally {
       setLoading(false);
     }
@@ -87,22 +48,18 @@ export function AccessView({ session }: { session: DashboardSession }) {
     void loadTokens();
   }, [loadTokens]);
 
-  /* ═══════════════════════════════════════════════════════════════
-     HANDLERS
-     ═══════════════════════════════════════════════════════════════ */
-
   const handleRevokeConfirm = async () => {
     if (!revokeTargetId) return;
     setRevoking(true);
     try {
-      const remaining = await revokeToken(revokeTargetId);
-      setTokens(remaining);
-      setRevokeTargetId(null);
-      setSuccessMsg("Token revoked successfully.");
-    } catch {
-      setError("Failed to revoke token.");
+      const list = await revokeToken(revokeTargetId);
+      setTokens(list);
+      setSuccessMsg("Token revoked.");
+    } catch (e) {
+      setError((e as Error).message);
     } finally {
       setRevoking(false);
+      setRevokeTargetId(null);
     }
   };
 
@@ -111,251 +68,257 @@ export function AccessView({ session }: { session: DashboardSession }) {
     try {
       const result = await revokeAllTokens();
       setTokens(result.tokens);
-      setRevokeAllOpen(false);
-      setSuccessMsg(`Signed out everywhere: ${result.revoked} token${result.revoked === 1 ? "" : "s"} revoked.`);
-    } catch {
-      setError("Failed to revoke all tokens.");
+      setSuccessMsg(`All ${result.revoked} token(s) revoked.`);
+    } catch (e) {
+      setError((e as Error).message);
     } finally {
       setRevokingAll(false);
+      setRevokeAllOpen(false);
     }
   };
 
-  /* Map tokens to Astryx Table rows. */
-  const tokenRows: TokenRow[] = tokens.map((t) => ({ ...t }));
-
-  /* ═══════════════════════════════════════════════════════════════
-     RENDER
-     ═══════════════════════════════════════════════════════════════ */
+  if (loading) {
+    return (
+      <div className="space-y-4">
+        {[1, 2, 3].map((i) => (
+          <div key={i} className="dash-card dash-loading-pulse">
+            <div className="h-5 bg-[var(--dash-surface-2,#1e293b)] rounded w-2/3 mb-3" />
+            <div className="h-3 bg-[var(--dash-surface-2,#1e293b)] rounded w-1/3" />
+          </div>
+        ))}
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6">
-      {/* ── Page header ────────────────────────────────────────── */}
+      {/* Header */}
       <div>
-        <Heading level={1}>Access management</Heading>
-        <Text type="supporting">How this browser and MCP clients authenticate</Text>
+        <h1 className="text-xl font-semibold text-[var(--dash-text,#f8fafc)]">Access Management</h1>
+        <p className="text-sm text-[var(--dash-text-muted,#64748b)] mt-1">OAuth tokens &amp; connected MCP clients</p>
       </div>
 
-      {/* ── CSRF self-diagnostic banner ────────────────────────── */}
-      {browserOrigin !== null && originMatch !== null && (
-        <Banner
-          status={originMatch ? "success" : "error"}
-          title={
-            originMatch
-              ? "CSRF check: origin matches — saves will work"
-              : "CSRF check: origin mismatch — saves will fail"
-          }
-          description={
-            originMatch
-              ? `Browser origin matches the server's ISSUER (${browserOrigin}). All mutating requests are properly scoped.`
-              : `Your browser is at ${browserOrigin} but the server's ISSUER is configured as ${session.issuerOrigin ?? "(not set)"}. This causes "forbidden" errors on every Save. Ask the operator to set ISSUER to exactly ${browserOrigin}.`
-          }
-          isDismissable
-          container="card"
-        />
-      )}
+      <div className="dash-separator-strong" />
 
-      {/* ── Success banner (post-revoke) ──────────────────────── */}
+      {/* Success / Error */}
       {successMsg && (
-        <Banner
-          status="success"
-          title={successMsg}
-          isDismissable
-          onDismiss={() => setSuccessMsg(null)}
-          container="card"
-        />
+        <div className="bg-[var(--dash-accent-soft,rgba(34,197,94,0.12))] border border-[var(--dash-success,#22c55e)]/30 text-[var(--dash-success,#22c55e)] px-4 py-2.5 rounded-lg text-sm flex items-center gap-2">
+          <span>✓</span> {successMsg}
+          <button
+            className="ml-auto text-[var(--dash-text-muted,#64748b)] hover:text-[var(--dash-text,#f8fafc)]"
+            onClick={() => setSuccessMsg(null)}
+          >
+            ×
+          </button>
+        </div>
+      )}
+      {error && (
+        <div className="bg-[var(--dash-danger-soft,rgba(244,63,94,0.12))] border border-[var(--dash-danger,#f43f5e)]/30 text-[var(--dash-danger,#f43f5e)] px-4 py-2.5 rounded-lg text-sm">
+          {error}
+        </div>
       )}
 
-      {/* ── OAuth token management card ────────────────────────── */}
-      <Card variant="default" padding={0}>
-        <div className="flex items-center justify-between px-4 pb-2 pt-4">
-          <div>
-            <Heading level={2}>OAuth tokens</Heading>
-            <Text type="supporting">Active bearer tokens used by MCP clients to authenticate</Text>
+      {/* CSRF Diagnostic */}
+      {browserOrigin && originMatch === false && (
+        <div className="bg-[var(--dash-warning-soft,rgba(245,158,11,0.12))] border border-[var(--dash-warning,#f59e0b)]/30 text-[var(--dash-warning,#f59e0b)] px-4 py-3 rounded-lg text-sm">
+          <div className="font-medium mb-1">⚠ CSRF Warning</div>
+          <div className="text-xs">
+            Browser origin{" "}
+            <code className="dash-mono font-mono bg-[var(--dash-surface-2,#1e293b)] px-1 py-0.5 rounded">
+              {browserOrigin}
+            </code>{" "}
+            does not match the configured issuer origin. You may be behind a reverse proxy without proper host headers.
           </div>
-          {tokens.length > 0 && (
-            <Button
-              label="Sign out everywhere"
-              variant="destructive"
-              icon={<LogOut size={16} />}
-              onClick={() => setRevokeAllOpen(true)}
-            />
-          )}
         </div>
+      )}
 
-        {loading ? (
-          <div className="flex items-center justify-center py-12">
-            <Spinner size="lg" label="Loading tokens..." />
+      {/* Revoke All button */}
+      <div className="flex items-center justify-between">
+        <div className="flex items-center gap-2 text-sm text-[var(--dash-text-muted,#64748b)]">
+          <KeyRound size={14} />
+          {tokens.length} active token{tokens.length !== 1 ? "s" : ""}
+        </div>
+        {tokens.length > 0 && (
+          <button className="dash-btn-danger" onClick={() => setRevokeAllOpen(true)}>
+            <LogOut size={14} />
+            <span className="ml-1.5 text-xs">Revoke All</span>
+          </button>
+        )}
+      </div>
+
+      {/* Token list */}
+      {tokens.length === 0 ? (
+        <div className="dash-empty">
+          <div className="dash-empty-icon">
+            <Lock size={36} />
           </div>
-        ) : error ? (
-          <div className="px-4 pb-4">
-            <Banner
-              status="error"
-              title="Failed to load tokens"
-              description={error}
-              isDismissable
-              endContent={<Button label="Retry" variant="ghost" onClick={() => void loadTokens()} />}
-            />
-          </div>
-        ) : tokens.length === 0 ? (
-          <div className="px-4 pb-4">
-            <EmptyState
-              title="No active tokens"
-              description="No OAuth tokens have been issued yet. Tokens appear here when MCP clients authenticate via OAuth."
-              icon={<KeyRound size={32} />}
-              isCompact
-            />
-          </div>
-        ) : (
-          <Table<TokenRow>
-            data={tokenRows}
-            columns={[
-              {
-                key: "clientName",
-                header: "Client",
-                width: proportional(3),
-                renderCell: (row) => (
-                  <div className="flex flex-col">
-                    <Text weight="semibold">{row.clientName || row.clientId}</Text>
-                    {row.clientName && row.clientId && (
-                      <Text type="supporting" size="sm">
-                        {row.clientId}
-                      </Text>
+          <div className="dash-empty-text">No OAuth tokens yet. Connect an MCP client to create one.</div>
+        </div>
+      ) : (
+        <div className="flex flex-col">
+          {tokens.map((t, i) => (
+            <React.Fragment key={t.id}>
+              <div className="dash-card">
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-2">
+                      <ShieldCheck size={14} className="text-[var(--dash-accent,#22c55e)]" />
+                      <span className="font-medium text-sm text-[var(--dash-text,#f8fafc)]">
+                        {t.clientName || "Unknown Client"}
+                      </span>
+                    </div>
+                    <div className="mt-1 text-xs text-[var(--dash-text-muted,#64748b)] dash-mono font-mono">
+                      {t.clientId}
+                    </div>
+                    {t.expiresAt > 0 && (
+                      <div className="mt-0.5 text-xs text-[var(--dash-text-muted,#64748b)]">
+                        Expires: {new Date(t.expiresAt * 1000).toLocaleDateString()}
+                      </div>
                     )}
                   </div>
-                ),
-              },
-              {
-                key: "expiresAt",
-                header: "Expires",
-                width: proportional(2),
-                renderCell: (row) => <Timestamp value={row.expiresAt} format="date_time" isTimezoneShown />,
-              },
-              {
-                key: "actions",
-                header: "",
-                width: pixel(64),
-                renderCell: (row) => (
-                  <IconButton
-                    icon={<Trash2 size={14} />}
-                    label={`Revoke ${row.clientName || row.clientId}`}
-                    variant="ghost"
-                    onClick={() => setRevokeTargetId(row.id)}
-                  />
-                ),
-              },
-            ]}
-            density="compact"
-            dividers="rows"
-            hasHover
-          />
-        )}
-      </Card>
+                  <button
+                    className="dash-btn-ghost text-xs text-[var(--dash-danger,#f43f5e)] hover:bg-[var(--dash-danger-soft,rgba(244,63,94,0.12))] flex items-center gap-1"
+                    onClick={() => setRevokeTargetId(t.id)}
+                  >
+                    <Trash2 size={12} />
+                    Revoke
+                  </button>
+                </div>
+              </div>
+              {i < tokens.length - 1 && <div className="dash-separator" />}
+            </React.Fragment>
+          ))}
+        </div>
+      )}
 
       {/* ── Information cards grid ─────────────────────────────── */}
       <div className="grid gap-4 lg:grid-cols-2">
         {/* Browser session card */}
-        <Card variant="default" padding={4}>
+        <div className="dash-card">
           <div className="mb-3 flex items-center gap-2">
-            <Lock size={18} className="text-accent" />
-            <Heading level={3}>Browser session</Heading>
+            <Lock size={18} className="text-[var(--dash-text-muted,#94A3B8)]" />
+            <h2 className="text-sm font-semibold text-[var(--dash-text,#f8fafc)]">Browser session</h2>
           </div>
-          <Text type="body" as="p" color="secondary">
-            Dashboard routes under <code className="dash-mono text-text">/my/*</code> require the{" "}
-            <code className="dash-mono text-text">tg_user</code> cookie set after QR/OAuth login, plus a matching saved
-            Telegram session on this server.
-          </Text>
+          <p className="text-sm text-[var(--dash-text-muted,#64748b)]">
+            Dashboard routes under <code className="dash-mono text-[var(--dash-text,#f8fafc)]">/my/*</code> require the{" "}
+            <code className="dash-mono text-[var(--dash-text,#f8fafc)]">tg_user</code> cookie set after QR/OAuth login,
+            plus a matching saved Telegram session on this server.
+          </p>
           {session.username && (
-            <div className="mt-3">
-              <Text type="body" as="p">
-                Signed in as{" "}
-                <Text weight="semibold" color="primary">
-                  @{session.username}
-                </Text>
-              </Text>
+            <div className="mt-3 text-sm text-[var(--dash-text-muted,#64748b)]">
+              Signed in as <span className="font-semibold text-[var(--dash-text,#f8fafc)]">@{session.username}</span>
             </div>
           )}
           <a className="dash-btn dash-btn-ghost mt-4 inline-flex" href="/login">
             Re-login / QR
           </a>
-        </Card>
+        </div>
 
         {/* MCP OAuth tokens context card */}
-        <Card variant="default" padding={4}>
+        <div className="dash-card">
           <div className="mb-3 flex items-center gap-2">
-            <KeyRound size={18} className="text-info" />
-            <Heading level={3}>MCP OAuth tokens</Heading>
+            <KeyRound size={18} className="text-[var(--dash-text-muted,#94A3B8)]" />
+            <h2 className="text-sm font-semibold text-[var(--dash-text,#f8fafc)]">MCP OAuth tokens</h2>
           </div>
-          <Text type="body" as="p" color="secondary">
+          <p className="text-sm text-[var(--dash-text-muted,#64748b)]">
             LLM clients use OAuth bearer tokens issued by this host. Token validation is independent of the browser
             cookie. Revoking a token disconnects the primary account binding immediately.
-          </Text>
-          <div className="mt-3 space-y-1">
-            <Text type="body" as="p" color="secondary">
-              • Read tools: default on
-            </Text>
-            <Text type="body" as="p" color="secondary">
-              • Write tools (send/react/draft): default on
-            </Text>
-            <Text type="body" as="p" color="secondary">
-              • Destructive tools: opt-in per user at Settings
-            </Text>
+          </p>
+          <div className="mt-3 space-y-1 text-sm text-[var(--dash-text-muted,#64748b)]">
+            <p>• Read tools: default on</p>
+            <p>• Write tools (send/react/draft): default on</p>
+            <p>• Destructive tools: opt-in per user at Settings</p>
           </div>
-        </Card>
+        </div>
 
         {/* Admin plane card */}
-        <Card variant="default" padding={4}>
+        <div className="dash-card">
           <div className="mb-3 flex items-center gap-2">
-            <ShieldCheck size={18} className="text-warning" />
-            <Heading level={3}>Admin plane</Heading>
+            <ShieldCheck size={18} className="text-[var(--dash-text-muted,#94A3B8)]" />
+            <h2 className="text-sm font-semibold text-[var(--dash-text,#f8fafc)]">Admin plane</h2>
           </div>
-          <Text type="body" as="p" color="secondary">
-            Operator endpoints under <code className="dash-mono text-text">/api/*</code> (stats, integrity, session
-            import) require <code className="dash-mono text-text">Authorization: Bearer $ADMIN_TOKEN</code>. Keep the
-            token out of the browser SPA.
-          </Text>
-        </Card>
+          <p className="text-sm text-[var(--dash-text-muted,#64748b)]">
+            Operator endpoints under <code className="dash-mono text-[var(--dash-text,#f8fafc)]">/api/*</code> (stats,
+            integrity, session import) require{" "}
+            <code className="dash-mono text-[var(--dash-text,#f8fafc)]">Authorization: Bearer $ADMIN_TOKEN</code>. Keep
+            the token out of the browser SPA.
+          </p>
+        </div>
 
-        {/* CSRF/issuer context card (trimmed — banner does the heavy lifting) */}
-        <Card variant="default" padding={4}>
+        {/* CSRF / issuer context card */}
+        <div className="dash-card">
           <div className="mb-3 flex items-center gap-2">
-            <Link2 size={18} className="text-accent" />
-            <Heading level={3}>CSRF / issuer context</Heading>
+            <Link2 size={18} className="text-[var(--dash-text-muted,#94A3B8)]" />
+            <h2 className="text-sm font-semibold text-[var(--dash-text,#f8fafc)]">CSRF / issuer context</h2>
           </div>
-          <Text type="body" as="p" color="secondary">
+          <p className="text-sm text-[var(--dash-text-muted,#64748b)]">
             Mutating browser calls require Origin or Referer to match the server&rsquo;s ISSUER exactly (or
-            Sec-Fetch-Site same-origin). The banner above shows whether your current origin matches &mdash; if it
-            doesn&rsquo;t, every Save returns a <code className="dash-mono text-danger">forbidden</code> error.
-          </Text>
-        </Card>
+            Sec-Fetch-Site same-origin). The warning above shows whether your current origin matches &mdash; if it
+            doesn&rsquo;t, every Save returns a{" "}
+            <code className="dash-mono text-[var(--dash-danger,#f43f5e)]">forbidden</code> error.
+          </p>
+        </div>
       </div>
 
-      {/* ── Single-revoke confirmation dialog ──────────────────── */}
-      <AlertDialog
-        isOpen={revokeTargetId !== null}
-        onOpenChange={(open) => {
-          if (!open) setRevokeTargetId(null);
-        }}
-        title={`Revoke "${selectedToken?.clientName || selectedToken?.clientId || "this token"}"?`}
-        description="This will immediately sign the MCP client out. The client will need to re-authenticate to regain access."
-        actionLabel="Revoke"
-        actionVariant="destructive"
-        isActionLoading={revoking}
-        onAction={handleRevokeConfirm}
-      />
+      {/* Revoke confirmation dialog */}
+      {revokeTargetId && selectedToken && (
+        <div className="dash-dialog-overlay" onClick={() => setRevokeTargetId(null)}>
+          <div className="dash-dialog" onClick={(e) => e.stopPropagation()} style={{ maxWidth: "24rem" }}>
+            <div className="dash-dialog-header">
+              <h2 className="dash-dialog-title">Revoke Token</h2>
+              <button className="dash-dialog-close" onClick={() => setRevokeTargetId(null)}>
+                ×
+              </button>
+            </div>
+            <div className="dash-dialog-body">
+              <p className="text-sm text-[var(--dash-text,#f8fafc)]">
+                Revoke token for <strong>{selectedToken.clientName}</strong>?
+              </p>
+              <p className="text-xs text-[var(--dash-text-muted,#64748b)] mt-2">
+                The MCP client using this token will lose access immediately and must re-authenticate.
+              </p>
+            </div>
+            <div className="dash-dialog-footer">
+              <button className="dash-btn" onClick={() => setRevokeTargetId(null)}>
+                Cancel
+              </button>
+              <button className="dash-btn-danger" onClick={handleRevokeConfirm} disabled={revoking}>
+                {revoking ? "Revoking…" : "Revoke"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
-      {/* ── Sign-out-everywhere confirmation dialog ────────────── */}
-      <AlertDialog
-        isOpen={revokeAllOpen}
-        onOpenChange={setRevokeAllOpen}
-        title="Sign out everywhere?"
-        description={`This will revoke all ${tokens.length} active OAuth token${tokens.length === 1 ? "" : "s"}. Every MCP client connected to this account will be immediately signed out and must re-authenticate.`}
-        actionLabel="Sign out everywhere"
-        actionVariant="destructive"
-        isActionLoading={revokingAll}
-        onAction={handleRevokeAllConfirm}
-      />
+      {/* Revoke All confirmation dialog */}
+      {revokeAllOpen && (
+        <div className="dash-dialog-overlay" onClick={() => setRevokeAllOpen(false)}>
+          <div className="dash-dialog" onClick={(e) => e.stopPropagation()} style={{ maxWidth: "24rem" }}>
+            <div className="dash-dialog-header">
+              <h2 className="dash-dialog-title">Revoke All Tokens</h2>
+              <button className="dash-dialog-close" onClick={() => setRevokeAllOpen(false)}>
+                ×
+              </button>
+            </div>
+            <div className="dash-dialog-body">
+              <p className="text-sm text-[var(--dash-text,#f8fafc)]">
+                This will sign out <strong>every connected MCP client</strong>.
+              </p>
+              <p className="text-xs text-[var(--dash-text-muted,#64748b)] mt-2">
+                All {tokens.length} token(s) will be revoked. Clients must re-authenticate individually.
+              </p>
+            </div>
+            <div className="dash-dialog-footer">
+              <button className="dash-btn" onClick={() => setRevokeAllOpen(false)}>
+                Cancel
+              </button>
+              <button className="dash-btn-danger" onClick={handleRevokeAllConfirm} disabled={revokingAll}>
+                {revokingAll ? "Revoking…" : `Revoke All (${tokens.length})`}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
-
-export default AccessView;

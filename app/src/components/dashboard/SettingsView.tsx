@@ -1,4 +1,3 @@
-import { Badge, Banner, Card, ProgressBar, Spinner, StatusDot, Switch } from "@astryxdesign/core";
 import { AlertTriangle, Shield, ShieldOff } from "lucide-react";
 import React, { useMemo, useState } from "react";
 import { patchSettings } from "../../dashboard/api-client";
@@ -37,18 +36,13 @@ export function SettingsView({ enabled, todayCount = 0, dailyLimit = 0, tools, o
   const quotaLabel = limit > 0 ? `${today} / ${limit}` : `${today} / unlimited`;
   const quotaPct = limit > 0 ? Math.min(100, Math.round((today / limit) * 100)) : 0;
 
-  // Group tools by action category (delete-, revoke-, set-, toggle-, edit-, clear-)
+  // Group tools by action category
   const groups = useMemo(() => {
     const map = new Map<string, string[]>();
-    for (const name of catalog) {
-      const m = name.match(/^telegram-([^-]+)/);
-      const prefix = m?.[1] ?? "other";
-      const group = map.get(prefix);
-      if (group) {
-        group.push(name);
-      } else {
-        map.set(prefix, [name]);
-      }
+    for (const tool of catalog) {
+      const prefix = tool.split("-").slice(0, 2).join("-");
+      if (!map.has(prefix)) map.set(prefix, []);
+      map.get(prefix)?.push(tool);
     }
     return [...map.entries()];
   }, [catalog]);
@@ -56,19 +50,19 @@ export function SettingsView({ enabled, todayCount = 0, dailyLimit = 0, tools, o
   const toggle = async (next: boolean) => {
     setBusy(true);
     setError(null);
-    setFlash(null);
-    // NOT optimistic — wait for API confirmation before updating state
     try {
-      const res = await patchSettings(next);
-      // Only update local state from the server response
-      setActive(res.enabled);
-      setToday(res.todayCount);
-      setLimit(res.dailyLimit);
-      setFlash(res.enabled ? "Destructive tools enabled." : "Destructive tools disabled.");
-      onChanged?.(res);
+      const s = await patchSettings(next);
+      setActive(s.enabled);
+      setToday(s.todayCount ?? 0);
+      setLimit(s.dailyLimit ?? 0);
+      setFlash(next ? "Control plane enabled" : "Control plane disabled");
+      onChanged?.({
+        enabled: s.enabled,
+        todayCount: s.todayCount ?? 0,
+        dailyLimit: s.dailyLimit ?? 0,
+      });
     } catch (e) {
-      // Show the raw error message — never rewrite or swallow
-      setError((e as Error).message || "Save failed");
+      setError((e as Error).message);
     } finally {
       setBusy(false);
     }
@@ -76,120 +70,137 @@ export function SettingsView({ enabled, todayCount = 0, dailyLimit = 0, tools, o
 
   return (
     <div className="space-y-6">
+      {/* Page header */}
       <div>
-        <h1 className="text-2xl font-bold">Settings</h1>
-        <p className="text-sm text-muted">Destructive tool access, quotas, and safety controls</p>
+        <h1 className="text-xl font-semibold text-[var(--dash-text,#f8fafc)]">Settings</h1>
+        <p className="text-sm text-[var(--dash-text-muted,#64748b)] mt-1">
+          Control plane configuration &amp; destructive tool management
+        </p>
       </div>
 
-      {/* Error banner — raw message from API failure */}
-      {error ? (
-        <Banner status="error" title="Save failed" description={error} isDismissable onDismiss={() => setError(null)} />
-      ) : null}
+      <div className="dash-separator-strong" />
 
-      {/* Success banner — brief confirmation */}
-      {flash ? <Banner status="success" title={flash} isDismissable onDismiss={() => setFlash(null)} /> : null}
+      {/* Flash message */}
+      {flash && (
+        <div className="bg-[var(--dash-accent-soft,rgba(34,197,94,0.12))] border border-[var(--dash-success,#22c55e)]/30 text-[var(--dash-success,#22c55e)] px-4 py-2.5 rounded-lg text-sm flex items-center gap-2">
+          <span>✓</span> {flash}
+          <button
+            className="ml-auto text-[var(--dash-text-muted,#64748b)] hover:text-[var(--dash-text,#f8fafc)]"
+            onClick={() => setFlash(null)}
+          >
+            ×
+          </button>
+        </div>
+      )}
 
-      {/* Irreversible-action warning banner */}
-      <Banner
-        status="warning"
-        title="Irreversible actions"
-        description="These tools permanently delete, revoke, and modify Telegram data. Every invocation is written to the audit log alongside the calling MCP client identity. Disable this toggle when only read/send tools are needed."
-        isDismissable
-      />
+      {/* Error */}
+      {error && (
+        <div className="bg-[var(--dash-danger-soft,rgba(244,63,94,0.12))] border border-[var(--dash-danger,#f43f5e)]/30 text-[var(--dash-danger,#f43f5e)] px-4 py-2.5 rounded-lg text-sm">
+          {error}
+        </div>
+      )}
 
-      {/* Main card: toggle + quota */}
-      <Card padding={6}>
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div className="flex items-start gap-3">
+      {/* Enable/Disable toggle */}
+      <div className="dash-card">
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
             {active ? (
-              <Shield className="mt-0.5 text-warning" size={22} />
+              <Shield className="text-[var(--dash-success,#22c55e)]" size={20} />
             ) : (
-              <ShieldOff className="mt-0.5 text-muted" size={22} />
+              <ShieldOff className="text-[var(--dash-text-muted,#64748b)]" size={20} />
             )}
             <div>
-              <h2 className="text-lg font-semibold">Destructive tools</h2>
-              <p className="mt-1 max-w-xl text-sm text-muted">
-                Server-default OFF. When enabled, MCP clients may run irreversible actions (delete, revoke, permission
-                changes). Every attempt is written to the audit log.
-              </p>
+              <div className="font-medium text-[var(--dash-text,#f8fafc)]">
+                {active ? "Control Plane Active" : "Control Plane Disabled"}
+              </div>
+              <div className="text-sm text-[var(--dash-text-muted,#64748b)]">
+                {active ? "Accepting tool calls from MCP clients" : "All tool calls are rejected"}
+              </div>
             </div>
           </div>
-          <div className="flex items-center gap-3">
-            {busy ? (
-              <Spinner size="sm" />
-            ) : (
-              <StatusDot
-                variant={active ? "warning" : "neutral"}
-                label={active ? "Enabled" : "Disabled"}
-                isPulsing={active}
-              />
-            )}
-            <Switch
-              label="Toggle destructive tools"
-              isLabelHidden
-              value={active}
-              onChange={(v) => void toggle(v)}
-              isDisabled={busy}
-              isLoading={busy}
+          <button
+            className="dash-toggle"
+            data-on={active ? "true" : "false"}
+            onClick={() => toggle(!active)}
+            disabled={busy}
+            aria-label="Toggle control plane"
+          />
+        </div>
+      </div>
+      <div className="dash-separator" />
+
+      {/* Quota */}
+      <div className="rounded-xl border border-border bg-bg/50 p-4">
+        <h2 className="text-sm font-semibold text-[var(--dash-text,#f8fafc)] mb-3">Today's Usage</h2>
+        <div className="flex items-center gap-4 mb-2">
+          <span className="text-2xl font-bold text-[var(--dash-text,#f8fafc)]">{quotaLabel}</span>
+          {limit > 0 && (
+            <span
+              className="dash-badge text-[10px] px-2 py-0.5 rounded-full font-medium"
+              style={{
+                backgroundColor:
+                  quotaPct >= 90
+                    ? "var(--dash-danger-soft, rgba(244,63,94,0.12))"
+                    : quotaPct >= 70
+                      ? "var(--dash-warning-soft, rgba(245,158,11,0.12))"
+                      : "var(--dash-accent-soft, rgba(34,197,94,0.12))",
+                color:
+                  quotaPct >= 90
+                    ? "var(--dash-danger, #f43f5e)"
+                    : quotaPct >= 70
+                      ? "var(--dash-warning, #f59e0b)"
+                      : "var(--dash-accent, #22c55e)",
+              }}
+            >
+              {quotaPct}%
+            </span>
+          )}
+        </div>
+        {limit > 0 && (
+          <div className="h-2 rounded-full bg-[var(--dash-surface-2,#1e293b)] overflow-hidden">
+            <div
+              className="h-full rounded-full transition-all duration-300"
+              style={{
+                width: `${quotaPct}%`,
+                backgroundColor:
+                  quotaPct >= 90
+                    ? "var(--dash-danger, #f43f5e)"
+                    : quotaPct >= 70
+                      ? "var(--dash-warning, #f59e0b)"
+                      : "var(--dash-accent, #22c55e)",
+              }}
             />
           </div>
-        </div>
+        )}
+      </div>
+      <div className="dash-separator" />
 
-        {/* Quota + safety info side-by-side */}
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-xl border border-border bg-bg/50 p-4">
-            <div className="text-xs uppercase tracking-wide text-muted">Today&apos;s destructive calls</div>
-            <div className="mt-1 text-2xl font-semibold tabular-nums">{quotaLabel}</div>
-            <div className="mt-2">
-              {limit > 0 ? (
-                <ProgressBar
-                  value={today}
-                  max={limit}
-                  label={`${today} / ${limit} used`}
-                  isLabelHidden
-                  hasValueLabel
-                  variant={quotaPct > 80 ? "warning" : "accent"}
-                  formatValueLabel={() => `${quotaPct}%`}
-                />
-              ) : (
-                <ProgressBar isIndeterminate label={`${today} / unlimited`} isLabelHidden variant="neutral" />
-              )}
-            </div>
-          </div>
-          <div className="rounded-xl border border-border bg-bg/50 p-4">
-            <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-muted">
-              <AlertTriangle size={14} className="text-warning" /> Safety
-            </div>
-            <p className="mt-2 text-sm text-muted">
-              Disable when you only need read/send tools. Daily limit is independent of FREE_TIER_LIMIT (configured via{" "}
-              <span className="dash-mono">DESTRUCTIVE_DAILY_LIMIT</span> on the server).
-            </p>
-          </div>
+      {/* Destructive Tools */}
+      <div className="rounded-xl border border-border bg-bg/50 p-4">
+        <div className="flex items-center gap-2 mb-4">
+          <AlertTriangle size={16} className="text-[var(--dash-warning,#f59e0b)]" />
+          <h2 className="text-sm font-semibold text-[var(--dash-text,#f8fafc)]">Destructive Tools</h2>
         </div>
-      </Card>
-
-      {/* Tool catalog grouped by category */}
-      <Card padding={6}>
-        <h2 className="mb-1 text-lg font-semibold">Tools gated by this toggle</h2>
-        <p className="mb-4 text-sm text-muted">{catalog.length} tools &middot; all share one opt-in bit</p>
+        <p className="text-xs text-[var(--dash-text-muted,#64748b)] mb-4">
+          These tools can permanently delete data. {catalog.length} tools registered.
+        </p>
         <div className="space-y-3">
-          {groups.map(([category, items]) => (
-            <div key={category}>
-              <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-muted">{category}</h3>
+          {groups.map(([prefix, tools]) => (
+            <div key={prefix}>
+              <div className="border-b border-border pb-2 mb-2 text-xs font-semibold uppercase tracking-wider text-muted">
+                {prefix}
+              </div>
               <div className="flex flex-wrap gap-1.5">
-                {items.map((name) => (
-                  <Badge
-                    key={name}
-                    variant={active ? "warning" : "neutral"}
-                    label={name}
-                    className="dash-mono text-xs"
-                  />
+                {tools.map((tool) => (
+                  <span key={tool} className="dash-badge text-[11px] px-2 py-1">
+                    {tool}
+                  </span>
                 ))}
               </div>
             </div>
           ))}
         </div>
-      </Card>
+      </div>
     </div>
   );
 }

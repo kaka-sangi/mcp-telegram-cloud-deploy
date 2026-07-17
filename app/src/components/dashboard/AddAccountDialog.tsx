@@ -11,7 +11,7 @@ export type AddAccountDialogProps = {
   onRecreate?: (label: string) => void;
 };
 
-export function AddAccountDialog({
+function AddAccountDialogInner({
   open,
   onOpenChange,
   url,
@@ -70,7 +70,7 @@ export function AddAccountDialog({
                 className="dash-input dash-mono flex-1 text-xs"
                 readOnly
                 value={url || ""}
-                placeholder="Generating…"
+                placeholder="Generatingâ€¦"
                 aria-label="Login URL"
               />
               <IconButton
@@ -88,7 +88,7 @@ export function AddAccountDialog({
 
           <div>
             <label className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-muted">
-              Optional label · recreate link
+              Optional label Â· recreate link
             </label>
             <div className="flex gap-2">
               <TextInput
@@ -117,4 +117,5 @@ export function AddAccountDialog({
   );
 }
 
+export const AddAccountDialog = React.memo(AddAccountDialogInner);
 export default AddAccountDialog;

@@ -32,7 +32,7 @@ const PROXY_KINDS: { value: ProxyKind; label: string }[] = [
   { value: "mtproxy", label: "MTProxy" },
 ];
 
-export function AccountEditDialog({ open, onOpenChange, account, onSaved }: AccountEditDialogProps) {
+function AccountEditDialogInner({ open, onOpenChange, account, onSaved }: AccountEditDialogProps) {
   const [label, setLabel] = useState("");
   const [proxyKind, setProxyKind] = useState<ProxyKind>("unchanged");
   const [socksType, setSocksType] = useState<4 | 5>(5);
@@ -256,7 +256,7 @@ export function AccountEditDialog({ open, onOpenChange, account, onSaved }: Acco
         <div className="flex justify-end gap-2">
           <Button label="Cancel" variant="ghost" isDisabled={saving} onClick={() => onOpenChange(false)} />
           <Button
-            label={saving ? "Saving…" : "Save"}
+            label={saving ? "Savingâ€¦" : "Save"}
             variant="primary"
             isLoading={saving}
             isDisabled={!isValid()}
@@ -268,4 +268,5 @@ export function AccountEditDialog({ open, onOpenChange, account, onSaved }: Acco
   );
 }
 
+export const AccountEditDialog = React.memo(AccountEditDialogInner);
 export default AccountEditDialog;

@@ -1,5 +1,5 @@
 import type React from "react";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { renderToString } from "react-dom/server";
 import { AccessView } from "../components/dashboard/AccessView";
 import { AccountsView } from "../components/dashboard/AccountsView";
@@ -9,7 +9,13 @@ import { OverviewView } from "../components/dashboard/OverviewView";
 import { SettingsView } from "../components/dashboard/SettingsView";
 import { type DashView, Shell } from "../components/dashboard/Shell";
 import { ImportView } from "../components/dashboard/TelethonImportDialog";
-import { type DashboardSession, type DashboardStreamEvent, getAccounts, getSession } from "../dashboard/api-client";
+import {
+  type DashboardAccount,
+  type DashboardSession,
+  type DashboardStreamEvent,
+  getAccounts,
+  getSession,
+} from "../dashboard/api-client";
 import { dashboardBaseCss } from "../dashboard-theme";
 import "../dashboard.css";
 
@@ -50,19 +56,67 @@ export default function Dashboard() {
 
   const onStatus = useCallback((ev: DashboardStreamEvent) => {
     setLive(true);
-    setSession((prev) =>
-      prev
-        ? {
-            ...prev,
-            connected: ev.connected,
-            enabled: ev.enabled ?? prev.enabled,
-            todayCount: ev.todayCount ?? prev.todayCount,
-            dailyLimit: ev.dailyLimit ?? prev.dailyLimit,
-          }
-        : prev,
-    );
-    if (typeof ev.accountCount === "number") setAccountCount(ev.accountCount);
+    setSession((prev) => {
+      if (!prev) return prev;
+      // Defend against SSE-driven re-render cascade: skip update when no
+      // tracked field actually changed — React stops at `return prev`.
+      const same =
+        prev.connected === ev.connected &&
+        (ev.enabled === undefined || ev.enabled === prev.enabled) &&
+        (ev.todayCount === undefined || ev.todayCount === prev.todayCount) &&
+        (ev.dailyLimit === undefined || ev.dailyLimit === prev.dailyLimit);
+      if (same) return prev;
+      return {
+        ...prev,
+        connected: ev.connected,
+        enabled: ev.enabled ?? prev.enabled,
+        todayCount: ev.todayCount ?? prev.todayCount,
+        dailyLimit: ev.dailyLimit ?? prev.dailyLimit,
+      };
+    });
+    if (typeof ev.accountCount === "number") {
+      setAccountCount(ev.accountCount); // React skips re-render for same value
+    }
   }, []);
+
+  const onAccountsChanged = useCallback((list: DashboardAccount[]) => {
+    setAccountCount(list.length);
+    void refresh();
+  }, []);
+
+  const onSettingsChanged = useCallback((next: Partial<DashboardSession>) => {
+    setSession((s) => (s ? { ...s, ...next } : s));
+  }, []);
+
+  const body = useMemo<React.ReactNode>(() => {
+    if (!session) return null;
+    switch (view) {
+      case "Overview":
+        return <OverviewView session={session} accountCount={accountCount} onStatus={onStatus} />;
+      case "Accounts":
+        return <AccountsView onChanged={onAccountsChanged} />;
+      case "Messages":
+        return <MessagesView />;
+      case "Import":
+        return <ImportView />;
+      case "Settings":
+        return (
+          <SettingsView
+            enabled={session.enabled}
+            todayCount={session.todayCount}
+            dailyLimit={session.dailyLimit}
+            {...(session.destructiveTools ? { tools: session.destructiveTools } : {})}
+            onChanged={onSettingsChanged}
+          />
+        );
+      case "Audit":
+        return <AuditView />;
+      case "Access":
+        return <AccessView session={session} />;
+      default:
+        return <div className="text-muted">Unknown view</div>;
+    }
+  }, [view, session, accountCount, onStatus, onAccountsChanged, onSettingsChanged]);
 
   if (error && !session) {
     return (
@@ -82,48 +136,6 @@ export default function Dashboard() {
     return (
       <div className="dash-shell flex min-h-screen items-center justify-center text-muted">Loading control plane…</div>
     );
-  }
-
-  let body: React.ReactNode;
-  switch (view) {
-    case "Overview":
-      body = <OverviewView session={session} accountCount={accountCount} onStatus={onStatus} />;
-      break;
-    case "Accounts":
-      body = (
-        <AccountsView
-          onChanged={(list) => {
-            setAccountCount(list.length);
-            void refresh();
-          }}
-        />
-      );
-      break;
-    case "Messages":
-      body = <MessagesView />;
-      break;
-    case "Import":
-      body = <ImportView />;
-      break;
-    case "Settings":
-      body = (
-        <SettingsView
-          enabled={session.enabled}
-          todayCount={session.todayCount}
-          dailyLimit={session.dailyLimit}
-          {...(session.destructiveTools ? { tools: session.destructiveTools } : {})}
-          onChanged={(next) => setSession((s) => (s ? { ...s, ...next } : s))}
-        />
-      );
-      break;
-    case "Audit":
-      body = <AuditView />;
-      break;
-    case "Access":
-      body = <AccessView session={session} />;
-      break;
-    default:
-      body = <div className="text-muted">Unknown view</div>;
   }
 
   return (

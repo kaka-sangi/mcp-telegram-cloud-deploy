@@ -1,4 +1,4 @@
-import { AlertDialog, Badge, Button, Card, EmptyState, Spinner, StatusDot } from "@astryxdesign/core";
+import { AlertDialog, Badge, Banner, Button, Card, EmptyState, Skeleton, StatusDot } from "@astryxdesign/core";
 import { Edit3, Loader2, LogOut, Plus, RefreshCw, Trash2, UserRound, Wifi } from "lucide-react";
 import React, { useCallback, useEffect, useState } from "react";
 import {
@@ -20,7 +20,7 @@ type RemoveTarget = {
   label: string;
 };
 
-export function AccountsView({ onChanged }: AccountsViewProps = {}) {
+function AccountsViewInner({ onChanged }: AccountsViewProps = {}) {
   const [accounts, setAccounts] = useState<DashboardAccount[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -144,7 +144,7 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
       </div>
 
       {/* New-account label / quick-create */}
-      <Card padding={3} variant="muted">
+      <Card padding={3} variant="muted" className="border border-border">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end">
           <div className="flex-1">
             <label className="mb-1 block text-xs font-medium uppercase tracking-wide text-muted">
@@ -170,19 +170,34 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
 
       {/* Error banner */}
       {error ? (
-        <div className="rounded-xl border border-danger/40 bg-danger/10 px-4 py-3 text-sm text-danger">{error}</div>
+        <Banner status="error" title="Failed to load accounts" description={error} endContent={<Button label="Retry" variant="ghost" onClick={() => void load()} />} />
       ) : null}
 
       {/* Loading state */}
       {loading ? (
-        <Card padding={6}>
-          <div className="flex items-center gap-3 text-sm text-muted">
-            <Spinner size="md" label="Loading accounts…" />
-          </div>
-        </Card>
+        <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+          {[1, 2, 3].map((i) => (
+            <Card key={i} padding={4} className="border border-border">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="flex-1 space-y-2">
+                    <Skeleton className="h-5 w-48 rounded-md" />
+                    <Skeleton className="h-3 w-32 rounded-md" />
+                  </div>
+                  <Skeleton className="h-9 w-9 rounded-full" />
+                </div>
+                <div className="flex gap-2">
+                  <Skeleton className="h-9 w-20 rounded-xl" />
+                  <Skeleton className="h-9 w-16 rounded-xl" />
+                  <Skeleton className="h-9 w-20 rounded-xl" />
+                </div>
+              </div>
+            </Card>
+          ))}
+        </div>
       ) : accounts.length === 0 ? (
         /* Empty state */
-        <Card padding={6}>
+        <Card padding={6} className="border border-border">
           <EmptyState
             title="No linked accounts yet"
             description="Add a Telegram account to get started."
@@ -203,8 +218,15 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
           {accounts.map((account) => {
             const isBusy = busy(account.accountId);
             const displayName = account.label || `Account #${account.accountId}`;
+            const cardClasses = [
+              "border border-border",
+              account.isActive ? "ring-1 ring-accent/40" : "",
+              account.isPrimary ? "border-l-2 border-l-purple-500 bg-purple-500/[0.03]" : "",
+            ]
+              .filter(Boolean)
+              .join(" ");
             return (
-              <Card key={account.accountId} padding={4} className={account.isActive ? "ring-1 ring-accent/40" : ""}>
+              <Card key={account.accountId} padding={4} className={cardClasses}>
                 {/* Account identity row */}
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0 flex-1">
@@ -212,10 +234,15 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
                       <h3 className="truncate text-base font-semibold">{displayName}</h3>
                       {account.isPrimary ? <Badge variant="purple" label="Primary" /> : null}
                       {account.isActive ? <Badge variant="success" label="Active" /> : null}
-                      {account.hasProxy ? <Badge variant="info" icon={<Wifi size={12} />} label="Proxy" /> : null}
                     </div>
                     <p className="mt-1 dash-mono text-xs text-muted">tg:{account.telegramUserId}</p>
                     <p className="mt-0.5 dash-mono text-[11px] text-muted/80">id:{account.accountId}</p>
+                    {account.hasProxy ? (
+                      <div className="mt-1.5 flex items-center gap-1.5">
+                        <Badge variant="info" icon={<Wifi size={12} />} label="Proxy" />
+                        <span className="text-[11px] text-muted/70">Configured</span>
+                      </div>
+                    ) : null}
                   </div>
                   <StatusDot
                     variant={account.isActive ? "success" : "neutral"}
@@ -225,8 +252,11 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
                   />
                 </div>
 
+                {/* Separator */}
+                <hr className="my-3 border-border" />
+
                 {/* Action buttons */}
-                <div className="mt-4 flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2">
                   <Button
                     label={account.isActive ? "In use" : "Switch"}
                     variant="primary"
@@ -272,7 +302,7 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
         }}
         title={`Remove account ${removeTarget?.label ?? ""}?`}
         description={`This will unlink the Telegram account ${removeTarget?.account.telegramUserId ?? ""}. The account will no longer be accessible through this control plane.`}
-        actionLabel={removing ? "Removing…" : "Remove"}
+        actionLabel={removing ? "Removing\u2026" : "Remove"}
         actionVariant="destructive"
         isActionLoading={removing}
         onAction={() => void handleRemoveConfirm()}
@@ -305,4 +335,5 @@ export function AccountsView({ onChanged }: AccountsViewProps = {}) {
   );
 }
 
+export const AccountsView = React.memo(AccountsViewInner);
 export default AccountsView;

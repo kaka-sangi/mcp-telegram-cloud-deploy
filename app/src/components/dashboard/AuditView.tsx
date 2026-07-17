@@ -1,28 +1,13 @@
-import type { BadgeVariant } from "@astryxdesign/core";
-import {
-  Badge,
-  Button,
-  EmptyState,
-  proportional,
-  SegmentedControl,
-  SegmentedControlItem,
-  Table,
-  TextInput,
-  Timestamp,
-} from "@astryxdesign/core";
 import { ClipboardList, RefreshCw, Search } from "lucide-react";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { type AuditRow, getAuditLogs } from "../../dashboard/api-client";
 
-/** Row type for Astryx Table — needs index signature for `Table<T extends Record<string, unknown>>`. */
-type AuditTableRow = AuditRow & Record<string, unknown>;
-
 type ResultFilter = "all" | "ok" | "denied" | "error";
 
-function resultBadgeVariant(result: string): BadgeVariant {
-  if (result === "ok") return "success";
-  if (result.startsWith("denied")) return "warning";
-  return "error";
+function resultBadgeClass(result: string): string {
+  if (result === "ok") return "dash-badge text-accent bg-accent/10";
+  if (result.startsWith("denied")) return "dash-badge text-warning bg-warning/10";
+  return "dash-badge text-danger bg-danger/10";
 }
 
 export function AuditView() {
@@ -36,7 +21,8 @@ export function AuditView() {
     setLoading(true);
     setError(null);
     try {
-      setRows(await getAuditLogs(150));
+      const list = await getAuditLogs(100);
+      setRows(list);
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -51,148 +37,152 @@ export function AuditView() {
   const filtered = useMemo(
     () =>
       rows.filter((r) => {
-        if (resultFilter !== "all") {
-          if (resultFilter === "ok" && r.result !== "ok") return false;
-          if (resultFilter === "denied" && !r.result.startsWith("denied")) return false;
-          if (resultFilter === "error" && (r.result === "ok" || r.result.startsWith("denied"))) return false;
+        if (
+          resultFilter !== "all" &&
+          r.result !== resultFilter &&
+          !(resultFilter === "error" && r.result !== "ok" && !r.result.startsWith("denied"))
+        )
+          return false;
+        if (searchQuery) {
+          const q = searchQuery.toLowerCase();
+          return (
+            r.tool_name.toLowerCase().includes(q) ||
+            r.args_summary.toLowerCase().includes(q) ||
+            r.user_id.toLowerCase().includes(q) ||
+            false
+          );
         }
-        if (searchQuery && !r.tool_name.toLowerCase().includes(searchQuery.toLowerCase())) return false;
         return true;
       }),
     [rows, resultFilter, searchQuery],
   );
 
-  const tableRows: AuditTableRow[] = filtered.map((r) => ({ ...r }));
+  if (loading) {
+    return (
+      <div className="space-y-4">
+        {[1, 2, 3].map((i) => (
+          <div key={i} className="dash-card dash-loading-pulse">
+            <div className="h-4 bg-[var(--dash-surface-2,#1e293b)] rounded w-3/4 mb-3" />
+            <div className="h-3 bg-[var(--dash-surface-2,#1e293b)] rounded w-1/2" />
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="bg-[var(--dash-danger-soft,rgba(244,63,94,0.12))] border border-[var(--dash-danger,#f43f5e)]/30 text-[var(--dash-danger,#f43f5e)] px-4 py-3 rounded-lg text-sm">
+        {error}
+      </div>
+    );
+  }
+
+  const FILTERS: { value: ResultFilter; label: string }[] = [
+    { value: "all", label: "All" },
+    { value: "ok", label: "OK" },
+    { value: "denied", label: "Denied" },
+    { value: "error", label: "Errors" },
+  ];
 
   return (
     <div className="space-y-6">
-      {/* ── Header ──────────────────────────────────────────── */}
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold">Audit logs</h1>
-          <p className="text-sm text-muted">Destructive tool attempts — allowed and denied</p>
-        </div>
-        <Button label="Refresh" variant="ghost" icon={<RefreshCw size={16} />} onClick={() => void load()} />
+      {/* Header */}
+      <div>
+        <h1 className="text-xl font-semibold text-[var(--dash-text,#f8fafc)]">Audit Logs</h1>
+        <p className="text-sm text-[var(--dash-text-muted,#64748b)] mt-1">Operation history for the control plane</p>
       </div>
 
-      {/* ── Error banner ────────────────────────────────────── */}
-      {error ? (
-        <div className="rounded-xl border border-danger/40 bg-danger/10 px-4 py-3 text-sm text-danger">{error}</div>
-      ) : null}
+      <div className="dash-separator-strong" />
 
-      {/* ── Filters — visible once loaded ───────────────────── */}
-      {!loading && !error ? (
-        <div className="flex flex-wrap items-center gap-3">
-          <SegmentedControl
-            value={resultFilter}
-            onChange={(v) => setResultFilter(v as ResultFilter)}
-            label="Result filter"
-            size="sm"
-          >
-            <SegmentedControlItem value="all" label="All" />
-            <SegmentedControlItem value="ok" label="OK" />
-            <SegmentedControlItem value="denied" label="Denied" />
-            <SegmentedControlItem value="error" label="Error" />
-          </SegmentedControl>
-          <TextInput
-            label="Search tools"
-            isLabelHidden
-            placeholder="Search by tool name…"
+      {/* Toolbar */}
+      <div className="flex flex-wrap items-center gap-3">
+        {/* Search */}
+        <div className="relative flex-1 min-w-[200px] max-w-sm">
+          <Search
+            size={14}
+            className="absolute left-3 top-1/2 -translate-y-1/2 text-[var(--dash-text-muted,#64748b)]"
+          />
+          <input
+            className="dash-input pl-9"
+            type="text"
+            placeholder="Search actions, details…"
             value={searchQuery}
-            onChange={setSearchQuery}
-            startIcon={<Search size={16} />}
-            hasClear
-            size="sm"
-            width="240px"
+            onChange={(e) => setSearchQuery(e.target.value)}
           />
         </div>
-      ) : null}
 
-      {/* ── Content card (hidden on error — banner replaces it) ── */}
-      {!error ? (
-        <div className="dash-card overflow-hidden">
-          {loading ? (
-            <div className="p-6 text-muted">Loading audit trail…</div>
-          ) : (
-            <>
-              <div className="px-4 pb-2 pt-3">
-                <p className="text-sm text-muted">
-                  Showing {filtered.length} of {rows.length} row{rows.length !== 1 ? "s" : ""}
-                </p>
-              </div>
-              {filtered.length === 0 ? (
-                <div className="px-4 pb-4 pt-0">
-                  <EmptyState
-                    title={rows.length === 0 ? "No audit rows yet" : "No rows match your filter"}
-                    description={
-                      rows.length === 0
-                        ? "No destructive tool attempts have been recorded yet."
-                        : "Try adjusting the result filter or search query above."
-                    }
-                    icon={<ClipboardList size={24} />}
-                    isCompact
-                    actions={
-                      rows.length > 0
-                        ? [
-                            <Button
-                              key="clear"
-                              label="Clear filters"
-                              variant="ghost"
-                              onClick={() => {
-                                setResultFilter("all");
-                                setSearchQuery("");
-                              }}
-                            />,
-                          ]
-                        : undefined
-                    }
-                  />
-                </div>
-              ) : (
-                <Table<AuditTableRow>
-                  data={tableRows}
-                  columns={[
-                    {
-                      key: "created_at",
-                      header: "When",
-                      width: proportional(2),
-                      renderCell: (row) => <Timestamp value={row.created_at} format="auto" />,
-                    },
-                    {
-                      key: "tool_name",
-                      header: "Tool",
-                      width: proportional(2),
-                      renderCell: (row) => <span className="dash-mono text-xs">{row.tool_name}</span>,
-                    },
-                    {
-                      key: "args_summary",
-                      header: "Args",
-                      width: proportional(3),
-                      renderCell: (row) => (
-                        <span className="max-w-xs truncate text-muted" title={row.args_summary}>
-                          {row.args_summary || "\u2014"}
-                        </span>
-                      ),
-                    },
-                    {
-                      key: "result",
-                      header: "Result",
-                      width: proportional(1),
-                      renderCell: (row) => <Badge variant={resultBadgeVariant(row.result)} label={row.result} />,
-                    },
-                  ]}
-                  density="compact"
-                  dividers="rows"
-                  hasHover
-                  textOverflow="truncate"
-                />
-              )}
-            </>
-          )}
+        {/* Filter tabs */}
+        <div className="flex gap-1 bg-[var(--dash-surface,#111827)] rounded-lg p-0.5 border border-[var(--dash-border,rgba(148,163,184,0.20))]">
+          {FILTERS.map((f) => (
+            <button
+              type="button"
+              key={f.value}
+              className={[
+                "px-3 py-1.5 rounded-md text-xs font-medium transition-colors",
+                resultFilter === f.value
+                  ? "bg-[var(--dash-accent-soft,rgba(34,197,94,0.12))] text-[var(--dash-accent,#22c55e)]"
+                  : "text-[var(--dash-text-muted,#64748b)] hover:text-[var(--dash-text,#f8fafc)]",
+              ].join(" ")}
+              onClick={() => setResultFilter(f.value)}
+            >
+              {f.label}
+            </button>
+          ))}
         </div>
-      ) : null}
+
+        <button className="dash-btn-ghost" onClick={load} title="Refresh">
+          <RefreshCw size={14} />
+          <span className="ml-1.5 text-xs">Refresh</span>
+        </button>
+      </div>
+
+      {/* Table */}
+      {filtered.length === 0 ? (
+        <div className="dash-empty">
+          <div className="dash-empty-icon">
+            <ClipboardList size={36} />
+          </div>
+          <div className="dash-empty-text">
+            {rows.length === 0
+              ? "No audit logs yet. Start using the control plane to see operations here."
+              : "No logs match your filter."}
+          </div>
+        </div>
+      ) : (
+        <div className="rounded-xl border border-border bg-surface overflow-hidden">
+          <table className="dash-table">
+            <thead className="border-b border-[var(--color-border,#E8F1F64D)]">
+              <tr>
+                <th>Tool</th>
+                <th>Result</th>
+                <th>Args</th>
+                <th>User</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              {filtered.map((r) => (
+                <tr key={r.id} className="border-b border-border px-4 py-3">
+                  <td className="px-4 py-3">
+                    <span className="font-mono text-xs text-[var(--dash-text,#f8fafc)]">{r.tool_name}</span>
+                  </td>
+                  <td className="px-4 py-3">
+                    <span className={resultBadgeClass(r.result)}>{r.result}</span>
+                  </td>
+                  <td className="px-4 py-3 text-sm text-[var(--dash-text-secondary,#cbd5e1)] max-w-xs truncate">
+                    {r.args_summary ?? "—"}
+                  </td>
+                  <td className="px-4 py-3 text-xs text-[var(--dash-text-muted,#64748b)]">{r.user_id ?? "—"}</td>
+                  <td className="px-4 py-3 text-xs text-[var(--dash-text-muted,#64748b)] whitespace-nowrap">
+                    {r.created_at ? new Date(r.created_at).toLocaleString() : "—"}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
     </div>
   );
 }
-
-export default AuditView;

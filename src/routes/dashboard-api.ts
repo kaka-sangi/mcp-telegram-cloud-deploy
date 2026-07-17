@@ -550,7 +550,7 @@ export function createDashboardApiRoutes({ destructive, sessions, oauth }: Dashb
         };
 
         void tick();
-        const iv = setInterval(() => void tick(), 5000);
+        const iv = setInterval(() => void tick(), 30_000);
 
         c.req.raw.signal.addEventListener("abort", () => {
           closed = true;

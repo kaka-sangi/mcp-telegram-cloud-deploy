@@ -1,15 +1,3 @@
-import {
-  Badge,
-  Banner,
-  Card,
-  EmptyState,
-  Grid,
-  ProgressBar,
-  Skeleton,
-  StatusDot,
-  Text,
-  Timestamp,
-} from "@astryxdesign/core";
 import { Activity, MessageSquare, ShieldAlert, Users } from "lucide-react";
 import React, { useEffect, useMemo, useState } from "react";
 import {
@@ -42,7 +30,7 @@ export type OverviewViewProps = {
   onStatus?: (event: DashboardStreamEvent) => void;
 };
 
-export function OverviewView({ session, accountCount = 0, onStatus }: OverviewViewProps) {
+function OverviewViewInner({ session, accountCount = 0, onStatus }: OverviewViewProps) {
   const [live, setLive] = useState<DashboardStreamEvent>({
     connected: session.connected,
     username: session.username,
@@ -104,9 +92,16 @@ export function OverviewView({ session, accountCount = 0, onStatus }: OverviewVi
 
     const onOpen = () => setStreamOk(true);
     const onError = () => setStreamOk(false);
+
+    // Track last known values to avoid unnecessary re-renders
+    let lastLive: Record<string, unknown> = {};
     const onMessage = (ev: MessageEvent) => {
       try {
         const data = JSON.parse(String(ev.data)) as DashboardStreamEvent;
+        // Only update when values actually change — prevents re-render loop
+        const changed = Object.keys(data).some((k) => data[k as keyof DashboardStreamEvent] !== lastLive[k]);
+        if (!changed) return;
+        lastLive = { ...lastLive, ...data };
         setLive((prev) => ({ ...prev, ...data }));
         onStatus?.(data);
       } catch {
@@ -117,7 +112,6 @@ export function OverviewView({ session, accountCount = 0, onStatus }: OverviewVi
     es.addEventListener("open", onOpen);
     es.addEventListener("error", onError);
     es.addEventListener("message", onMessage);
-    // some backends emit named "status" events
     es.addEventListener("status", onMessage as EventListener);
 
     return () => {
@@ -142,105 +136,99 @@ export function OverviewView({ session, accountCount = 0, onStatus }: OverviewVi
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <StatusDot
-            variant={streamOk ? "success" : "neutral"}
-            label={streamOk ? "SSE live" : "SSE idle"}
-            isPulsing={streamOk}
-            tooltip={streamOk ? "Event stream connected" : "No active SSE connection"}
+          <span
+            className={`dash-status-dot ${streamOk ? "online" : "offline"}`}
+            title={streamOk ? "Event stream connected" : "No active SSE connection"}
           />
-          <Badge variant={streamOk ? "success" : "neutral"} label={streamOk ? "Streaming" : "Disconnected"} />
+          <span className="dash-badge">{streamOk ? "Streaming" : "Disconnected"}</span>
         </div>
       </div>
+      <div className="dash-separator-strong" />
 
-      {/* Stat tiles — responsive auto-fill grid */}
-      <Grid columns={{ minWidth: 260 }} gap={4}>
+      {/* Stat tiles — responsive grid */}
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {/* Connection */}
-        <Card padding={5}>
+        <div className="dash-stat">
           <div className="mb-3 flex items-center justify-between">
-            <Text>Connection</Text>
-            <StatusDot
-              variant={connected ? "success" : "error"}
-              label={connected ? "Online" : "Offline"}
-              isPulsing={Boolean(connected && streamOk)}
-              tooltip={connected ? "Telegram session active" : "Telegram session disconnected"}
+            <span className="dash-label">Connection</span>
+            <span
+              className={`dash-status-dot ${connected ? "online" : "error"}`}
+              title={connected ? "Telegram session active" : "Telegram session disconnected"}
             />
           </div>
-          <div className="text-2xl font-semibold">{connected ? "Online" : "Offline"}</div>
-          <Text color="secondary">MCP tools {(live.enabled ?? session.enabled) ? "enabled" : "paused"}</Text>
-        </Card>
+          <div className="dash-stat-value">{connected ? "Online" : "Offline"}</div>
+          <div className="dash-stat-label">MCP tools {(live.enabled ?? session.enabled) ? "enabled" : "paused"}</div>
+        </div>
 
         {/* Accounts */}
-        <Card padding={5}>
+        <div className="dash-stat">
           <div className="mb-3 flex items-center justify-between">
-            <Text>Accounts</Text>
+            <span className="dash-label">Accounts</span>
             <Users size={18} className="text-info" />
           </div>
-          <div className="flex items-baseline gap-2">
-            <span className="text-2xl font-semibold">{accounts}</span>
-            <Badge variant="info" label={`${accounts} linked`} />
-          </div>
-          <Text color="secondary">Linked Telegram sessions</Text>
-        </Card>
+          <div className="dash-stat-value">{accounts}</div>
+          <div className="dash-stat-label">Linked Telegram sessions</div>
+        </div>
 
         {/* Live feed count */}
-        <Card padding={5}>
+        <div className="dash-stat">
           <div className="mb-3 flex items-center justify-between">
-            <Text>Live feed</Text>
+            <span className="dash-label">Live feed</span>
             <MessageSquare size={18} className="text-info" />
           </div>
-          <div className="flex items-baseline gap-2">
-            <span className="text-2xl font-semibold">{messages.length}</span>
-            {messages.length > 0 ? <Badge variant="success" label={`${messages.length} loaded`} /> : null}
-          </div>
-          <Text color="secondary">Recent messages from feed</Text>
-        </Card>
+          <div className="dash-stat-value">{messages.length}</div>
+          <div className="dash-stat-label">Recent messages from feed</div>
+        </div>
 
-        {/* Destructive quota with progress bar */}
-        <Card padding={5}>
+        {/* Destructive quota */}
+        <div className="dash-stat">
           <div className="mb-3 flex items-center justify-between">
-            <Text>Destructive quota</Text>
+            <span className="dash-label">Destructive quota</span>
             <ShieldAlert size={18} className="text-warning" />
           </div>
-          <div className="flex items-baseline gap-2">
-            <span className="dash-mono text-2xl font-semibold">{todayCount}</span>
-            <Text color="secondary">/ {dailyLimit || "∞"}</Text>
+          <div className="dash-stat-value">
+            <span className="dash-mono">{todayCount}</span>
+            <span className="ml-1 text-sm text-muted">/ {dailyLimit || "∞"}</span>
           </div>
           <div className="mt-3">
-            <ProgressBar
-              value={dailyLimit > 0 ? todayCount : 0}
-              max={dailyLimit > 0 ? dailyLimit : 100}
-              label="Daily usage"
-              isLabelHidden
-              hasValueLabel
-              variant={progressVariant}
-              formatValueLabel={() => `${quotaPct}% used`}
-            />
+            <div className="h-2 w-full overflow-hidden rounded-full bg-surface-2">
+              <div
+                className={`h-full rounded-full transition-all duration-300 ${
+                  progressVariant === "error" ? "bg-danger" : progressVariant === "warning" ? "bg-warning" : "bg-accent"
+                }`}
+                style={{ width: `${quotaPct}%` }}
+              />
+            </div>
+            <span className="mt-1 block text-right text-xs text-muted">{quotaPct}% used</span>
           </div>
-        </Card>
-      </Grid>
+        </div>
+      </div>
+      <div className="dash-separator" />
 
       {/* Two-column section */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         {/* Destructive surface */}
-        <Card padding={5}>
+        <div className="dash-card">
           <div className="mb-4 flex items-center gap-2">
             <ShieldAlert size={16} className="text-warning" />
-            <Text>Destructive surface</Text>
-            <Badge variant="warning" label={`${destructive.length} tools`} />
+            <span className="dash-label">Destructive surface</span>
+            <span className="dash-badge">{destructive.length} tools</span>
           </div>
           <div className="flex max-h-64 flex-wrap gap-2 overflow-auto pr-1">
             {destructive.map((name) => (
-              <Badge key={name} variant="neutral" label={name} />
+              <span key={name} className="dash-badge">
+                {name}
+              </span>
             ))}
           </div>
-        </Card>
+        </div>
 
         {/* Recent feed */}
-        <Card padding={5}>
+        <div className="dash-card">
           <div className="mb-4 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <MessageSquare size={16} className="text-info" />
-              <Text>Recent feed</Text>
+              <span className="dash-label">Recent feed</span>
             </div>
             {chats[0] ? (
               <span className="max-w-[12rem] truncate text-xs text-muted" title={chats[0].title}>
@@ -251,76 +239,92 @@ export function OverviewView({ session, accountCount = 0, onStatus }: OverviewVi
 
           {loadingFeed ? (
             <div className="space-y-3">
-              <Skeleton width="100%" height={16} radius={2} index={0} />
-              <Skeleton width="90%" height={16} radius={2} index={1} />
-              <Skeleton width="95%" height={16} radius={2} index={2} />
-              <Skeleton width="70%" height={16} radius={2} index={3} />
+              <div className="dash-loading-pulse h-4 w-full rounded" />
+              <div className="dash-loading-pulse h-4 w-[90%] rounded" />
+              <div className="dash-loading-pulse h-4 w-[95%] rounded" />
+              <div className="dash-loading-pulse h-4 w-[70%] rounded" />
             </div>
           ) : feedError ? (
-            <Banner
-              status="error"
-              title="Failed to load feed"
-              description={feedError}
-              isDismissable
-              container="section"
-            />
+            <div className="rounded-lg border border-danger/40 bg-danger/10 px-4 py-3">
+              <div className="flex items-start gap-3">
+                <div className="flex-1">
+                  <p className="text-sm font-medium text-danger">Failed to load feed</p>
+                  <p className="mt-1 text-xs text-text/70">{feedError}</p>
+                </div>
+              </div>
+            </div>
           ) : messages.length === 0 ? (
-            <EmptyState
-              title="No recent messages"
-              description="Messages from the first chat will appear here."
-              icon={<MessageSquare size={24} />}
-              isCompact
-            />
+            <div className="dash-empty">
+              <MessageSquare size={24} className="dash-empty-icon" />
+              <p className="dash-empty-text">No recent messages</p>
+              <p className="mt-1 text-xs text-muted">Messages from the first chat will appear here.</p>
+            </div>
           ) : (
-            <div className="space-y-2">
+            <div>
               {messages.map((m) => (
-                <div key={m.id} className="rounded-lg border border-border bg-surface-2/50 px-3 py-2">
+                <div key={m.id} className="border-b border-border py-3 hover:bg-surface-2 transition-colors">
                   <div className="mb-1 flex items-center justify-between gap-2">
                     <span className="text-xs font-semibold text-accent">{m.out ? "You" : m.from || "unknown"}</span>
-                    {m.date ? <Timestamp value={m.date} format="relative" /> : null}
+                    {m.date ? <span className="text-xs text-muted">{formatRelativeTime(m.date)}</span> : null}
                   </div>
                   <p className="line-clamp-3 text-sm text-text/90">{m.text || "—"}</p>
                 </div>
               ))}
             </div>
           )}
-        </Card>
+        </div>
       </div>
+      <div className="dash-separator" />
 
       {/* Recent activity */}
-      <Card padding={5}>
+      <div className="dash-card">
         <div className="mb-3 flex items-center gap-2">
           <Activity size={16} className="text-accent" />
-          <Text>Recent activity</Text>
-          {chats.length > 0 ? <Badge variant="info" label={`${chats.length} chats`} /> : null}
+          <span className="dash-label">Recent activity</span>
+          {chats.length > 0 ? <span className="dash-badge">{chats.length} chats</span> : null}
         </div>
         {chats.length === 0 && !loadingFeed ? (
-          <EmptyState
-            title="No chats returned"
-            description="Chat data will appear once loaded."
-            icon={<MessageSquare size={24} />}
-            isCompact
-          />
+          <div className="dash-empty">
+            <MessageSquare size={24} className="dash-empty-icon" />
+            <p className="dash-empty-text">No chats returned</p>
+            <p className="mt-1 text-xs text-muted">Chat data will appear once loaded.</p>
+          </div>
         ) : (
-          <Grid columns={{ minWidth: 280 }} gap={2}>
+          <div>
             {chats.map((c) => (
-              <div key={c.id} className="rounded-xl border border-border bg-bg/60 px-3 py-2.5">
+              <div key={c.id} className="dash-chat-item">
                 <div className="truncate text-sm font-medium">{c.title || c.id}</div>
                 <div className="mt-1 flex items-center justify-between text-xs text-muted">
                   <span className="dash-mono">{c.type || "chat"}</span>
                   {typeof c.unread === "number" ? (
-                    <Badge variant={c.unread > 0 ? "info" : "neutral"} label={`${c.unread}`} />
+                    <span className={`dash-badge ${c.unread > 0 ? "dash-badge-info" : ""}`}>{c.unread}</span>
                   ) : (
-                    <Badge variant="neutral" label="—" />
+                    <span className="dash-badge">—</span>
                   )}
                 </div>
               </div>
             ))}
-          </Grid>
+          </div>
         )}
-      </Card>
+      </div>
     </div>
   );
 }
 
-export default OverviewView;
+/** Format a timestamp as a relative time string for display */
+function formatRelativeTime(dateVal: string | number | Date): string {
+  const date = typeof dateVal === "string" || typeof dateVal === "number" ? new Date(dateVal) : dateVal;
+  const now = Date.now();
+  const diffMs = now - date.getTime();
+  const diffSec = Math.floor(diffMs / 1000);
+  if (diffSec < 60) return "just now";
+  const diffMin = Math.floor(diffSec / 60);
+  if (diffMin < 60) return `${diffMin}m ago`;
+  const diffHr = Math.floor(diffMin / 60);
+  if (diffHr < 24) return `${diffHr}h ago`;
+  const diffDay = Math.floor(diffHr / 24);
+  if (diffDay < 7) return `${diffDay}d ago`;
+  return date.toLocaleDateString();
+}
+
+export const OverviewView = React.memo(OverviewViewInner);
