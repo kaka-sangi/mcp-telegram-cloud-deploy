@@ -1,0 +1,60 @@
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 32px 0;
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid var(--tg-outline);
+  background: var(--tg-card-bg);
+  box-shadow: var(--tg-shadow);
+  text-decoration: none;
+  color: var(--tg-text);
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.tab:hover {
+  border-color: var(--tg-link);
+  transform: translateY(-2px);
+  box-shadow: var(--tg-card-shadow);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--tg-text);
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  color: var(--tg-hint);
+}
+
+.cta {
+  margin-top: auto;
+  font-weight: 500;
+  color: var(--tg-link);
+  font-size: 15px;
+}
+
+.cta::after {
+  content: " →";
+}
+
+@media (max-width: 700px) {
+  .tabs {
+    grid-template-columns: 1fr;
+  }
+}

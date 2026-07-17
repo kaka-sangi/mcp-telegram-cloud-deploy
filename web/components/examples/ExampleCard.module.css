@@ -1,0 +1,62 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px 24px;
+  border-radius: 12px;
+  background: var(--tg-card-bg);
+  border: 1px solid var(--tg-outline);
+  box-shadow: var(--tg-shadow);
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.35;
+  color: var(--tg-text);
+}
+
+.badge {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(0, 122, 255, 0.1);
+  color: var(--tg-link);
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.desc {
+  font-size: 14px;
+  color: var(--tg-hint);
+  margin: 0;
+}
+
+.prompt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.55;
+  background: var(--tg-tertiary-bg);
+  border: 1px solid var(--tg-outline);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 6px;
+  white-space: pre-wrap;
+  color: var(--tg-text);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

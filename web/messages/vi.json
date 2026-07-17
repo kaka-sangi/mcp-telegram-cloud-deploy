@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "sourceSha": "b794801",
+    "sourceFile": "en.json",
+    "translatedAt": "2026-05-10T20:22:30Z",
+    "model": "claude-opus-4-7-inline",
+    "autoTranslated": true,
+    "retranslatedAt": "2026-05-20T18:00:00Z"
+  },
+  "metadata": {
+    "siteTitle": "MCP Telegram — Telegram của bạn trong Claude AI & ChatGPT",
+    "siteDescription": "Kết nối Telegram của bạn với Claude AI hoặc ChatGPT. Đọc tin nhắn, tìm kiếm cuộc trò chuyện, gửi trả lời và phản hồi — tất cả từ AI chỉ với một cú nhấp chuột."
+  },
+  "nav": {
+    "features": "Tính năng",
+    "howItWorks": "Cách hoạt động",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "quickstart": "Bắt đầu nhanh",
+    "examples": "Ví dụ"
+  },
+  "hero": {
+    "titleStart": "Telegram của bạn trong",
+    "titleClaude": "Claude AI",
+    "titleAnd": "&",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "Đọc tin nhắn, tìm kiếm cuộc trò chuyện, gửi trả lời, phản hồi bài đăng — tất cả từ Claude.ai hoặc ChatGPT. Kết nối trong 30 giây bằng mã QR.",
+    "ctaQuickstart": "Bắt đầu trong 30 giây"
+  },
+  "features": {
+    "heading": "Bạn có thể làm gì",
+    "subheading": "Đọc các cuộc trò chuyện, gửi trả lời, phản hồi bài đăng — tài khoản của bạn, do bạn kiểm soát",
+    "readMessagesTitle": "Đọc tin nhắn",
+    "readMessagesDesc": "Duyệt tin nhắn từ bất kỳ cuộc trò chuyện nào với bộ lọc ngày tháng và phân trang",
+    "searchTitle": "Tìm kiếm mọi thứ",
+    "searchDesc": "Tìm kiếm toàn văn trong các cuộc trò chuyện, tin nhắn, danh bạ và kênh",
+    "analyticsTitle": "Phân tích cuộc trò chuyện",
+    "analyticsDesc": "Lấy thông tin cuộc trò chuyện, danh sách thành viên, số lượng chưa đọc và siêu dữ liệu chi tiết",
+    "mediaTitle": "Xem phương tiện",
+    "mediaDesc": "Tải xuống và xem ảnh trực tiếp trong cuộc trò chuyện với AI",
+    "contactsTitle": "Danh bạ & thành viên",
+    "contactsDesc": "Truy cập danh sách liên hệ và danh sách thành viên nhóm/kênh của bạn",
+    "writeTitle": "Gửi & phản hồi",
+    "writeDesc": "Trả lời tin nhắn, gửi ảnh, thêm phản hồi và cập nhật bản nháp",
+    "multiAccountTitle": "Nhiều tài khoản",
+    "multiAccountDesc": "Kết nối nhiều tài khoản Telegram với một trợ lý AI và chuyển đổi giữa chúng chỉ bằng một lệnh",
+    "storiesTitle": "Stories",
+    "storiesDesc": "Đọc, đăng, chỉnh sửa và xem ai đã xem stories của bạn — cho chính bạn và các kênh bạn quản lý",
+    "uploadsTitle": "Tệp & giọng nói",
+    "uploadsDesc": "Gửi tài liệu, ảnh, ghi chú thoại và album từ máy tính của bạn hoặc từ một URL"
+  },
+  "examples": {
+    "heading": "Mọi người hỏi gì",
+    "subheading": "Các prompt thực tế bạn có thể sử dụng ngay sau khi kết nối",
+    "morningTitle": "Tóm tắt buổi sáng",
+    "morningPrompt": "Tóm tắt các tin nhắn chưa đọc của tôi và làm nổi bật những gì khẩn cấp",
+    "findTitle": "Tìm bất cứ điều gì",
+    "findPrompt": "Tìm tin nhắn về hạn chót dự án trong cuộc trò chuyện công việc của chúng tôi",
+    "extractTitle": "Trích xuất dữ liệu",
+    "extractPrompt": "Liệt kê tất cả các liên kết được chia sẻ trong kênh thiết kế tuần này",
+    "peopleTitle": "Tra cứu người",
+    "peoplePrompt": "Ai là thành viên tích cực nhất trong nhóm cộng đồng của chúng ta?",
+    "overviewTitle": "Tổng quan cuộc trò chuyện",
+    "overviewPrompt": "Cho tôi bản tóm tắt những gì đã xảy ra trong cuộc trò chuyện nhóm hôm nay",
+    "mediaTitle": "Xem lại phương tiện",
+    "mediaPrompt": "Cho tôi xem các bức ảnh được gửi trong cuộc trò chuyện gia đình hôm qua",
+    "ctaSeeAll": "Xem tất cả ví dụ"
+  },
+  "howItWorks": {
+    "heading": "Cách hoạt động",
+    "subheading": "Ba bước, 30 giây, không cần API key",
+    "step1Title": "Thêm trình kết nối",
+    "step1Desc": "Nhấp \"Connect\" trong Claude.ai hoặc thêm dưới dạng ứng dụng trong ChatGPT",
+    "step2Title": "Quét mã QR",
+    "step2Desc": "Mở Telegram → Cài đặt → Thiết bị → Liên kết Thiết bị Máy tính → Quét",
+    "step3Title": "Bắt đầu đặt câu hỏi",
+    "step3Desc": "Yêu cầu AI đọc cuộc trò chuyện, tìm kiếm tin nhắn hoặc tóm tắt các cuộc trò chuyện",
+    "ctaFullGuide": "Đọc hướng dẫn đầy đủ"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subheading": "Câu hỏi thường gặp về bảo mật và quyền riêng tư",
+    "safeQ": "Việc kết nối Telegram của tôi có an toàn không?",
+    "safeA": "Có. Tài khoản của bạn kết nối qua mã QR — cùng luồng mà Telegram Web và Desktop sử dụng, nên bạn vẫn nắm quyền kiểm soát. Các công cụ chỉ đọc hoạt động ngay lập tức. Các công cụ ghi (gửi trả lời, phản hồi, lưu bản nháp) có sẵn để AI có thể hành động thay bạn khi bạn yêu cầu. Các hành động không thể đảo ngược (xóa, sửa, đuổi) bị tắt mặc định và yêu cầu kích hoạt rõ ràng trong cài đặt của bạn, kèm theo hạn ngạch hàng ngày và nhật ký kiểm tra. Bạn có thể ngắt kết nối hoặc thu hồi phiên bất cứ lúc nào từ Telegram → Cài đặt → Thiết bị.",
+    "readQ": "Bạn có thể đọc tin nhắn của tôi trên máy chủ không?",
+    "readAStart": "Chúng tôi không lưu trữ tin nhắn của bạn. Mỗi lần gọi công cụ sẽ lấy dữ liệu trực tiếp từ API của Telegram và trả về cho trợ lý AI. Khóa phiên Telegram của bạn được lưu trữ trên máy chủ của chúng tôi để trình kết nối có thể tiếp tục hoạt động giữa các yêu cầu, và bị xóa khi phiên của bạn kết thúc (xem câu trả lời tiếp theo để biết thời điểm chính xác). Chi tiết lưu trữ và hướng dẫn tăng cường bảo mật có trong",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": " của chúng tôi.",
+    "protocolQ": "Nó kết nối như thế nào mà không cần Bot API?",
+    "protocolA": "Nó sử dụng MTProto — cùng giao thức mà các ứng dụng chính thức của Telegram sử dụng. Bạn xác thực qua mã QR, giống như liên kết một thiết bị mới. Từ góc nhìn của Telegram, đó là một máy khách đã đăng nhập khác.",
+    "disconnectQ": "Điều gì xảy ra khi tôi ngắt kết nối?",
+    "disconnectA": "Nếu bạn xóa rõ ràng trình kết nối trong Claude.ai hoặc ChatGPT, máy chủ sẽ đăng xuất phiên Telegram và xóa khóa phiên ngay lập tức. Nếu bạn chỉ đóng ứng dụng AI mà không thu hồi, máy khách trong bộ nhớ sẽ bị loại bỏ ngay, và khóa phiên được lưu trữ sẽ được giữ trong thời gian ngắn để bạn có thể tiếp tục liền mạch; nếu bạn không kết nối lại trong một khoảng thời gian rảnh ngắn (vài phút), máy chủ sẽ tự động đăng xuất và xóa khóa. Bạn cũng có thể buộc thu hồi hoàn toàn bất cứ lúc nào từ Telegram → Cài đặt → Thiết bị.",
+    "chatgptQ": "Nó có hoạt động với ChatGPT không?",
+    "chatgptAStart": "Có. Thêm nó dưới dạng ứng dụng trong ChatGPT Settings → Apps (Developer Mode). Sử dụng URL",
+    "chatgptAEnd": "với xác thực OAuth. Hoạt động trên các gói Plus, Pro, Team và Enterprise.",
+    "openSourceQ": "Mã nguồn có mở không?",
+    "openSourceAStart": "Có. Máy chủ hoàn toàn mã nguồn mở theo giấy phép MIT tại",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "Tôi có thể kết nối nhiều hơn một tài khoản Telegram không?",
+    "multiAccountA": "Có. Sau khi kết nối tài khoản đầu tiên, hãy yêu cầu trợ lý thêm một tài khoản khác bằng tool `telegram-accounts-add` — bạn sẽ nhận được một URL dùng một lần kèm mã QR cho tài khoản thứ hai. Dùng `telegram-accounts-switch` để thay đổi tài khoản sẽ được sử dụng trong lần gọi tool tiếp theo. Không cần ngắt kết nối rồi kết nối lại."
+  },
+  "footer": {
+    "mit": "Cấp phép MIT",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "tagline": "Telegram cho Claude AI & ChatGPT."
+  },
+  "language": {
+    "switcherLabel": "Ngôn ngữ"
+  },
+  "terms": {
+    "title": "Điều khoản dịch vụ",
+    "lastUpdated": "Cập nhật lần cuối"
+  },
+  "examplesPage": {
+    "metaTitle": "Ví dụ — Mọi người hỏi gì với Claude AI & ChatGPT về Telegram",
+    "metaDescription": "12 prompt sẵn sàng sử dụng cho Claude AI và ChatGPT để đọc các cuộc trò chuyện Telegram của bạn: tóm tắt buổi sáng, tìm tin nhắn, trích xuất dữ liệu, tra cứu người và nhiều hơn nữa.",
+    "heading": "Ví dụ thực tế",
+    "subheading": "Mười hai prompt sẵn sàng dán. Mỗi cái hoạt động sau khi kết nối Telegram qua Quickstart.",
+    "categoryLabel": "Danh mục",
+    "cat_briefing": "Tóm tắt",
+    "cat_search": "Tìm kiếm",
+    "cat_analytics": "Phân tích",
+    "cat_extract": "Trích xuất",
+    "cat_people": "Người",
+    "cat_media": "Phương tiện",
+    "tryThis": "Thử prompt này",
+    "items": {
+      "morning": {
+        "title": "Tóm tắt buổi sáng",
+        "description": "Bản tóm tắt hàng ngày các cuộc trò chuyện chưa đọc, với các mục khẩn cấp được đưa lên đầu.",
+        "prompt": "Tóm tắt các tin nhắn Telegram chưa đọc của tôi trong 12 giờ qua. Nhóm chúng theo cuộc trò chuyện, làm nổi bật bất cứ điều gì đề cập đến \"urgent\", \"deadline\", hoặc một ngày trong 48 giờ tới, và liệt kê mọi câu hỏi trực tiếp gửi đến tôi.",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "Tóm tắt hàng tuần từ một kênh bận rộn",
+        "description": "Cập nhật một kênh ồn ào mà không cần cuộn qua hàng trăm bài đăng.",
+        "prompt": "Xem các tin nhắn 7 ngày qua trong kênh Telegram \"AI News\" của tôi. Cho tôi 5 gạch đầu dòng về các chủ đề được thảo luận nhiều nhất, với một liên kết ví dụ cho mỗi chủ đề.",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "Tìm tin nhắn về hạn chót",
+        "description": "Xác định một tin nhắn quá khứ cụ thể mà không cần nhớ chính xác từ ngữ.",
+        "prompt": "Tìm tin nhắn trong cuộc trò chuyện công việc của chúng tôi nơi ai đó đề cập đến hạn chót dự án. Cho tôi xem ngày tháng, ai đã gửi, và 2 tin nhắn ngữ cảnh trước và sau.",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "Tìm các tài liệu được chia sẻ",
+        "description": "Liệt kê mọi tệp ai đó đã chia sẻ trong cuộc trò chuyện trong một khoảng thời gian.",
+        "prompt": "Cho tôi xem tất cả các tệp đính kèm PDF và DOCX được chia sẻ trong cuộc trò chuyện Telegram \"Design Team\" trong 30 ngày qua, sắp xếp mới nhất trước, với tên tệp và người đã gửi.",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "Tất cả các liên kết được chia sẻ tuần này",
+        "description": "Xây dựng danh sách đọc từ các liên kết cộng đồng của bạn đã chia sẻ.",
+        "prompt": "Liệt kê mọi URL được chia sẻ trong kênh Telegram \"Reading Group\" tuần này. Loại bỏ trùng lặp, nhóm theo tên miền, và thêm dấu thời gian tin nhắn cho mỗi cái.",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "Trích xuất các mục hành động",
+        "description": "Chuyển một chuỗi cuộc trò chuyện không chính thức thành danh sách TODO.",
+        "prompt": "Đọc 50 tin nhắn cuối cùng trong cuộc trò chuyện nhóm của tôi và trích xuất bất kỳ mục hành động nào. Đối với mỗi hành động, bao gồm người được giao, hạn chót nếu được đề cập, và mô tả một dòng.",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "Thành viên cộng đồng tích cực nhất",
+        "description": "Phát hiện những người giúp đỡ và lãnh đạo trong một nhóm cộng đồng.",
+        "prompt": "Trong nhóm cộng đồng Telegram của chúng tôi, liệt kê 10 thành viên tích cực nhất trong 30 ngày qua. Đối với mỗi người, cho biết họ đã gửi bao nhiêu tin nhắn và một tin nhắn đại diện gần đây.",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "Ai đã đề cập đến tôi",
+        "description": "Tìm các tin nhắn được gửi trực tiếp đến bạn.",
+        "prompt": "Cho tôi xem tất cả các tin nhắn trong 7 ngày qua nơi ai đó đề cập đến tôi bằng @username hoặc trả lời trực tiếp một trong các tin nhắn của tôi. Nhóm theo cuộc trò chuyện.",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "Hoạt động trò chuyện theo thời gian",
+        "description": "Xem khi nào cuộc trò chuyện bận rộn và yên tĩnh.",
+        "prompt": "Đối với cuộc trò chuyện \"Engineering Team\" của tôi, cho xem số lượng tin nhắn mỗi ngày trong 14 ngày qua. Cho tôi biết những ngày nào có đột biến hoặc im lặng bất thường.",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "Chưa đọc theo cuộc trò chuyện",
+        "description": "Phân loại hộp thư đến của bạn bằng một prompt.",
+        "prompt": "Liệt kê tất cả các cuộc trò chuyện Telegram của tôi hiện có tin nhắn chưa đọc, sắp xếp theo số lượng chưa đọc giảm dần. Đối với mỗi cuộc, cho xem tên cuộc trò chuyện và 3 tin nhắn chưa đọc đầu tiên.",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "Ảnh gia đình gần đây",
+        "description": "Lấy các bức ảnh được chia sẻ gần đây và xem chúng trực tiếp.",
+        "prompt": "Cho tôi xem các bức ảnh được gửi trong cuộc trò chuyện Telegram \"Family\" trong 3 ngày qua. Hiển thị chúng inline với ngày tháng và người đã gửi mỗi bức ảnh.",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "Phiên âm tin nhắn thoại",
+        "description": "Lướt qua các ghi chú thoại dài bằng cách đọc chúng dưới dạng văn bản.",
+        "prompt": "Tìm tất cả các tin nhắn thoại được gửi trong cuộc trò chuyện nhóm \"Coworking\" của tôi tuần này. Phiên âm từng tin nhắn và trình bày chúng dưới dạng danh sách theo thứ tự thời gian với người gửi và dấu thời gian.",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "Quickstart — Kết nối Telegram với Claude AI hoặc ChatGPT",
+    "metaDescription": "Hướng dẫn từng bước để kết nối tài khoản Telegram của bạn với Claude AI hoặc ChatGPT trong 30 giây. Đăng nhập mã QR, không cần API key.",
+    "heading": "Quickstart",
+    "subheading": "Kết nối Telegram của bạn trong chưa đầy một phút. Chọn trợ lý AI của bạn bên dưới.",
+    "tabClaudeTitle": "Cho Claude AI",
+    "tabClaudeDesc": "Thêm trình kết nối trong claude.ai · 5 bước · ~30 giây",
+    "tabClaudeCta": "Mở hướng dẫn Claude",
+    "tabChatGPTTitle": "Cho ChatGPT",
+    "tabChatGPTDesc": "Thêm dưới dạng ứng dụng trong ChatGPT · 3 bước · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "Mở hướng dẫn ChatGPT",
+    "needAccount": "Bạn sẽ cần một tài khoản Telegram trên điện thoại với phiên bản Telegram gần đây (để có sẵn tùy chọn đăng nhập QR).",
+    "claudeMetaTitle": "Claude AI Quickstart — Kết nối Telegram",
+    "claudeMetaDescription": "Kết nối Telegram với Claude.ai trong 5 bước qua menu Connectors. Đọc tin nhắn, tìm kiếm cuộc trò chuyện, lấy danh bạ.",
+    "claudeHeading": "Kết nối Telegram với Claude AI",
+    "claudeIntro": "Năm bước. Khoảng ba mươi giây. Không cần API key.",
+    "claudeStep1Title": "Mở cài đặt Claude.ai",
+    "claudeStep1Desc": "Đăng nhập vào claude.ai và mở Settings. Các gói Free, Pro, Max và Team đều hỗ trợ trình kết nối.",
+    "claudeStep2Title": "Đi tới Connectors",
+    "claudeStep2Desc": "Trong Settings, tìm phần Connectors và nhấp \"Add custom connector\".",
+    "claudeStep3Title": "Dán URL MCP",
+    "claudeStep3Desc": "Nhập URL bên dưới vào hộp thoại trình kết nối và nhấp Connect.",
+    "claudeStep4Title": "Phê duyệt OAuth + quét QR",
+    "claudeStep4Desc": "Claude.ai chuyển hướng đến màn hình đồng ý OAuth của chúng tôi. Nhấp Approve, sau đó mã QR xuất hiện. Mở Telegram → Cài đặt → Thiết bị → Liên kết Thiết bị Máy tính → quét mã QR.",
+    "claudeStep5Title": "Bắt đầu hỏi",
+    "claudeStep5Desc": "Claude.ai chuyển hướng trở lại; bạn sẽ thấy trạng thái \"Connected\" màu xanh lá. Yêu cầu nó đọc các cuộc trò chuyện của bạn: \"Tóm tắt tin nhắn chưa đọc của tôi\" hoạt động tốt như một prompt đầu tiên.",
+    "claudeTroubleshootHeading": "Xử lý sự cố",
+    "claudeTroubleshootQRTitle": "Mã QR đã hết hạn hoặc không quét được",
+    "claudeTroubleshootQRDesc": "Mã QR có hiệu lực ~30 giây. Làm mới hộp thoại trình kết nối và thử lại. Đảm bảo điện thoại của bạn có quyền truy cập internet khi quét.",
+    "claudeTroubleshootDisconnectedTitle": "Trình kết nối hiển thị \"disconnected\"",
+    "claudeTroubleshootDisconnectedDesc": "Mở trình kết nối trong Claude.ai và nhấp Reconnect — bạn sẽ nhận được mã QR mới. Các phiên cũng có thể bị thu hồi từ Telegram → Cài đặt → Thiết bị.",
+    "claudeTroubleshootChatsTitle": "Danh sách cuộc trò chuyện trống",
+    "claudeTroubleshootChatsDesc": "Nếu Claude nói rằng bạn không có cuộc trò chuyện nào, phiên Telegram của bạn có thể cần kích hoạt lại. Ngắt kết nối và kết nối lại từ claude.ai → Settings → Connectors.",
+    "chatgptMetaTitle": "ChatGPT Quickstart — Kết nối Telegram",
+    "chatgptMetaDescription": "Kết nối Telegram với ChatGPT trong 3 bước qua Apps Directory. Hỗ trợ các gói Plus, Pro, Team và Enterprise.",
+    "chatgptHeading": "Kết nối Telegram với ChatGPT",
+    "chatgptIntro": "Ba bước. Cần ChatGPT Plus, Pro, Team hoặc Enterprise (tính năng Apps).",
+    "chatgptStep1Title": "Bật Developer Mode",
+    "chatgptStep1Desc": "Trong ChatGPT Settings → Connectors → Advanced, bật Developer Mode. Điều này cho phép bạn thêm các ứng dụng MCP tùy chỉnh.",
+    "chatgptStep2Title": "Thêm URL ứng dụng",
+    "chatgptStep2Desc": "Trong Settings → Connectors → Create, chọn I trust this application, dán URL bên dưới, và nhấp Create.",
+    "chatgptStep3Title": "OAuth + quét QR",
+    "chatgptStep3Desc": "ChatGPT chuyển hướng đến màn hình OAuth của chúng tôi. Phê duyệt, sau đó quét QR với Telegram → Cài đặt → Thiết bị → Liên kết Thiết bị Máy tính. ChatGPT chuyển hướng trở lại và ứng dụng đã sẵn sàng.",
+    "chatgptTroubleshootHeading": "Xử lý sự cố",
+    "chatgptTroubleshootDoubleQRTitle": "Hai mã QR xuất hiện",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT đôi khi mở hai luồng OAuth song song khi kết nối lần đầu. Quét mã QR bất kỳ — luồng thứ hai tự động chuyển hướng đến phiên đầu tiên. Đóng tab trùng lặp không sao cả.",
+    "chatgptTroubleshootLinkNotFoundTitle": "\"Link not found\" sau khi khởi động lại",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT không tự động kết nối lại sau khi máy chủ khởi động lại. Ngắt kết nối và kết nối lại ứng dụng trong ChatGPT Settings → Apps để thiết lập lại luồng SSE.",
+    "urlLabel": "URL trình kết nối",
+    "copyLabel": "Sao chép",
+    "copiedLabel": "Đã sao chép!",
+    "backToOverview": "Quay lại Quickstart",
+    "oauthDocsHint": "Đang xây dựng client MCP của riêng bạn?",
+    "oauthDocsLink": "Xem tài liệu OAuth dành cho nhà phát triển →"
+  },
+  "oauthDocs": {
+    "metaTitle": "Tài liệu OAuth cho lập trình viên — MCP Telegram",
+    "metaDescription": "Xây dựng MCP client tùy chỉnh cho mcp-telegram.com — OAuth theo RFC 6749/7591/7636/8252 với PKCE và hỗ trợ redirect loopback.",
+    "backToQuickstart": "Quay lại Quickstart",
+    "heading": "OAuth cho MCP client tùy chỉnh",
+    "lead": "Nếu bạn đang xây dựng MCP client của riêng mình (CLI, SDK, plugin IDE), trang này mô tả cách triển khai OAuth của chúng tôi: các tiêu chuẩn được hỗ trợ, các endpoint, quy tắc redirect_uri và cách debug các lỗi thường gặp. Người dùng Claude.ai và ChatGPT không cần trang này — hãy dùng Quickstart.",
+    "rfcHeading": "Các tiêu chuẩn chúng tôi triển khai",
+    "rfcLead": "mcp-telegram.com tuân thủ đầy đủ các đặc tả OAuth mà hệ sinh thái MCP dựa vào — không có phần mở rộng độc quyền, không có shared secret nhúng vào client.",
+    "rfc6749": "OAuth 2.0 Authorization Framework — authorization code grant cơ bản kèm refresh token",
+    "rfc7591": "Dynamic Client Registration — bất kỳ client nào cũng có thể tự đăng ký tại /oauth/register mà không cần thỏa thuận trước",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — challenge S256 là bắt buộc với public client",
+    "rfc8252": "OAuth 2.0 for Native Apps — redirect URI loopback IP với độ linh hoạt cho port ephemeral",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — tài liệu discovery tại /.well-known/oauth-authorization-server",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — discovery ranh giới của MCP resource",
+    "endpointsHeading": "Các endpoint",
+    "endpointMetadata": "Metadata của authorization server (RFC 8414)",
+    "endpointRegister": "Dynamic client registration (RFC 7591)",
+    "endpointAuthorize": "Authorization endpoint",
+    "endpointToken": "Token endpoint",
+    "endpointMcp": "MCP resource (Streamable HTTP)",
+    "copyLabel": "Sao chép",
+    "copiedLabel": "Đã sao chép",
+    "flowHeading": "Authorization code flow với PKCE",
+    "flowLead": "Flow chuẩn RFC 6749 §4.1 + RFC 7636. Không có gì bất ngờ — nếu thư viện OAuth của bạn xử lý được \"authorization code + PKCE\" thì nó sẽ chạy.",
+    "flowStep1Title": "Đăng ký client của bạn",
+    "flowStep1Desc": "POST /oauth/register với { redirect_uris: [\"http://127.0.0.1:<port>/callback\"], client_name: \"tên-client-của-bạn\" }. Server trả về client_id + client_secret (secret là tùy chọn với public PKCE client nhưng nhận được cũng không sao).",
+    "flowStep2Title": "Tạo cặp PKCE",
+    "flowStep2Desc": "Tạo một code_verifier ngẫu nhiên dài 43–128 ký tự, sau đó tính code_challenge = BASE64URL(SHA256(code_verifier)). Lưu verifier ở local để dùng cho bước 4.",
+    "flowStep3Title": "Mở /oauth/authorize trong trình duyệt",
+    "flowStep3Desc": "Redirect người dùng đến /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256. Server sẽ hiển thị mã QR; người dùng quét nó trong ứng dụng Telegram để xác thực.",
+    "flowStep4Title": "Nhận authorization code",
+    "flowStep4Desc": "Sau khi quét QR, server redirect về redirect_uri của bạn với ?code=...&state=.... Hãy kiểm tra tham số state trùng khớp với giá trị bạn đã gửi đi.",
+    "flowStep5Title": "Đổi code lấy token",
+    "flowStep5Desc": "POST /oauth/token với grant_type=authorization_code, code, redirect_uri, code_verifier, client_id. Bạn nhận được access_token (TTL 10 năm — xem Token Lifetime bên dưới) và refresh_token. Dùng access_token làm Authorization: Bearer ... trên các request tới /mcp.",
+    "redirectUriHeading": "Quy tắc matching redirect_uri",
+    "redirectUriLead": "Chúng tôi tuân thủ nghiêm ngặt RFC 8252 §7.3 và §8.4. Thuật toán matching phụ thuộc vào việc URI đã đăng ký có phải là literal IP loopback hay không.",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 hoặc http://[::1])",
+    "redirectUriLoopbackDesc": "Nếu bạn đăng ký URI loopback, redirect_uri tại thời điểm authorize phải khớp chính xác về scheme, host, path và query — nhưng port có thể khác. RFC 8252 §7.3 yêu cầu điều này vì native client gắn vào một port ephemeral do OS cấp, có thể thay đổi giữa các lần chạy.",
+    "redirectUriLoopbackRule1": "Đã đăng ký http://127.0.0.1:36201/callback khớp với http://127.0.0.1:50000/callback tại thời điểm authorize ✅",
+    "redirectUriLoopbackRule2": "Đã đăng ký http://127.0.0.1:36201/callback KHÔNG khớp với http://127.0.0.1:50000/different-path — path phải chính xác",
+    "redirectUriLoopbackRule3": "Đã đăng ký http://[::1]:36201/cb KHÔNG khớp với http://127.0.0.1:36201/cb — loopback IPv4 và IPv6 là hai định danh riêng biệt",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "Yêu cầu khớp chính xác từng byte, bao gồm path, query và port (RFC 6749 §3.1.2). Không có độ linh hoạt.",
+    "redirectUriLocalhostTitle": "localhost (KHÔNG khuyến khích)",
+    "redirectUriLocalhostDesc": "Chúng tôi coi http://localhost như một hostname thông thường — yêu cầu khớp chính xác, không có độ linh hoạt cho port. RFC 8252 §8.3 khuyến nghị dùng literal IP (127.0.0.1 / [::1]) thay vì localhost vì việc phân giải DNS phụ thuộc vào cách triển khai.",
+    "pkceHeading": "PKCE là bắt buộc",
+    "pkceDesc": "code_challenge_method=S256 là bắt buộc trong mọi authorize request. Method plain bị từ chối. Nếu bạn bỏ qua hoàn toàn code_challenge, bước trao đổi /token sẽ thất bại tại bước xác minh code_verifier.",
+    "tokenLifetimeHeading": "Thời gian sống của token",
+    "tokenLifetimeDesc": "TTL của access_token được đặt dài có chủ ý (10 năm) vì một số MCP client không lưu refresh_token một cách đáng tin cậy. refresh_token vẫn được phát hành và xoay vòng sau mỗi lần refresh (RFC 6819 §5.2.2.3). Người dùng có thể thu hồi toàn bộ token bất cứ lúc nào tại /my/sessions hoặc bằng cách đăng xuất khỏi Telegram. Người dùng cũng có thể POST tường minh tới /oauth/revoke (RFC 7009) để kết thúc một session.",
+    "troubleshootHeading": "Các lỗi thường gặp",
+    "troubleshootInvalidRedirectTitle": "HTTP 400 \"Invalid redirect_uri\" tại /oauth/authorize",
+    "troubleshootInvalidRedirectDesc": "Tham số query redirect_uri không khớp với bất kỳ URI nào đã đăng ký cho client_id này. Với loopback client: hãy kiểm tra scheme + host + path + query khớp chính xác (chỉ port là linh hoạt). Với HTTPS client: cần bằng nhau từng byte — chú ý dấu gạch chéo cuối và khác biệt URL-encoding.",
+    "troubleshootUnknownClientTitle": "HTTP 400 \"Unknown client\"",
+    "troubleshootUnknownClientDesc": "client_id không tồn tại trong database của chúng tôi. Có thể bạn đã bỏ qua bước /oauth/register, phản hồi đăng ký bị mất trước khi bạn lưu client_id, hoặc client đã bị người dùng thu hồi qua /my/clients.",
+    "troubleshootNeedsAuthTitle": "Client liên tục hiển thị \"Needs Auth\"",
+    "troubleshootNeedsAuthDesc": "Nếu client của bạn lưu access_token nhưng không lưu refresh_token, bạn sẽ thấy điều này khi access_token hết hạn. Access token của chúng tôi có TTL 10 năm chính là để giảm thiểu vấn đề này, nhưng nếu client của bạn tự làm token hết hạn ở phía client sau một khoảng thời gian ngắn hơn, bạn cần lưu refresh_token hoặc gọi /oauth/revoke + re-auth theo yêu cầu.",
+    "testedClientsHeading": "Các client đã kiểm thử",
+    "testedClientsLead": "Đã xác nhận tương thích với server của chúng tôi. Nếu bạn xây dựng cái gì đó mới và nó hoạt động, hãy gửi PR để bổ sung vào danh sách này.",
+    "testedClientClaude": "Claude.ai web — qua MCP connector tích hợp sẵn",
+    "testedClientChatGPT": "ChatGPT Apps — qua MCP connector tích hợp sẵn",
+    "testedClientHermes": "Hermes Agent — CLI MCP client mã nguồn mở (RFC 8252 loopback flow)",
+    "testedClientCursor": "Cursor MCP — plugin IDE (RFC 8252 loopback flow)",
+    "testedClientGeneric": "Bất kỳ client nào tuân thủ RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252 đều có thể hoạt động mà không cần thay đổi code ở phía chúng tôi.",
+    "multiAccountHeading": "Nhiều tài khoản Telegram trên một kết nối OAuth",
+    "multiAccountLead": "Kể từ v2.32.0, một kết nối OAuth có thể giữ nhiều danh tính Telegram và chuyển đổi giữa chúng chỉ bằng một lệnh gọi tool — không cần chu kỳ Disconnect/Connect, không cần đăng ký client mới.",
+    "multiAccountStep1Title": "Liệt kê các tài khoản đã gắn",
+    "multiAccountStep1Desc": "Gọi telegram-accounts-list. Bạn sẽ thấy tài khoản primary (đã gắn OAuth) được đánh dấu bằng ⭐ nếu nó đang hoạt động, cùng với mọi tài khoản phụ mà bạn đã thêm.",
+    "multiAccountStep2Title": "Gắn thêm một tài khoản",
+    "multiAccountStep2Desc": "Gọi telegram-accounts-add với một label tùy chọn (ví dụ \"testing\"). Tool trả về một URL dùng một lần (TTL 10 phút) — mở URL đó trên thiết bị bất kỳ và quét mã QR bằng tài khoản Telegram mà bạn muốn thêm.",
+    "multiAccountStep3Title": "Chuyển tài khoản đang hoạt động",
+    "multiAccountStep3Desc": "Gọi telegram-accounts-switch với identifier=label, @username, account_id, hoặc 'primary'. Lệnh gọi tool telegram-* tiếp theo sẽ sử dụng tài khoản đó ngay lập tức. Không cần reconnect.",
+    "multiAccountStep4Title": "Gỡ một tài khoản phụ",
+    "multiAccountStep4Desc": "Gọi telegram-accounts-remove identifier=… trên một tài khoản phụ. Bản thân tài khoản Telegram KHÔNG bị đăng xuất — chỉ liên kết tại đây bị gỡ bỏ. Tài khoản primary không thể gỡ theo cách này; hãy sử dụng luồng Disconnect của client để đăng xuất hoàn toàn.",
+    "multiAccountSecurityNote": "Mỗi kết nối OAuth được cô lập: các tài khoản bạn gắn qua Hermes sẽ không nhìn thấy được từ Claude.ai hay ChatGPT, ngay cả khi đó là cùng một danh tính Telegram. Để kết nối các tài khoản khác nhau với các MCP client khác nhau, hãy đăng ký từng client riêng biệt và sử dụng telegram-accounts-add bên trong session của chính nó."
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "Khám phá các tính năng",
+      "lead": "Sau khi kết nối, các hướng dẫn này cho biết cách yêu cầu AI sử dụng những công cụ phổ biến nhất.",
+      "cta": "Mở hướng dẫn →",
+      "multiAccountTitle": "Nhiều tài khoản",
+      "multiAccountDesc": "Thêm nhiều tài khoản Telegram vào một trình kết nối và chuyển đổi chỉ bằng một lệnh.",
+      "storiesTitle": "Stories",
+      "storiesDesc": "Đọc bảng tin, xem ai đã xem của bạn, đăng và ghim các điểm nổi bật.",
+      "uploadsTitle": "Tệp & giọng nói",
+      "uploadsDesc": "Gửi tài liệu, ảnh, ghi chú thoại và album — từ máy tính của bạn hoặc từ một URL."
+    },
+    "multiAccount": {
+      "metaTitle": "Kết nối nhiều tài khoản Telegram với Claude AI & ChatGPT",
+      "metaDescription": "Thêm nhiều tài khoản Telegram vào một kết nối AI và chuyển đổi giữa chúng bằng một lệnh — không cần Disconnect/Connect. Cá nhân + công việc + thử nghiệm trong cùng một cuộc trò chuyện.",
+      "backToOverview": "Quay lại Quickstart",
+      "heading": "Nhiều tài khoản Telegram trong một AI",
+      "intro": "Kết nối một lần qua Quickstart, sau đó gắn thêm các tài khoản Telegram khác (cá nhân, công việc, thử nghiệm) vào cùng một kết nối Claude AI hoặc ChatGPT. Chuyển đổi tài khoản mà lệnh tool tiếp theo sử dụng chỉ bằng một câu lệnh — không cần chu trình Disconnect/Connect.",
+      "step1Title": "Kết nối tài khoản đầu tiên",
+      "step1Desc": "Hoàn tất Quickstart cho Claude AI hoặc ChatGPT. Tài khoản bạn quét mã QR sẽ trở thành tài khoản primary — đó là tài khoản OAuth được ràng buộc, được đánh dấu ⭐ trong danh sách tài khoản.",
+      "step2Title": "Yêu cầu AI thêm một tài khoản khác",
+      "step2Desc": "Nói: \"Thêm một tài khoản Telegram thứ hai, đặt nhãn 'work'.\" AI sẽ gọi telegram-accounts-add và trả về một URL dùng một lần. URL có hiệu lực trong 10 phút và hoạt động trên bất kỳ thiết bị nào — mở nó trong trình duyệt để thấy mã QR.",
+      "step3Title": "Quét mã QR bằng tài khoản mới",
+      "step3Desc": "Mở Telegram trên điện thoại có tài khoản bạn muốn thêm. Settings → Devices → Link Desktop Device → quét mã QR. Tài khoản sẽ được liên kết, được gán nhãn bạn đã chọn và lập tức trở thành active.",
+      "step4Title": "Chuyển đổi giữa các tài khoản",
+      "step4Desc": "Nói: \"Chuyển sang tài khoản primary của tôi\" hoặc \"Chuyển sang tài khoản 'work'.\" AI gọi telegram-accounts-switch và lệnh tool tiếp theo sẽ sử dụng tài khoản đó. Dùng \"liệt kê các tài khoản Telegram của tôi\" để xem những tài khoản nào đang được gắn.",
+      "step5Title": "Gỡ một tài khoản khi xong việc",
+      "step5Desc": "Nói: \"Gỡ tài khoản Telegram 'work'.\" AI gọi telegram-accounts-remove. Chỉ liên kết tại đây bị gỡ — bản thân tài khoản Telegram KHÔNG bị đăng xuất. Tài khoản primary không thể gỡ theo cách này; hãy dùng luồng Disconnect trong client AI của bạn.",
+      "promptsHeading": "Thử các prompt này",
+      "prompt1": "Liệt kê các tài khoản Telegram của tôi và cho tôi biết tài khoản nào đang active",
+      "prompt2": "Thêm một tài khoản Telegram mới, đặt nhãn 'testing'",
+      "prompt3": "Chuyển sang @my_work_username và tóm tắt các tin nhắn chưa đọc",
+      "troubleshootHeading": "Khắc phục sự cố",
+      "troubleshoot1Title": "\"URL này đã hết hạn\"",
+      "troubleshoot1Desc": "URL thêm tài khoản chỉ dùng một lần và hết hạn sau 10 phút. Hãy yêu cầu AI tạo URL mới bằng telegram-accounts-add.",
+      "troubleshoot2Title": "Đã thử thêm tài khoản primary của tôi làm secondary",
+      "troubleshoot2Desc": "Luồng thêm tài khoản từ chối ràng buộc cùng một danh tính Telegram làm cả primary lẫn secondary — nó sẽ tạo bản trùng. Hãy quét bằng một tài khoản Telegram khác, hoặc dùng trực tiếp primary hiện có (luôn sẵn dùng).",
+      "troubleshoot3Title": "Đã chuyển nhưng phản hồi tiếp theo vẫn dùng nhầm tài khoản",
+      "troubleshoot3Desc": "Xác nhận bằng \"hiện đang active tài khoản Telegram nào?\" — AI gọi telegram-accounts-current và hiển thị trạng thái thực. Nếu chuyển đổi không có hiệu lực, có thể identifier đã khớp nhầm tài khoản; hãy thử account_id dạng số lấy từ danh sách tài khoản."
+    },
+    "stories": {
+      "metaTitle": "Đọc và đăng Telegram Stories với Claude AI & ChatGPT",
+      "metaDescription": "Đọc stories từ liên hệ và kênh, xem ai đã xem stories của bạn, đăng story mới và ghim nổi bật — tất cả qua Claude AI hoặc ChatGPT.",
+      "backToOverview": "Quay lại Quickstart",
+      "heading": "Telegram Stories trong AI của bạn",
+      "intro": "Stories mà các liên hệ và kênh bạn theo dõi đã đăng, danh sách người xem cho các story bạn đã đăng, cùng công cụ để đăng, ghim, sửa và xóa story của riêng bạn — tất cả đều có sẵn dưới dạng tool AI.",
+      "step1Title": "Đọc stories từ feed của bạn",
+      "step1Desc": "Nói: \"Hiển thị cho tôi các stories đang hoạt động từ những người tôi theo dõi.\" AI gọi telegram-get-all-stories và trả về metadata gọn (id, ngày, ngày hết hạn, chú thích, loại media, các bộ đếm) cho mỗi story hiện có trong feed của bạn. Hỗ trợ phân trang — yêu cầu thêm để tải các mục cũ hơn.",
+      "step2Title": "Xem ai đã xem story của bạn",
+      "step2Desc": "Nói: \"Liệt kê người xem story mới nhất của tôi.\" AI gọi telegram-get-story-views và trả về danh sách người xem kèm emoji phản ứng (nếu có) và ngày xem, cùng tổng số lượt xem, chia sẻ và phản ứng. Lưu ý: tài khoản không Premium có thể không nhận được danh sách người xem đầy đủ, và stories rất cũ có thể đã mất dữ liệu người xem.",
+      "step3Title": "Đăng một story mới",
+      "step3Desc": "Tải lên ảnh hoặc video ngắn trước (mở mcp-telegram.com/my/upload, thả file vào, sao chép uploadId) hoặc truyền vào một URL https:// mà cloud có thể fetch. Sau đó nói: \"Đăng một story mới lên hồ sơ của tôi từ uploadId này.\" AI gọi telegram-send-story. Các quy tắc riêng tư (everyone / contacts / close friends) được truyền vào một cách tường minh.",
+      "step4Title": "Ghim nổi bật hoặc chỉnh chú thích",
+      "step4Desc": "Nói: \"Ghim story 12345 lên hồ sơ của tôi.\" AI gọi telegram-toggle-story-pinned (có thể ghim tối đa 3 stories). Để chỉnh chú thích: \"Đổi chú thích story 12345 thành 'Chú thích mới'\" — AI gọi telegram-edit-story. Việc thay thế file media không được hỗ trợ trên cloud; hãy đăng story mới thay thế.",
+      "promptsHeading": "Thử các prompt này",
+      "prompt1": "Hiển thị cho tôi các stories đang hoạt động từ liên hệ, sau đó đọc to chúng lên",
+      "prompt2": "Ai đã xem story cuối của tôi? Nhóm người xem theo emoji phản ứng.",
+      "prompt3": "Liệt kê các stories đã ghim của tôi và hỏi xem tôi có muốn bỏ ghim cái nào không",
+      "troubleshootHeading": "Khắc phục sự cố",
+      "troubleshoot1Title": "Danh sách người xem trống trên story của tôi",
+      "troubleshoot1Desc": "Hai nguyên nhân phổ biến: (1) Telegram chỉ giữ danh sách người xem đầy đủ trong một khoảng thời gian giới hạn, và stories rất cũ có thể đã mất; (2) một số tài khoản (không Premium) không nhận được danh sách đầy đủ. Tổng số (viewsCount, reactionsCount) vẫn được trả về.",
+      "troubleshoot2Title": "Không thể đổi file media trong một story hiện có",
+      "troubleshoot2Desc": "telegram-edit-story có thể cập nhật chú thích và quy tắc riêng tư, nhưng cloud từ chối tường minh việc thay thế file media (vì sẽ phải re-upload bytes qua filesystem). Hãy xóa story cũ và đăng story mới thay thế."
+    },
+    "uploads": {
+      "metaTitle": "Gửi file, voice notes và album từ Claude AI & ChatGPT sang Telegram",
+      "metaDescription": "Gửi tài liệu, ảnh, voice notes và album đến bất kỳ chat Telegram nào qua Claude AI hoặc ChatGPT — từ máy tính của bạn hoặc trực tiếp từ một URL.",
+      "backToOverview": "Quay lại Quickstart",
+      "heading": "Gửi file & voice sang Telegram",
+      "intro": "Tài liệu, ảnh, voice notes, video notes tròn, album, thậm chí stories và ảnh hồ sơ mới — bất cứ thứ gì có byte đính kèm. AI gửi chúng thay mặt bạn, từ một file bạn đã tải lên một lần, hoặc trực tiếp từ một URL https:// công khai.",
+      "step1Title": "Chọn cách đưa byte vào",
+      "step1Desc": "Hai đường: (1) tải lên một file một lần tại mcp-telegram.com/my/upload, sao chép uploadId được trả về và tham chiếu trong các prompt; hoặc (2) đưa cho AI một URL https:// trỏ tới file — cloud sẽ fetch về (có bảo vệ SSRF, nên địa chỉ cục bộ/nội bộ bị chặn). Kích thước file tối đa khoảng 50 MB.",
+      "step2Title": "Gửi một file hoặc voice note đơn lẻ",
+      "step2Desc": "Nói: \"Gửi PDF này cho @friend\" kèm uploadId hoặc URL. AI gọi telegram-send-file. Đối với tin nhắn thoại (ưu tiên OGG/Opus, M4A/MP3 cũng được) dùng telegram-send-voice. Đối với video tròn dùng telegram-send-video-note.",
+      "step3Title": "Gửi một album gồm 1-10 ảnh hoặc video",
+      "step3Desc": "Nói: \"Gửi 5 ảnh này vào chat gia đình dưới dạng album, kèm chú thích.\" AI gọi telegram-send-album. Mỗi mục có uploadId-hoặc-URL riêng và chú thích tùy chọn. Chú thích của mục đầu tiên xuất hiện làm chú thích album trong Telegram.",
+      "step4Title": "Đặt ảnh hồ sơ mới",
+      "step4Desc": "Nói: \"Đặt cái này làm ảnh hồ sơ Telegram của tôi\" kèm uploadId hoặc URL. AI gọi telegram-set-profile-photo. Ảnh và MP4 ngắn đều hoạt động. Dùng fallback:true nếu bạn muốn ảnh được hiển thị khi tài khoản của bạn ở chế độ riêng tư.",
+      "promptsHeading": "Thử các prompt này",
+      "prompt1": "Gửi file tại https://example.com/contract.pdf cho @lawyer",
+      "prompt2": "Tạo một album từ 4 ảnh tôi đã tải lên và đăng nó vào chat gia đình với chú thích 'Chuyến đi cuối tuần'",
+      "prompt3": "Đặt ảnh hồ sơ mới của tôi từ uploadId abc123",
+      "troubleshootHeading": "Khắc phục sự cố",
+      "troubleshoot1Title": "Fetch URL thất bại với \"address not allowed\"",
+      "troubleshoot1Desc": "Bộ chắn SSRF chặn các URL phân giải về địa chỉ IP riêng, link-local, loopback hoặc metadata. Hãy dùng URL https:// công khai, hoặc tải file lên trước qua /my/upload và tham chiếu uploadId.",
+      "troubleshoot2Title": "File quá lớn",
+      "troubleshoot2Desc": "Mức tải lên trên cloud bị giới hạn khoảng 50 MB. Với file lớn hơn, hãy host trên máy chủ công khai và truyền URL https:// — bản thân Telegram hỗ trợ tới 2 GB, giới hạn cloud chỉ áp dụng cho bước upload.",
+      "troubleshoot3Title": "uploadId hết hạn hoặc không tìm thấy",
+      "troubleshoot3Desc": "Các upload đang chờ chỉ được giữ trong một khoảng ngắn sau /my/upload. Nếu bạn dùng quá muộn, hãy tải lên lại và dùng uploadId mới."
+    }
+  },
+  "consent": {
+    "title": "Chúng tôi sử dụng phân tích",
+    "text": "Chúng tôi sử dụng Yandex.Metrika và Google Analytics để hiểu cách trang web được sử dụng. Sẽ không có hoạt động theo dõi nào cho đến khi bạn đồng ý.",
+    "accept": "Đồng ý",
+    "decline": "Từ chối",
+    "privacyLink": "Chính sách quyền riêng tư"
+  },
+  "privacyPage": {
+    "title": "Chính sách quyền riêng tư",
+    "metaDescription": "Chính sách quyền riêng tư cho trình kết nối Telegram MCP được lưu trữ {brand}.",
+    "lastUpdated": "Cập nhật lần cuối: {date}",
+    "updatedDate": "Ngày 2 tháng 6 năm 2026",
+    "overview": {
+      "heading": "Tổng quan",
+      "body": "{brand} (<host>{hostLabel}</host>) là một trình kết nối được lưu trữ, cho phép các trợ lý AI (Claude, ChatGPT) truy cập tài khoản Telegram của bạn thông qua giao thức MCP. Quyền riêng tư của bạn rất quan trọng đối với chúng tôi. Chính sách này giải thích chúng tôi thu thập dữ liệu gì, sử dụng như thế nào và các quyền của bạn."
+    },
+    "collect": {
+      "heading": "Những gì chúng tôi thu thập",
+      "items": {
+        "0": {
+          "term": "Dữ liệu phiên Telegram",
+          "desc": "Một mã thông báo phiên được mã hóa được lưu trữ trên máy chủ của chúng tôi để bạn luôn được kết nối giữa các yêu cầu. Nó sẽ bị xóa khi bạn ngắt kết nối."
+        },
+        "1": {
+          "term": "Nhật ký sử dụng",
+          "desc": "Chúng tôi ghi lại những công cụ MCP nào được gọi (ví dụ: \"list-chats\", \"read-messages\"), dấu thời gian và ID người dùng Telegram của bạn. Chúng tôi <em>không</em> ghi lại nội dung tin nhắn, tên cuộc trò chuyện hoặc bất kỳ dữ liệu cá nhân nào từ các cuộc trò chuyện của bạn."
+        },
+        "2": {
+          "term": "Mã thông báo OAuth",
+          "desc": "Mã thông báo tạm thời để xác thực ứng dụng AI của bạn (Claude/ChatGPT) với máy chủ của chúng tôi. Được lưu trong bộ nhớ, không được lưu trữ lâu dài."
+        }
+      }
+    },
+    "analytics": {
+      "heading": "Phân tích trang web",
+      "body": "Trang web công khai của chúng tôi (không phải bản thân trình kết nối MCP) sử dụng <metrikaHref>Yandex.Metrika</metrikaHref> và <gaHref>Google Analytics</gaHref> để hiểu cách khách truy cập sử dụng trang web. Những công cụ này thiết lập cookie và có thể ghi lại dữ liệu sử dụng đã được ẩn danh. <strong>Chúng chỉ chạy sau khi bạn chấp nhận biểu ngữ đồng ý</strong> — nếu bạn từ chối, không có tập lệnh phân tích nào được tải và không có cookie nào được thiết lập.",
+      "items": {
+        "0": {
+          "term": "Phạm vi áp dụng",
+          "desc": "Chỉ trang web tiếp thị/tài liệu. Dữ liệu Telegram và các yêu cầu MCP của bạn không bao giờ được gửi đến bất kỳ dịch vụ phân tích nào."
+        },
+        "1": {
+          "term": "Yandex.Metrika",
+          "desc": "Bao gồm Webvisor (phát lại phiên đã ẩn danh của các tương tác trên trang) và bản đồ nhấp chuột. Các trường biểu mẫu được che theo mặc định; các trang của chúng tôi không chứa biểu mẫu nhập liệu với dữ liệu cá nhân."
+        },
+        "2": {
+          "term": "Từ chối",
+          "desc": "Từ chối biểu ngữ đồng ý, xóa cookie/localStorage <strong>mcpt-consent</strong> để được hỏi lại, hoặc chặn các tên miền phân tích trong trình duyệt của bạn."
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "Những gì chúng tôi KHÔNG thu thập",
+      "items": {
+        "0": "Nội dung tin nhắn, tệp phương tiện hoặc lịch sử trò chuyện",
+        "1": "Số điện thoại, danh sách liên hệ hoặc dữ liệu hồ sơ",
+        "2": "Mật khẩu hoặc mã 2FA của Telegram"
+      },
+      "twoFactorNote": "Nếu tài khoản của bạn dùng mật khẩu đám mây Telegram (2FA), mật khẩu đó <strong>chỉ</strong> được dùng để hoàn tất đăng nhập — nó đi qua máy chủ của chúng tôi trong bộ nhớ trong suốt quá trình kiểm tra và <strong>không bao giờ được lưu trữ hay ghi log</strong>."
+    },
+    "dataFlow": {
+      "heading": "Cách dữ liệu của bạn luân chuyển",
+      "body": "Khi bạn yêu cầu Claude hoặc ChatGPT đọc tin nhắn Telegram của bạn, ứng dụng AI sẽ gửi một yêu cầu đến máy chủ của chúng tôi. Máy chủ của chúng tôi lấy dữ liệu từ API của Telegram bằng phiên của bạn, trả lại cho ứng dụng AI và không lưu giữ nó. Nội dung tin nhắn đi qua máy chủ của chúng tôi nhưng <strong>không được lưu trữ hoặc ghi lại</strong>."
+    },
+    "retention": {
+      "heading": "Lưu giữ dữ liệu",
+      "items": {
+        "0": {
+          "term": "Mã thông báo phiên",
+          "desc": "Bị xóa khi bạn ngắt kết nối hoặc sau một thời gian không hoạt động."
+        },
+        "1": {
+          "term": "Nhật ký sử dụng",
+          "desc": "Được lưu giữ để phân tích và giới hạn tốc độ. Không có nội dung cá nhân."
+        },
+        "2": {
+          "term": "Dữ liệu OAuth",
+          "desc": "Chỉ trong bộ nhớ, bị xóa khi máy chủ khởi động lại."
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "Bên thứ ba",
+      "body": "Chúng tôi không bán, chia sẻ hoặc chuyển giao dữ liệu Telegram của bạn cho bên thứ ba. Dữ liệu Telegram của bạn chỉ được truy cập thông qua API Telegram MTProto chính thức thay mặt cho bạn. Ứng dụng AI (Anthropic/OpenAI) nhận dữ liệu Telegram của bạn như một phần của cuộc trò chuyện — chính sách quyền riêng tư của họ áp dụng cho việc xử lý đó. Các nhà cung cấp phân tích trang web (Yandex, Google) chỉ nhận dữ liệu sử dụng trang web đã được ẩn danh, không bao giờ nhận dữ liệu Telegram của bạn."
+    },
+    "security": {
+      "heading": "Bảo mật",
+      "body": "Tất cả các kết nối đều sử dụng TLS (HTTPS). Các phiên Telegram được mã hóa. Máy chủ chạy trên hạ tầng chuyên dụng với quyền truy cập bị giới hạn cho người vận hành. Chúng tôi tuân theo các phương pháp bảo mật tốt nhất cho việc quản lý phiên và lưu trữ thông tin xác thực."
+    },
+    "rights": {
+      "heading": "Quyền của bạn",
+      "items": {
+        "0": {
+          "term": "Ngắt kết nối bất cứ lúc nào",
+          "desc": "Gỡ bỏ trình kết nối trong cài đặt Claude/ChatGPT. Phiên của bạn sẽ bị xóa ngay lập tức."
+        },
+        "1": {
+          "term": "Xóa dữ liệu",
+          "desc": "Liên hệ với chúng tôi để yêu cầu xóa hoàn toàn bất kỳ dữ liệu nào đã lưu trữ."
+        },
+        "2": {
+          "term": "Tùy chọn tự lưu trữ",
+          "desc": "Sử dụng <repo>phiên bản mã nguồn mở</repo> để chạy mọi thứ trên máy của riêng bạn mà không có dữ liệu nào rời khỏi thiết bị của bạn."
+        }
+      }
+    },
+    "openSource": {
+      "heading": "Mã nguồn mở",
+      "body": "Máy chủ là mã nguồn mở theo giấy phép MIT tại <repo>{repoLabel}</repo>. Bạn có thể kiểm tra chính xác dữ liệu nào được truy cập và bằng cách nào."
+    },
+    "contact": {
+      "heading": "Liên hệ",
+      "body": "Có câu hỏi về chính sách này? Liên hệ với chúng tôi qua <issues>{issuesLabel}</issues>",
+      "telegram": "hoặc Telegram <tg>@{handle}</tg>",
+      "email": "hoặc email <mail>{address}</mail>"
+    }
+  }
+}

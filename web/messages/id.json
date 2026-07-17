@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "sourceSha": "b794801",
+    "sourceFile": "en.json",
+    "translatedAt": "2026-05-10T20:22:30Z",
+    "model": "claude-opus-4-7-inline",
+    "autoTranslated": true,
+    "retranslatedAt": "2026-05-20T18:00:00Z"
+  },
+  "metadata": {
+    "siteTitle": "MCP Telegram — Telegram Anda di Claude AI & ChatGPT",
+    "siteDescription": "Hubungkan Telegram Anda ke Claude AI atau ChatGPT. Baca pesan, cari obrolan, kirim balasan, dan beri reaksi — semuanya dari AI dengan satu klik."
+  },
+  "nav": {
+    "features": "Fitur",
+    "howItWorks": "Cara kerja",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "quickstart": "Mulai cepat",
+    "examples": "Contoh"
+  },
+  "hero": {
+    "titleStart": "Telegram Anda di",
+    "titleClaude": "Claude AI",
+    "titleAnd": "&",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "Baca pesan, cari obrolan, kirim balasan, beri reaksi pada postingan — semuanya dari Claude.ai atau ChatGPT. Hubungkan dalam 30 detik dengan kode QR.",
+    "ctaQuickstart": "Mulai dalam 30 detik"
+  },
+  "features": {
+    "heading": "Apa yang dapat Anda lakukan",
+    "subheading": "Baca obrolan Anda, kirim balasan, beri reaksi pada postingan — akun Anda, kendali Anda",
+    "readMessagesTitle": "Baca pesan",
+    "readMessagesDesc": "Telusuri pesan dari obrolan mana pun dengan filter tanggal dan paginasi",
+    "searchTitle": "Cari semuanya",
+    "searchDesc": "Pencarian teks lengkap di obrolan, pesan, kontak, dan kanal",
+    "analyticsTitle": "Analitik obrolan",
+    "analyticsDesc": "Dapatkan info obrolan, daftar anggota, jumlah belum dibaca, dan metadata lengkap",
+    "mediaTitle": "Lihat media",
+    "mediaDesc": "Unduh dan lihat foto secara inline langsung di percakapan AI",
+    "contactsTitle": "Kontak & anggota",
+    "contactsDesc": "Akses daftar kontak Anda dan daftar anggota grup/kanal",
+    "writeTitle": "Kirim & reaksi",
+    "writeDesc": "Balas pesan, kirim foto, tambahkan reaksi, dan perbarui draf",
+    "multiAccountTitle": "Beberapa akun",
+    "multiAccountDesc": "Hubungkan beberapa akun Telegram ke satu asisten AI dan beralih di antaranya dengan satu perintah",
+    "storiesTitle": "Stories",
+    "storiesDesc": "Baca, posting, edit, dan tinjau siapa yang melihat stories Anda — untuk akun Anda dan kanal yang Anda kelola",
+    "uploadsTitle": "File & suara",
+    "uploadsDesc": "Kirim dokumen, foto, pesan suara, dan album dari komputer Anda atau dari URL"
+  },
+  "examples": {
+    "heading": "Apa yang ditanyakan orang",
+    "subheading": "Prompt nyata yang dapat Anda gunakan langsung setelah terhubung",
+    "morningTitle": "Briefing pagi",
+    "morningPrompt": "Ringkas pesan saya yang belum dibaca dan sorot apa pun yang mendesak",
+    "findTitle": "Temukan apa saja",
+    "findPrompt": "Cari pesan tentang tenggat proyek di obrolan kerja kami",
+    "extractTitle": "Ekstrak data",
+    "extractPrompt": "Daftarkan semua tautan yang dibagikan di kanal desain minggu ini",
+    "peopleTitle": "Cari orang",
+    "peoplePrompt": "Siapa anggota paling aktif di grup komunitas kami?",
+    "overviewTitle": "Ringkasan obrolan",
+    "overviewPrompt": "Berikan saya ringkasan tentang apa yang terjadi di obrolan tim hari ini",
+    "mediaTitle": "Tinjau media",
+    "mediaPrompt": "Tunjukkan foto yang dikirim di obrolan keluarga kemarin",
+    "ctaSeeAll": "Lihat semua contoh"
+  },
+  "howItWorks": {
+    "heading": "Cara kerja",
+    "subheading": "Tiga langkah, 30 detik, tanpa perlu API key",
+    "step1Title": "Tambahkan konektor",
+    "step1Desc": "Klik \"Connect\" di Claude.ai atau tambahkan sebagai aplikasi di ChatGPT",
+    "step2Title": "Pindai kode QR",
+    "step2Desc": "Buka Telegram → Pengaturan → Perangkat → Tautkan Perangkat Desktop → Pindai",
+    "step3Title": "Mulai bertanya",
+    "step3Desc": "Minta AI untuk membaca obrolan, mencari pesan, atau meringkas percakapan",
+    "ctaFullGuide": "Baca panduan lengkap"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subheading": "Pertanyaan umum tentang keamanan dan privasi",
+    "safeQ": "Apakah aman menghubungkan Telegram saya?",
+    "safeA": "Ya. Akun Anda terhubung via kode QR — alur yang sama yang digunakan Telegram Web dan Desktop, sehingga kendali tetap di tangan Anda. Alat baca-saja bekerja langsung tanpa pengaturan tambahan. Alat tulis (mengirim balasan, memberi reaksi, menyimpan draf) tersedia agar AI dapat bertindak atas nama Anda saat Anda memintanya. Tindakan yang tidak dapat dibatalkan (hapus, edit, keluarkan) dinonaktifkan secara default dan memerlukan persetujuan eksplisit di pengaturan Anda, dengan kuota harian dan log audit. Anda dapat memutuskan koneksi atau mencabut sesi kapan saja dari Telegram → Pengaturan → Perangkat.",
+    "readQ": "Apakah Anda dapat membaca pesan saya di server?",
+    "readAStart": "Kami tidak menyimpan pesan Anda. Setiap panggilan alat mengambil data langsung dari API Telegram dan mengembalikannya ke asisten AI. Kunci sesi Telegram Anda disimpan di server kami agar konektor dapat terus bekerja antar permintaan, dan dihapus ketika sesi Anda berakhir (lihat jawaban berikutnya untuk waktu yang tepat). Detail penyimpanan dan panduan hardening ada di",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": " kami.",
+    "protocolQ": "Bagaimana cara terhubung tanpa Bot API?",
+    "protocolA": "Menggunakan MTProto — protokol yang sama yang digunakan aplikasi resmi Telegram. Anda autentikasi via kode QR, sama seperti menautkan perangkat baru. Dari perspektif Telegram, ini adalah klien lain yang sedang login.",
+    "disconnectQ": "Apa yang terjadi saat saya memutuskan koneksi?",
+    "disconnectA": "Jika Anda secara eksplisit menghapus konektor di Claude.ai atau ChatGPT, server akan logout dari sesi Telegram dan langsung menghapus kunci sesi. Jika Anda hanya menutup aplikasi AI tanpa mencabut, klien di memori dijatuhkan segera dan kunci sesi yang tersimpan disimpan sebentar agar Anda dapat melanjutkan dengan mulus; jika Anda tidak terhubung kembali dalam waktu idle singkat (beberapa menit), server akan logout dan menghapus kunci secara otomatis. Anda juga dapat memaksa pencabutan penuh kapan saja dari Telegram → Pengaturan → Perangkat.",
+    "chatgptQ": "Apakah bekerja dengan ChatGPT?",
+    "chatgptAStart": "Ya. Tambahkan sebagai aplikasi di ChatGPT Settings → Apps (Developer Mode). Gunakan URL",
+    "chatgptAEnd": "dengan autentikasi OAuth. Bekerja pada paket Plus, Pro, Team, dan Enterprise.",
+    "openSourceQ": "Apakah kode sumbernya terbuka?",
+    "openSourceAStart": "Ya. Server sepenuhnya open-source di bawah lisensi MIT di",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "Bisakah saya menghubungkan lebih dari satu akun Telegram?",
+    "multiAccountA": "Ya. Setelah menghubungkan akun pertama Anda, minta asisten untuk menambahkan akun lain dengan tool `telegram-accounts-add` — Anda akan mendapatkan URL sekali pakai dengan kode QR untuk akun kedua. Gunakan `telegram-accounts-switch` untuk mengubah akun mana yang akan digunakan pada panggilan tool berikutnya. Tidak perlu disconnect/reconnect."
+  },
+  "footer": {
+    "mit": "Berlisensi MIT",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "tagline": "Telegram untuk Claude AI & ChatGPT."
+  },
+  "language": {
+    "switcherLabel": "Bahasa"
+  },
+  "terms": {
+    "title": "Ketentuan Layanan",
+    "lastUpdated": "Terakhir diperbarui"
+  },
+  "examplesPage": {
+    "metaTitle": "Contoh — Apa yang ditanyakan orang ke Claude AI & ChatGPT tentang Telegram",
+    "metaDescription": "12 prompt siap pakai untuk Claude AI dan ChatGPT untuk membaca obrolan Telegram Anda: briefing pagi, mencari pesan, mengekstrak data, mencari orang, dan banyak lagi.",
+    "heading": "Contoh dunia nyata",
+    "subheading": "Dua belas prompt yang siap ditempel. Setiap prompt bekerja setelah menghubungkan Telegram via Quickstart.",
+    "categoryLabel": "Kategori",
+    "cat_briefing": "Briefing",
+    "cat_search": "Pencarian",
+    "cat_analytics": "Analitik",
+    "cat_extract": "Ekstraksi",
+    "cat_people": "Orang",
+    "cat_media": "Media",
+    "tryThis": "Coba prompt ini",
+    "items": {
+      "morning": {
+        "title": "Briefing pagi",
+        "description": "Ringkasan harian obrolan yang belum dibaca, dengan item mendesak ditarik ke atas.",
+        "prompt": "Ringkas pesan Telegram saya yang belum dibaca dari 12 jam terakhir. Kelompokkan berdasarkan obrolan, sorot apa pun yang menyebutkan \"urgent\", \"deadline\", atau tanggal dalam 48 jam ke depan, dan daftarkan setiap pertanyaan langsung yang ditujukan kepada saya.",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "Ringkasan mingguan dari kanal sibuk",
+        "description": "Mengejar ketertinggalan dari kanal ramai tanpa menggulir ratusan posting.",
+        "prompt": "Lihat 7 hari pesan terakhir di kanal Telegram \"AI News\" saya. Berikan saya 5 poin tentang topik yang paling banyak dibahas, dengan satu contoh tautan per topik.",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "Temukan pesan tenggat itu",
+        "description": "Temukan pesan lalu tertentu tanpa mengingat kata-katanya secara persis.",
+        "prompt": "Temukan pesan di obrolan kerja kami di mana seseorang menyebutkan tenggat proyek. Tunjukkan tanggalnya, siapa yang mengirimnya, dan 2 pesan konteks sebelum dan sesudahnya.",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "Temukan dokumen yang dibagikan",
+        "description": "Daftarkan setiap file yang dibagikan seseorang di obrolan dalam rentang tanggal.",
+        "prompt": "Tunjukkan saya semua lampiran PDF dan DOCX yang dibagikan di obrolan Telegram \"Design Team\" dalam 30 hari terakhir, diurutkan terbaru lebih dulu, dengan nama file dan siapa yang mengirimnya.",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "Semua tautan yang dibagikan minggu ini",
+        "description": "Buat daftar bacaan dari tautan yang dibagikan komunitas Anda.",
+        "prompt": "Daftarkan setiap URL yang dibagikan di kanal Telegram \"Reading Group\" minggu ini. Hilangkan duplikat, kelompokkan berdasarkan domain, dan tambahkan timestamp pesan untuk masing-masing.",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "Ekstrak item tindakan",
+        "description": "Ubah utas obrolan informal menjadi daftar TODO.",
+        "prompt": "Baca 50 pesan terakhir di obrolan tim saya dan ekstrak setiap item tindakan. Untuk setiap tindakan, sertakan penanggung jawab, tenggat jika disebutkan, dan deskripsi satu baris.",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "Anggota komunitas paling aktif",
+        "description": "Temukan penolong dan pemimpin di grup komunitas.",
+        "prompt": "Di grup komunitas Telegram kami, daftarkan 10 anggota paling aktif dalam 30 hari terakhir. Untuk masing-masing, tunjukkan berapa banyak pesan yang mereka kirim dan satu pesan terbaru yang representatif.",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "Siapa yang menyebut saya",
+        "description": "Temukan pesan yang ditujukan langsung kepada Anda.",
+        "prompt": "Tunjukkan semua pesan dari 7 hari terakhir di mana seseorang menyebut saya dengan @username atau membalas langsung salah satu pesan saya. Kelompokkan berdasarkan obrolan.",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "Aktivitas obrolan dari waktu ke waktu",
+        "description": "Lihat kapan obrolan sibuk dan tenang.",
+        "prompt": "Untuk obrolan \"Engineering Team\" saya, tunjukkan jumlah pesan per hari selama 14 hari terakhir. Beri tahu saya hari-hari mana yang memiliki lonjakan atau keheningan tidak biasa.",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "Belum dibaca per obrolan",
+        "description": "Triase kotak masuk Anda dengan satu prompt.",
+        "prompt": "Daftarkan semua obrolan Telegram saya yang memiliki pesan belum dibaca saat ini, diurutkan berdasarkan jumlah belum dibaca menurun. Untuk masing-masing, tunjukkan nama obrolan dan 3 pesan pertama yang belum dibaca.",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "Foto keluarga terbaru",
+        "description": "Tarik foto-foto bersama terbaru dan lihat secara inline.",
+        "prompt": "Tunjukkan foto-foto yang dikirim di obrolan Telegram \"Family\" dalam 3 hari terakhir. Tampilkan secara inline dengan tanggal dan siapa yang mengirim setiap foto.",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "Transkrip pesan suara",
+        "description": "Skim catatan suara panjang dengan membacanya sebagai teks.",
+        "prompt": "Temukan semua pesan suara yang dikirim di obrolan grup \"Coworking\" saya minggu ini. Transkripsikan masing-masing dan sajikan sebagai daftar kronologis dengan pengirim dan timestamp.",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "Quickstart — Hubungkan Telegram ke Claude AI atau ChatGPT",
+    "metaDescription": "Panduan langkah demi langkah untuk menghubungkan akun Telegram Anda ke Claude AI atau ChatGPT dalam 30 detik. Login kode QR, tanpa API key.",
+    "heading": "Quickstart",
+    "subheading": "Hubungkan Telegram Anda dalam waktu kurang dari satu menit. Pilih asisten AI Anda di bawah.",
+    "tabClaudeTitle": "Untuk Claude AI",
+    "tabClaudeDesc": "Tambahkan konektor di claude.ai · 5 langkah · ~30 detik",
+    "tabClaudeCta": "Buka panduan Claude",
+    "tabChatGPTTitle": "Untuk ChatGPT",
+    "tabChatGPTDesc": "Tambahkan sebagai aplikasi di ChatGPT · 3 langkah · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "Buka panduan ChatGPT",
+    "needAccount": "Anda memerlukan akun Telegram di ponsel dengan klien Telegram yang cukup baru (agar opsi login QR tersedia).",
+    "claudeMetaTitle": "Quickstart Claude AI — Hubungkan Telegram",
+    "claudeMetaDescription": "Hubungkan Telegram ke Claude.ai dalam 5 langkah via menu Connectors. Baca pesan, cari obrolan, dapatkan kontak.",
+    "claudeHeading": "Hubungkan Telegram ke Claude AI",
+    "claudeIntro": "Lima langkah. Sekitar tiga puluh detik. Tanpa API key.",
+    "claudeStep1Title": "Buka pengaturan Claude.ai",
+    "claudeStep1Desc": "Masuk ke claude.ai dan buka Settings. Paket Free, Pro, Max, dan Team semuanya mendukung konektor.",
+    "claudeStep2Title": "Pergi ke Connectors",
+    "claudeStep2Desc": "Di Settings, temukan bagian Connectors dan klik \"Add custom connector\".",
+    "claudeStep3Title": "Tempel URL MCP",
+    "claudeStep3Desc": "Masukkan URL di bawah ini di dialog konektor dan klik Connect.",
+    "claudeStep4Title": "Setujui OAuth + pindai QR",
+    "claudeStep4Desc": "Claude.ai mengalihkan ke layar persetujuan OAuth kami. Klik Approve, lalu kode QR muncul. Buka Telegram → Pengaturan → Perangkat → Tautkan Perangkat Desktop → pindai kode QR.",
+    "claudeStep5Title": "Mulai bertanya",
+    "claudeStep5Desc": "Claude.ai mengalihkan kembali; Anda akan melihat status \"Connected\" berwarna hijau. Minta untuk membaca obrolan Anda: \"Ringkas pesan saya yang belum dibaca\" cocok sebagai prompt pertama.",
+    "claudeTroubleshootHeading": "Pemecahan masalah",
+    "claudeTroubleshootQRTitle": "Kode QR kedaluwarsa atau tidak terpindai",
+    "claudeTroubleshootQRDesc": "Kode QR berlaku ~30 detik. Segarkan dialog konektor dan coba lagi. Pastikan ponsel Anda memiliki akses internet saat memindai.",
+    "claudeTroubleshootDisconnectedTitle": "Konektor menampilkan \"disconnected\"",
+    "claudeTroubleshootDisconnectedDesc": "Buka konektor di Claude.ai dan klik Reconnect — Anda akan mendapatkan kode QR baru. Sesi juga dapat dicabut dari Telegram → Pengaturan → Perangkat.",
+    "claudeTroubleshootChatsTitle": "Daftar obrolan kosong",
+    "claudeTroubleshootChatsDesc": "Jika Claude mengatakan Anda tidak memiliki obrolan, sesi Telegram Anda kemungkinan perlu diaktifkan kembali. Putuskan dan hubungkan kembali dari claude.ai → Settings → Connectors.",
+    "chatgptMetaTitle": "Quickstart ChatGPT — Hubungkan Telegram",
+    "chatgptMetaDescription": "Hubungkan Telegram ke ChatGPT dalam 3 langkah via Apps Directory. Mendukung paket Plus, Pro, Team, dan Enterprise.",
+    "chatgptHeading": "Hubungkan Telegram ke ChatGPT",
+    "chatgptIntro": "Tiga langkah. ChatGPT Plus, Pro, Team, atau Enterprise diperlukan (fitur Apps).",
+    "chatgptStep1Title": "Aktifkan Developer Mode",
+    "chatgptStep1Desc": "Di ChatGPT Settings → Connectors → Advanced, aktifkan Developer Mode. Ini memungkinkan Anda menambahkan aplikasi MCP kustom.",
+    "chatgptStep2Title": "Tambahkan URL aplikasi",
+    "chatgptStep2Desc": "Di Settings → Connectors → Create, pilih I trust this application, tempel URL di bawah ini, dan klik Create.",
+    "chatgptStep3Title": "OAuth + pemindaian QR",
+    "chatgptStep3Desc": "ChatGPT mengalihkan ke layar OAuth kami. Setujui, lalu pindai QR dengan Telegram → Pengaturan → Perangkat → Tautkan Perangkat Desktop. ChatGPT mengalihkan kembali dan aplikasi siap digunakan.",
+    "chatgptTroubleshootHeading": "Pemecahan masalah",
+    "chatgptTroubleshootDoubleQRTitle": "Muncul dua kode QR",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT terkadang membuka dua alur OAuth paralel pada koneksi pertama. Pindai kode QR mana pun — alur kedua otomatis mengalihkan ke sesi pertama. Menutup tab duplikat tidak masalah.",
+    "chatgptTroubleshootLinkNotFoundTitle": "\"Link not found\" setelah restart",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT tidak terhubung kembali secara otomatis setelah server restart. Putuskan dan hubungkan kembali aplikasi di ChatGPT Settings → Apps untuk membangun ulang stream SSE.",
+    "urlLabel": "URL konektor",
+    "copyLabel": "Salin",
+    "copiedLabel": "Tersalin!",
+    "backToOverview": "Kembali ke Quickstart",
+    "oauthDocsHint": "Membuat klien MCP sendiri?",
+    "oauthDocsLink": "Lihat referensi OAuth untuk pengembang →"
+  },
+  "oauthDocs": {
+    "metaTitle": "Referensi OAuth untuk Developer — MCP Telegram",
+    "metaDescription": "Bangun klien MCP kustom untuk mcp-telegram.com — OAuth sesuai RFC 6749/7591/7636/8252 dengan PKCE dan dukungan redirect loopback.",
+    "backToQuickstart": "Kembali ke Quickstart",
+    "heading": "OAuth untuk klien MCP kustom",
+    "lead": "Jika Anda membangun klien MCP sendiri (CLI, SDK, plugin IDE), halaman ini menjelaskan implementasi OAuth kami: standar yang kami dukung, endpoint, aturan redirect_uri, dan cara mendebug error umum. Pengguna Claude.ai dan ChatGPT tidak memerlukan halaman ini — gunakan Quickstart saja.",
+    "rfcHeading": "Standar yang kami implementasikan",
+    "rfcLead": "mcp-telegram.com sepenuhnya patuh terhadap spesifikasi OAuth yang menjadi tumpuan ekosistem MCP — tanpa ekstensi proprietary, tanpa shared secret yang ditanam dalam klien.",
+    "rfc6749": "OAuth 2.0 Authorization Framework — authorization code grant dasar dengan refresh token",
+    "rfc7591": "Dynamic Client Registration — klien mana pun dapat mendaftar sendiri di /oauth/register tanpa koordinasi sebelumnya",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — challenge S256 wajib untuk klien publik",
+    "rfc8252": "OAuth 2.0 for Native Apps — redirect URI loopback IP dengan fleksibilitas port ephemeral",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — dokumen discovery di /.well-known/oauth-authorization-server",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — discovery batas resource MCP",
+    "endpointsHeading": "Endpoint",
+    "endpointMetadata": "Metadata authorization server (RFC 8414)",
+    "endpointRegister": "Dynamic client registration (RFC 7591)",
+    "endpointAuthorize": "Authorization endpoint",
+    "endpointToken": "Token endpoint",
+    "endpointMcp": "Resource MCP (Streamable HTTP)",
+    "copyLabel": "Salin",
+    "copiedLabel": "Tersalin",
+    "flowHeading": "Authorization code flow dengan PKCE",
+    "flowLead": "Flow standar RFC 6749 §4.1 + RFC 7636. Tanpa kejutan — jika library OAuth Anda menangani \"authorization code + PKCE\", maka akan langsung bekerja.",
+    "flowStep1Title": "Daftarkan klien Anda",
+    "flowStep1Desc": "POST /oauth/register dengan { redirect_uris: [\"http://127.0.0.1:<port>/callback\"], client_name: \"nama-klien-anda\" }. Server mengembalikan client_id + client_secret (secret bersifat opsional untuk klien publik PKCE, tapi tidak ada salahnya menerimanya).",
+    "flowStep2Title": "Buat pasangan PKCE",
+    "flowStep2Desc": "Buat code_verifier acak sepanjang 43–128 karakter, lalu hitung code_challenge = BASE64URL(SHA256(code_verifier)). Simpan verifier secara lokal untuk langkah 4.",
+    "flowStep3Title": "Buka /oauth/authorize di browser",
+    "flowStep3Desc": "Redirect pengguna ke /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256. Server menampilkan kode QR; pengguna memindainya di aplikasi Telegram untuk autentikasi.",
+    "flowStep4Title": "Terima authorization code",
+    "flowStep4Desc": "Setelah QR dipindai, server me-redirect ke redirect_uri Anda dengan ?code=...&state=.... Verifikasi bahwa parameter state cocok dengan yang Anda kirim.",
+    "flowStep5Title": "Tukar code dengan token",
+    "flowStep5Desc": "POST /oauth/token dengan grant_type=authorization_code, code, redirect_uri, code_verifier, client_id. Anda akan menerima access_token (TTL 10 tahun — lihat Token Lifetime di bawah) dan refresh_token. Gunakan access_token sebagai Authorization: Bearer ... pada request ke /mcp.",
+    "redirectUriHeading": "Aturan matching redirect_uri",
+    "redirectUriLead": "Kami mengikuti RFC 8252 §7.3 dan §8.4 secara ketat. Algoritma matching tergantung pada apakah URI terdaftar adalah literal IP loopback.",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 atau http://[::1])",
+    "redirectUriLoopbackDesc": "Jika Anda mendaftarkan URI loopback, redirect_uri pada saat authorize harus cocok persis di scheme, host, path, dan query — tetapi port boleh berbeda. Ini diwajibkan oleh RFC 8252 §7.3 karena klien native mengikat port ephemeral yang ditetapkan OS yang bisa berubah antar run.",
+    "redirectUriLoopbackRule1": "Terdaftar http://127.0.0.1:36201/callback cocok dengan authorize-time http://127.0.0.1:50000/callback ✅",
+    "redirectUriLoopbackRule2": "Terdaftar http://127.0.0.1:36201/callback TIDAK cocok dengan http://127.0.0.1:50000/different-path — path harus persis",
+    "redirectUriLoopbackRule3": "Terdaftar http://[::1]:36201/cb TIDAK cocok dengan http://127.0.0.1:36201/cb — loopback IPv4 dan IPv6 adalah identifier yang terpisah",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "Kecocokan persis byte-per-byte diperlukan, termasuk path, query, dan port (RFC 6749 §3.1.2). Tanpa fleksibilitas.",
+    "redirectUriLocalhostTitle": "localhost (TIDAK direkomendasikan)",
+    "redirectUriLocalhostDesc": "Kami memperlakukan http://localhost sebagai hostname biasa — diperlukan kecocokan persis, tanpa fleksibilitas port. RFC 8252 §8.3 merekomendasikan menggunakan literal IP (127.0.0.1 / [::1]) sebagai pengganti localhost karena resolusi DNS bergantung pada implementasi.",
+    "pkceHeading": "PKCE wajib",
+    "pkceDesc": "code_challenge_method=S256 wajib pada setiap authorize request. Method plain ditolak. Jika Anda melewatkan code_challenge sama sekali, pertukaran /token akan gagal saat validasi code_verifier.",
+    "tokenLifetimeHeading": "Masa berlaku token",
+    "tokenLifetimeDesc": "TTL access_token sengaja dibuat panjang (10 tahun) karena beberapa klien MCP tidak menyimpan refresh_token dengan andal. refresh_token tetap diterbitkan dan dirotasi pada setiap refresh (RFC 6819 §5.2.2.3). Pengguna dapat mencabut semua token kapan saja di /my/sessions atau dengan logout dari Telegram. Pengguna juga dapat secara eksplisit POST ke /oauth/revoke (RFC 7009) untuk mengakhiri sesi.",
+    "troubleshootHeading": "Error umum",
+    "troubleshootInvalidRedirectTitle": "HTTP 400 \"Invalid redirect_uri\" di /oauth/authorize",
+    "troubleshootInvalidRedirectDesc": "Parameter query redirect_uri tidak cocok dengan URI mana pun yang terdaftar untuk client_id ini. Untuk klien loopback: pastikan scheme + host + path + query cocok persis (hanya port yang fleksibel). Untuk klien HTTPS: kesetaraan byte penuh diperlukan — perhatikan trailing slash dan perbedaan URL-encoding.",
+    "troubleshootUnknownClientTitle": "HTTP 400 \"Unknown client\"",
+    "troubleshootUnknownClientDesc": "client_id tidak ada di database kami. Bisa jadi Anda melewatkan langkah /oauth/register, respons registrasi hilang sebelum Anda menyimpan client_id, atau klien dicabut oleh pengguna melalui /my/clients.",
+    "troubleshootNeedsAuthTitle": "Klien terus-menerus menampilkan \"Needs Auth\"",
+    "troubleshootNeedsAuthDesc": "Jika klien Anda menyimpan access_token tetapi tidak refresh_token, Anda akan melihat ini ketika access_token kedaluwarsa. Access token kami memiliki TTL 10 tahun khusus untuk meredam hal ini, tetapi jika klien Anda meng-expire token di sisi klien setelah jendela yang lebih pendek, Anda perlu menyimpan refresh_token atau memanggil /oauth/revoke + re-auth on demand.",
+    "testedClientsHeading": "Klien yang diuji",
+    "testedClientsLead": "Dikonfirmasi dapat beroperasi dengan server kami. Jika Anda membangun sesuatu yang baru dan berhasil, kirimkan PR untuk menambahkannya di sini.",
+    "testedClientClaude": "Claude.ai web — melalui konektor MCP bawaan",
+    "testedClientChatGPT": "ChatGPT Apps — melalui konektor MCP bawaan",
+    "testedClientHermes": "Hermes Agent — klien CLI MCP open-source (RFC 8252 loopback flow)",
+    "testedClientCursor": "Cursor MCP — plugin IDE (RFC 8252 loopback flow)",
+    "testedClientGeneric": "Klien apa pun yang patuh terhadap RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252 seharusnya bekerja tanpa perubahan kode di sisi kami.",
+    "multiAccountHeading": "Beberapa akun Telegram pada satu koneksi OAuth",
+    "multiAccountLead": "Sejak v2.32.0, satu koneksi OAuth dapat menampung beberapa identitas Telegram dan beralih di antaranya hanya dengan satu pemanggilan tool — tanpa siklus Disconnect/Connect, tanpa pendaftaran client baru.",
+    "multiAccountStep1Title": "Lihat akun yang terpasang",
+    "multiAccountStep1Desc": "Panggil telegram-accounts-list. Anda akan melihat akun primary (yang terikat OAuth) Anda ditandai dengan ⭐ jika sedang aktif, beserta akun-akun sekunder yang telah Anda tambahkan.",
+    "multiAccountStep2Title": "Pasang akun lain",
+    "multiAccountStep2Desc": "Panggil telegram-accounts-add dengan label opsional (misalnya \"testing\"). Tool ini mengembalikan URL sekali pakai (TTL 10 menit) — buka URL tersebut di perangkat apa pun dan pindai QR dengan akun Telegram yang ingin Anda tambahkan.",
+    "multiAccountStep3Title": "Beralih akun aktif",
+    "multiAccountStep3Desc": "Panggil telegram-accounts-switch dengan identifier=label, @username, account_id, atau 'primary'. Pemanggilan tool telegram-* berikutnya akan langsung menggunakan akun tersebut. Tanpa reconnect.",
+    "multiAccountStep4Title": "Lepaskan akun sekunder",
+    "multiAccountStep4Desc": "Panggil telegram-accounts-remove identifier=… pada akun sekunder. Akun Telegram itu sendiri TIDAK di-log out — hanya pengikatannya di sini yang dihapus. Akun primary tidak dapat dihapus dengan cara ini; gunakan alur Disconnect pada klien Anda untuk keluar sepenuhnya.",
+    "multiAccountSecurityNote": "Setiap koneksi OAuth terisolasi: akun-akun yang Anda pasang melalui Hermes tidak terlihat oleh Claude.ai atau ChatGPT, bahkan jika identitas Telegram-nya sama. Untuk menghubungkan akun yang berbeda ke klien MCP yang berbeda, daftarkan setiap klien secara terpisah dan gunakan telegram-accounts-add di dalam sesinya masing-masing."
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "Jelajahi fitur",
+      "lead": "Setelah terhubung, panduan ini menunjukkan cara meminta AI menggunakan alat-alat paling populer.",
+      "cta": "Buka panduan →",
+      "multiAccountTitle": "Beberapa akun",
+      "multiAccountDesc": "Tambahkan beberapa akun Telegram ke satu konektor dan beralih dengan satu perintah.",
+      "storiesTitle": "Stories",
+      "storiesDesc": "Baca feed Anda, lihat siapa yang melihat milik Anda, posting, dan sematkan highlight.",
+      "uploadsTitle": "File & suara",
+      "uploadsDesc": "Kirim dokumen, foto, pesan suara, dan album — dari komputer Anda atau dari URL."
+    },
+    "multiAccount": {
+      "metaTitle": "Hubungkan beberapa akun Telegram ke Claude AI & ChatGPT",
+      "metaDescription": "Tambahkan beberapa akun Telegram ke satu konektor AI dan beralih di antaranya dengan satu perintah — tanpa Disconnect/Connect. Pribadi + kerja + pengujian dalam chat yang sama.",
+      "backToOverview": "Kembali ke Quickstart",
+      "heading": "Beberapa akun Telegram dalam satu AI",
+      "intro": "Hubungkan sekali melalui Quickstart, lalu pasang akun Telegram tambahan (pribadi, kerja, pengujian) ke konektor Claude AI atau ChatGPT yang sama. Ubah akun yang digunakan pemanggilan tool berikutnya hanya dengan satu perintah — tanpa siklus Disconnect/Connect.",
+      "step1Title": "Hubungkan akun pertama Anda",
+      "step1Desc": "Selesaikan Quickstart untuk Claude AI atau ChatGPT. Akun yang Anda gunakan untuk memindai QR menjadi akun primary Anda — itulah akun yang terikat dengan OAuth, ditandai ⭐ pada daftar akun.",
+      "step2Title": "Minta AI menambahkan akun lain",
+      "step2Desc": "Katakan: \"Tambahkan akun Telegram kedua, beri label 'work'.\" AI akan memanggil telegram-accounts-add dan membalas dengan URL sekali pakai. URL berlaku selama 10 menit dan dapat dibuka di perangkat mana pun — buka di browser untuk melihat kode QR.",
+      "step3Title": "Pindai QR dengan akun baru",
+      "step3Desc": "Buka Telegram di ponsel yang berisi akun yang ingin Anda tambahkan. Settings → Devices → Link Desktop Device → pindai kode QR. Akun akan ditautkan, diberi label yang Anda pilih, dan langsung menjadi aktif.",
+      "step4Title": "Beralih antar akun",
+      "step4Desc": "Katakan: \"Beralih ke akun primary saya\" atau \"Beralih ke akun 'work'.\" AI memanggil telegram-accounts-switch dan pemanggilan tool berikutnya akan menggunakan akun tersebut. Gunakan \"daftar akun Telegram saya\" untuk melihat apa saja yang terpasang.",
+      "step5Title": "Lepaskan akun saat selesai",
+      "step5Desc": "Katakan: \"Hapus akun Telegram 'work'.\" AI memanggil telegram-accounts-remove. Hanya pengikatannya di sini yang dihapus — akun Telegram itu sendiri TIDAK di-log out. Akun primary Anda tidak dapat dihapus dengan cara ini; gunakan alur Disconnect pada klien AI Anda.",
+      "promptsHeading": "Coba prompt berikut",
+      "prompt1": "Daftar akun Telegram saya dan beri tahu yang mana yang sedang aktif",
+      "prompt2": "Tambahkan akun Telegram baru, beri label 'testing'",
+      "prompt3": "Beralih ke @my_work_username dan ringkas pesan yang belum dibaca",
+      "troubleshootHeading": "Pemecahan masalah",
+      "troubleshoot1Title": "\"URL ini telah kedaluwarsa\"",
+      "troubleshoot1Desc": "URL untuk menambahkan akun bersifat sekali pakai dan kedaluwarsa setelah 10 menit. Minta AI membuat URL baru dengan telegram-accounts-add.",
+      "troubleshoot2Title": "Mencoba menambahkan akun primary saya sebagai sekunder",
+      "troubleshoot2Desc": "Alur penambahan akun menolak mengikat identitas Telegram yang sama sebagai primary sekaligus sekunder — itu akan membuat duplikat. Pindai dengan akun Telegram yang berbeda, atau gunakan primary yang sudah ada secara langsung (selalu tersedia).",
+      "troubleshoot3Title": "Sudah beralih tetapi balasan berikutnya masih menggunakan akun yang salah",
+      "troubleshoot3Desc": "Pastikan dengan \"akun Telegram mana yang aktif sekarang?\" — AI memanggil telegram-accounts-current dan menampilkan kondisi terkini. Jika peralihan tidak berlaku, identifier mungkin cocok dengan akun yang salah; coba account_id numerik dari daftar akun."
+    },
+    "stories": {
+      "metaTitle": "Baca dan posting Telegram Stories dengan Claude AI & ChatGPT",
+      "metaDescription": "Baca stories dari kontak dan kanal, lihat siapa yang menonton stories Anda, posting yang baru, dan sematkan sorotan — semua melalui Claude AI atau ChatGPT.",
+      "backToOverview": "Kembali ke Quickstart",
+      "heading": "Telegram Stories di AI Anda",
+      "intro": "Stories yang diposting oleh kontak dan kanal yang Anda ikuti, daftar penonton untuk stories yang Anda posting, dan tool untuk memposting, menyematkan, mengedit, serta menghapus milik Anda sendiri — semuanya tersedia sebagai tool AI.",
+      "step1Title": "Baca stories dari feed Anda",
+      "step1Desc": "Katakan: \"Tampilkan stories aktif dari orang yang saya ikuti.\" AI memanggil telegram-get-all-stories dan mengembalikan metadata ringkas (id, tanggal, tanggal kedaluwarsa, keterangan, jenis media, penghitung) untuk setiap story yang ada di feed Anda saat ini. Paginasi didukung — minta lagi untuk memuat item yang lebih lama.",
+      "step2Title": "Lihat siapa yang menonton story Anda",
+      "step2Desc": "Katakan: \"Daftar penonton story terbaru saya.\" AI memanggil telegram-get-story-views dan mengembalikan daftar penonton beserta emoji reaksi mereka (jika ada) dan tanggal tonton, ditambah total tampilan, penerusan, serta reaksi. Catatan: akun non-Premium mungkin tidak mendapatkan daftar penonton lengkap, dan stories yang sangat lama mungkin telah kehilangan data penontonnya.",
+      "step3Title": "Posting story baru",
+      "step3Desc": "Unggah gambar atau video pendek terlebih dahulu (buka mcp-telegram.com/my/upload, jatuhkan file, salin uploadId) atau berikan URL https:// yang dapat diambil oleh cloud. Lalu katakan: \"Posting story baru ke profil saya dari uploadId ini.\" AI memanggil telegram-send-story. Aturan privasi (everyone / contacts / close friends) dikirim secara eksplisit.",
+      "step4Title": "Sematkan sorotan atau edit keterangan",
+      "step4Desc": "Katakan: \"Sematkan story 12345 ke profil saya.\" AI memanggil telegram-toggle-story-pinned (hingga 3 stories dapat disematkan). Untuk mengedit keterangan: \"Ubah keterangan story 12345 menjadi 'Keterangan baru'\" — AI memanggil telegram-edit-story. Mengganti file media tidak didukung di cloud; posting story baru sebagai gantinya.",
+      "promptsHeading": "Coba prompt berikut",
+      "prompt1": "Tampilkan stories aktif dari kontak, lalu bacakan dengan suara keras",
+      "prompt2": "Siapa yang menonton story terakhir saya? Kelompokkan penonton berdasarkan emoji reaksi.",
+      "prompt3": "Daftar stories saya yang disematkan dan tanyakan apakah saya ingin melepas salah satunya",
+      "troubleshootHeading": "Pemecahan masalah",
+      "troubleshoot1Title": "Daftar penonton kosong pada story saya",
+      "troubleshoot1Desc": "Dua penyebab umum: (1) Telegram hanya menyimpan daftar penonton lengkap untuk waktu terbatas dan stories yang sangat lama mungkin telah kehilangannya; (2) sebagian akun (non-Premium) memang tidak mendapatkan daftar lengkap. Total (viewsCount, reactionsCount) tetap dikembalikan.",
+      "troubleshoot2Title": "Tidak bisa mengganti file media pada story yang ada",
+      "troubleshoot2Desc": "telegram-edit-story dapat memperbarui keterangan dan aturan privasi, tetapi cloud menolak secara eksplisit untuk mengganti file media (akan memerlukan re-upload byte melalui filesystem). Hapus story lama dan posting yang baru sebagai gantinya."
+    },
+    "uploads": {
+      "metaTitle": "Kirim file, voice notes, dan album dari Claude AI & ChatGPT ke Telegram",
+      "metaDescription": "Kirim dokumen, foto, voice notes, dan album ke chat Telegram mana pun melalui Claude AI atau ChatGPT — dari komputer Anda atau langsung dari URL.",
+      "backToOverview": "Kembali ke Quickstart",
+      "heading": "Kirim file & voice ke Telegram",
+      "intro": "Dokumen, foto, voice notes, video notes, album, bahkan stories dan foto profil baru — apa pun yang memiliki byte terlampir. AI mengirimkannya atas nama Anda, baik dari file yang Anda unggah sekali, maupun langsung dari URL https:// publik.",
+      "step1Title": "Pilih cara byte masuk",
+      "step1Desc": "Dua jalur: (1) unggah sebuah file sekali di mcp-telegram.com/my/upload, salin uploadId yang dikembalikan, lalu rujuk pada prompt Anda; atau (2) berikan AI sebuah URL https:// yang menunjuk ke file — cloud akan mengambilnya (dengan proteksi SSRF, sehingga alamat lokal/internal diblokir). Ukuran file maksimum sekitar 50 MB.",
+      "step2Title": "Kirim satu file atau voice note",
+      "step2Desc": "Katakan: \"Kirim PDF ini ke @friend\" dengan uploadId atau URL. AI memanggil telegram-send-file. Untuk pesan suara (OGG/Opus lebih disarankan, M4A/MP3 juga bisa) gunakan telegram-send-voice. Untuk pesan video bulat gunakan telegram-send-video-note.",
+      "step3Title": "Kirim album berisi 1-10 foto atau video",
+      "step3Desc": "Katakan: \"Kirim 5 foto ini ke chat keluarga sebagai album, dengan keterangan.\" AI memanggil telegram-send-album. Setiap item memiliki uploadId-atau-URL sendiri dan keterangan opsional. Keterangan item pertama akan tampil sebagai keterangan album di Telegram.",
+      "step4Title": "Tetapkan foto profil baru",
+      "step4Desc": "Katakan: \"Jadikan ini foto profil Telegram saya\" dengan uploadId atau URL. AI memanggil telegram-set-profile-photo. Gambar maupun MP4 pendek sama-sama berfungsi. Gunakan fallback:true bila Anda ingin foto ditampilkan saat akun Anda dalam mode privat.",
+      "promptsHeading": "Coba prompt berikut",
+      "prompt1": "Kirim file di https://example.com/contract.pdf ke @lawyer",
+      "prompt2": "Buat album dari 4 foto yang saya unggah dan kirim ke chat keluarga dengan keterangan 'Liburan akhir pekan'",
+      "prompt3": "Tetapkan foto profil baru saya dari uploadId abc123",
+      "troubleshootHeading": "Pemecahan masalah",
+      "troubleshoot1Title": "Pengambilan URL gagal dengan \"address not allowed\"",
+      "troubleshoot1Desc": "Pengaman SSRF memblokir URL yang resolve ke alamat IP privat, link-local, loopback, atau metadata. Gunakan URL https:// publik, atau unggah file terlebih dahulu via /my/upload dan rujuk uploadId-nya.",
+      "troubleshoot2Title": "File terlalu besar",
+      "troubleshoot2Desc": "Unggahan cloud dibatasi sekitar 50 MB. Untuk file yang lebih besar, host di server publik dan kirim URL https://-nya — Telegram sendiri mendukung hingga 2 GB, batas cloud hanya berlaku pada tahap upload.",
+      "troubleshoot3Title": "uploadId kedaluwarsa atau tidak ditemukan",
+      "troubleshoot3Desc": "Unggahan yang menunggu hanya disimpan dalam jangka waktu pendek setelah /my/upload. Jika Anda terlalu lama menggunakannya, unggah lagi dan gunakan uploadId yang baru."
+    }
+  },
+  "consent": {
+    "title": "Kami menggunakan analitik.",
+    "text": "Kami menggunakan Yandex.Metrika dan Google Analytics untuk memahami bagaimana situs ini digunakan. Tidak ada pelacakan yang berjalan sebelum Anda menyetujuinya.",
+    "accept": "Terima",
+    "decline": "Tolak",
+    "privacyLink": "Kebijakan Privasi"
+  },
+  "privacyPage": {
+    "title": "Kebijakan Privasi",
+    "metaDescription": "Kebijakan privasi untuk konektor MCP Telegram yang dihosting {brand}.",
+    "lastUpdated": "Terakhir diperbarui: {date}",
+    "updatedDate": "2 Juni 2026",
+    "overview": {
+      "heading": "Ikhtisar",
+      "body": "{brand} (<host>{hostLabel}</host>) adalah konektor terhosting yang memungkinkan asisten AI (Claude, ChatGPT) mengakses akun Telegram Anda melalui protokol MCP. Privasi Anda penting bagi kami. Kebijakan ini menjelaskan data apa yang kami kumpulkan, bagaimana kami menggunakannya, dan hak-hak Anda."
+    },
+    "collect": {
+      "heading": "Apa yang kami kumpulkan",
+      "items": {
+        "0": {
+          "term": "Data sesi Telegram",
+          "desc": "Token sesi terenkripsi disimpan di server kami agar Anda tetap terhubung di antara permintaan. Token ini dihapus saat Anda memutuskan koneksi."
+        },
+        "1": {
+          "term": "Log penggunaan",
+          "desc": "Kami mencatat alat MCP mana yang dipanggil (mis. \"list-chats\", \"read-messages\"), stempel waktu, dan ID pengguna Telegram Anda. Kami <em>tidak</em> mencatat isi pesan, nama obrolan, atau data pribadi apa pun dari obrolan Anda."
+        },
+        "2": {
+          "term": "Token OAuth",
+          "desc": "Token sementara untuk mengautentikasi klien AI Anda (Claude/ChatGPT) ke server kami. Disimpan di memori, tidak dipertahankan secara permanen."
+        }
+      }
+    },
+    "analytics": {
+      "heading": "Analitik situs web",
+      "body": "Situs web publik kami (bukan konektor MCP itu sendiri) menggunakan <metrikaHref>Yandex.Metrika</metrikaHref> dan <gaHref>Google Analytics</gaHref> untuk memahami bagaimana pengunjung menggunakan situs. Alat-alat ini menyetel cookie dan dapat merekam penggunaan yang dianonimkan. <strong>Alat-alat ini hanya berjalan setelah Anda menerima banner persetujuan</strong> — jika Anda menolak, tidak ada skrip analitik yang dimuat dan tidak ada cookie yang disetel.",
+      "items": {
+        "0": {
+          "term": "Apa yang dicakup",
+          "desc": "Hanya situs web pemasaran/dokumentasi. Data Telegram dan permintaan MCP Anda tidak pernah dikirim ke layanan analitik mana pun."
+        },
+        "1": {
+          "term": "Yandex.Metrika",
+          "desc": "Termasuk Webvisor (pemutaran ulang sesi yang dianonimkan dari interaksi halaman) dan peta klik. Bidang formulir disamarkan secara default; halaman kami tidak memuat formulir input dengan data pribadi."
+        },
+        "2": {
+          "term": "Memilih keluar",
+          "desc": "Tolak banner persetujuan, hapus cookie/localStorage <strong>mcpt-consent</strong> agar ditanya lagi, atau blokir domain analitik di browser Anda."
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "Apa yang TIDAK kami kumpulkan",
+      "items": {
+        "0": "Isi pesan, berkas media, atau riwayat obrolan",
+        "1": "Nomor telepon, daftar kontak, atau data profil",
+        "2": "Kata sandi atau kode 2FA Telegram"
+      },
+      "twoFactorNote": "Jika akun Anda menggunakan kata sandi cloud Telegram (2FA), kata sandi tersebut hanya digunakan <strong>untuk</strong> menyelesaikan proses masuk — kata sandi melewati server kami di memori selama pemeriksaan dan <strong>tidak pernah disimpan atau dicatat</strong>."
+    },
+    "dataFlow": {
+      "heading": "Bagaimana data Anda mengalir",
+      "body": "Saat Anda meminta Claude atau ChatGPT membaca pesan Telegram Anda, klien AI mengirim permintaan ke server kami. Server kami mengambil data dari API Telegram menggunakan sesi Anda, mengembalikannya ke klien AI, dan tidak menyimpannya. Isi pesan melewati server kami tetapi <strong>tidak disimpan atau dicatat</strong>."
+    },
+    "retention": {
+      "heading": "Penyimpanan data",
+      "items": {
+        "0": {
+          "term": "Token sesi",
+          "desc": "Dihapus saat Anda memutuskan koneksi atau setelah tidak aktif."
+        },
+        "1": {
+          "term": "Log penggunaan",
+          "desc": "Disimpan untuk analitik dan pembatasan laju. Tanpa konten pribadi."
+        },
+        "2": {
+          "term": "Data OAuth",
+          "desc": "Hanya di memori, dihapus saat server dimulai ulang."
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "Pihak ketiga",
+      "body": "Kami tidak menjual, membagikan, atau mentransfer data Telegram Anda kepada pihak ketiga. Data Telegram Anda hanya diakses melalui API MTProto Telegram resmi atas nama Anda. Klien AI (Anthropic/OpenAI) menerima data Telegram Anda sebagai bagian dari percakapan — kebijakan privasi mereka berlaku untuk pemrosesan tersebut. Penyedia analitik situs web (Yandex, Google) hanya menerima data penggunaan situs yang dianonimkan, tidak pernah data Telegram Anda."
+    },
+    "security": {
+      "heading": "Keamanan",
+      "body": "Semua koneksi menggunakan TLS (HTTPS). Sesi Telegram dienkripsi. Server berjalan di infrastruktur khusus dengan akses yang dibatasi hanya untuk operator. Kami mengikuti praktik keamanan terbaik untuk manajemen sesi dan penyimpanan kredensial."
+    },
+    "rights": {
+      "heading": "Hak-hak Anda",
+      "items": {
+        "0": {
+          "term": "Putuskan koneksi kapan saja",
+          "desc": "Hapus konektor di pengaturan Claude/ChatGPT. Sesi Anda dihapus seketika."
+        },
+        "1": {
+          "term": "Penghapusan data",
+          "desc": "Hubungi kami untuk meminta penghapusan penuh atas data tersimpan apa pun."
+        },
+        "2": {
+          "term": "Opsi swahosting",
+          "desc": "Gunakan <repo>versi sumber terbuka</repo> untuk menjalankan semuanya di mesin Anda sendiri tanpa data apa pun meninggalkan perangkat Anda."
+        }
+      }
+    },
+    "openSource": {
+      "heading": "Sumber terbuka",
+      "body": "Server ini bersifat sumber terbuka di bawah lisensi MIT di <repo>{repoLabel}</repo>. Anda dapat memeriksa dengan tepat data apa yang diakses dan bagaimana caranya."
+    },
+    "contact": {
+      "heading": "Kontak",
+      "body": "Ada pertanyaan tentang kebijakan ini? Hubungi kami melalui <issues>{issuesLabel}</issues>",
+      "telegram": "atau Telegram <tg>@{handle}</tg>",
+      "email": "atau email <mail>{address}</mail>"
+    }
+  }
+}

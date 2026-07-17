@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "sourceSha": "b794801",
+    "sourceFile": "en.json",
+    "translatedAt": "2026-05-10T20:22:30Z",
+    "model": "claude-opus-4-7-inline",
+    "autoTranslated": true,
+    "retranslatedAt": "2026-05-20T18:00:00Z"
+  },
+  "metadata": {
+    "siteTitle": "MCP Telegram — Uw Telegram in Claude AI en ChatGPT",
+    "siteDescription": "Verbind uw Telegram met Claude AI of ChatGPT. Lees berichten, doorzoek chats, verstuur antwoorden en reageer — alles vanuit AI met één klik."
+  },
+  "nav": {
+    "features": "Functies",
+    "howItWorks": "Hoe het werkt",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "quickstart": "Snelstart",
+    "examples": "Voorbeelden"
+  },
+  "hero": {
+    "titleStart": "Uw Telegram in",
+    "titleClaude": "Claude AI",
+    "titleAnd": "&",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "Lees berichten, doorzoek chats, verstuur antwoorden, reageer op berichten — allemaal vanuit Claude.ai of ChatGPT. Verbind in 30 seconden met een QR-code.",
+    "ctaQuickstart": "Begin in 30 seconden"
+  },
+  "features": {
+    "heading": "Wat u kunt doen",
+    "subheading": "Lees uw chats, verstuur antwoorden, reageer op berichten — uw account, uw controle",
+    "readMessagesTitle": "Berichten lezen",
+    "readMessagesDesc": "Bekijk berichten uit elke chat met datumfilter en paginering",
+    "searchTitle": "Doorzoek alles",
+    "searchDesc": "Volledige tekstzoekfunctie in chats, berichten, contacten en kanalen",
+    "analyticsTitle": "Chatanalyses",
+    "analyticsDesc": "Ontvang chatinformatie, ledenlijsten, aantallen ongelezen berichten en gedetailleerde metadata",
+    "mediaTitle": "Media bekijken",
+    "mediaDesc": "Download en bekijk foto's direct in AI-gesprekken",
+    "contactsTitle": "Contacten en leden",
+    "contactsDesc": "Toegang tot uw contactenlijst en ledenlijsten van groepen/kanalen",
+    "writeTitle": "Verzenden & reageren",
+    "writeDesc": "Beantwoord berichten, verstuur foto's, voeg reacties toe en werk concepten bij",
+    "multiAccountTitle": "Meerdere accounts",
+    "multiAccountDesc": "Verbind meerdere Telegram-accounts met één AI-assistent en wissel ertussen met één commando",
+    "storiesTitle": "Stories",
+    "storiesDesc": "Lees, plaats, bewerk en bekijk wie uw stories heeft gezien — voor uzelf en voor kanalen die u beheert",
+    "uploadsTitle": "Bestanden en spraak",
+    "uploadsDesc": "Verstuur documenten, foto's, spraakberichten en albums vanaf uw computer of vanaf een URL"
+  },
+  "examples": {
+    "heading": "Wat mensen vragen",
+    "subheading": "Echte prompts die u direct na verbinden kunt gebruiken",
+    "morningTitle": "Ochtendbriefing",
+    "morningPrompt": "Vat mijn ongelezen berichten samen en markeer wat urgent is",
+    "findTitle": "Vind alles",
+    "findPrompt": "Vind berichten over de projectdeadline in onze werkchat",
+    "extractTitle": "Gegevens extraheren",
+    "extractPrompt": "Geef alle links weer die deze week in het designkanaal zijn gedeeld",
+    "peopleTitle": "Mensen zoeken",
+    "peoplePrompt": "Wie zijn de meest actieve leden van onze communitygroep?",
+    "overviewTitle": "Chatoverzicht",
+    "overviewPrompt": "Geef me een samenvatting van wat er vandaag in de teamchat is gebeurd",
+    "mediaTitle": "Media-overzicht",
+    "mediaPrompt": "Laat me de foto's zien die gisteren in de familiechat zijn verstuurd",
+    "ctaSeeAll": "Bekijk alle voorbeelden"
+  },
+  "howItWorks": {
+    "heading": "Hoe het werkt",
+    "subheading": "Drie stappen, 30 seconden, geen API-sleutels nodig",
+    "step1Title": "Connector toevoegen",
+    "step1Desc": "Klik op \"Connect\" in Claude.ai of voeg toe als app in ChatGPT",
+    "step2Title": "Scan de QR-code",
+    "step2Desc": "Open Telegram → Instellingen → Apparaten → Desktopapparaat koppelen → Scannen",
+    "step3Title": "Begin met vragen",
+    "step3Desc": "Vraag AI om uw chats te lezen, berichten te doorzoeken of gesprekken samen te vatten",
+    "ctaFullGuide": "Lees de volledige gids"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subheading": "Veelgestelde vragen over beveiliging en privacy",
+    "safeQ": "Is het veilig om mijn Telegram te verbinden?",
+    "safeA": "Ja. Uw account wordt verbonden via een QR-code — dezelfde flow die Telegram Web en Desktop gebruiken, zodat u de controle behoudt. Alleen-lezen tools werken direct. Schrijftools (een antwoord versturen, reageren, een concept opslaan) zijn beschikbaar zodat de AI namens u kan handelen wanneer u dat vraagt. Onomkeerbare acties (verwijderen, bewerken, verwijderen van leden) staan standaard uit en vereisen een uitdrukkelijke opt-in in uw instellingen, met een dagelijks quotum en een auditlog. U kunt op elk moment de verbinding verbreken of de sessie intrekken via Telegram → Instellingen → Apparaten.",
+    "readQ": "Kunt u mijn berichten op de server lezen?",
+    "readAStart": "Wij slaan uw berichten niet op. Elke toolaanroep haalt gegevens rechtstreeks op uit de API van Telegram en geeft die door aan de AI-assistent. Uw Telegram-sessiesleutel wordt op onze server bewaard zodat de connector tussen verzoeken door kan blijven werken, en wordt verwijderd zodra uw sessie eindigt (zie het volgende antwoord voor de exacte timing). Details over opslag en hardening vindt u in onze",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": ".",
+    "protocolQ": "Hoe verbindt het zonder de Bot API?",
+    "protocolA": "Het gebruikt MTProto — hetzelfde protocol dat de officiële Telegram-apps gebruiken. U authenticeert via een QR-code, net als wanneer u een nieuw apparaat koppelt. Vanuit Telegrams perspectief is het gewoon een andere ingelogde client.",
+    "disconnectQ": "Wat gebeurt er als ik de verbinding verbreek?",
+    "disconnectA": "Als u de connector expliciet verwijdert in Claude.ai of ChatGPT, logt de server de Telegram-sessie uit en verwijdert de sessiesleutel onmiddellijk. Als u alleen de AI-app sluit zonder de toegang in te trekken, wordt de in-memory-client direct vrijgegeven en wordt de opgeslagen sessiesleutel kort bewaard zodat u naadloos kunt hervatten; als u binnen een korte inactiviteitsperiode (enkele minuten) niet opnieuw verbindt, logt de server automatisch uit en verwijdert de sleutel. U kunt ook op elk moment een volledige intrekking afdwingen via Telegram → Instellingen → Apparaten.",
+    "chatgptQ": "Werkt het met ChatGPT?",
+    "chatgptAStart": "Ja. Voeg het toe als app in ChatGPT Instellingen → Apps (ontwikkelaarsmodus). Gebruik de URL",
+    "chatgptAEnd": "met OAuth-authenticatie. Werkt op de Plus-, Pro-, Team- en Enterprise-abonnementen.",
+    "openSourceQ": "Is de broncode open?",
+    "openSourceAStart": "Ja. De server is volledig open-source onder de MIT-licentie op",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "Kan ik meer dan één Telegram-account verbinden?",
+    "multiAccountA": "Ja. Nadat u uw eerste account heeft verbonden, vraagt u de assistent om er nog een toe te voegen met de tool `telegram-accounts-add` — u ontvangt een eenmalige URL met een QR-code voor het tweede account. Gebruik `telegram-accounts-switch` om in te stellen welk account bij de volgende toolaanroep wordt gebruikt. Geen disconnect/reconnect nodig."
+  },
+  "footer": {
+    "mit": "MIT-gelicentieerd",
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "tagline": "Telegram voor Claude AI & ChatGPT."
+  },
+  "language": {
+    "switcherLabel": "Taal"
+  },
+  "terms": {
+    "title": "Servicevoorwaarden",
+    "lastUpdated": "Laatst bijgewerkt"
+  },
+  "examplesPage": {
+    "metaTitle": "Voorbeelden — Wat mensen Claude AI en ChatGPT vragen over Telegram",
+    "metaDescription": "12 kant-en-klare prompts voor Claude AI en ChatGPT om uw Telegram-chats te lezen: ochtendbriefings, berichten vinden, gegevens extraheren, mensen zoeken en meer.",
+    "heading": "Praktijkvoorbeelden",
+    "subheading": "Twaalf kant-en-klare prompts om te plakken. Elk werkt nadat u Telegram via Snelstart heeft verbonden.",
+    "categoryLabel": "Categorie",
+    "cat_briefing": "Briefing",
+    "cat_search": "Zoeken",
+    "cat_analytics": "Analytics",
+    "cat_extract": "Extractie",
+    "cat_people": "Mensen",
+    "cat_media": "Media",
+    "tryThis": "Probeer deze prompt",
+    "items": {
+      "morning": {
+        "title": "Ochtendbriefing",
+        "description": "Een dagelijkse samenvatting van ongelezen chats, met urgente zaken bovenaan.",
+        "prompt": "Vat mijn ongelezen Telegram-berichten van de afgelopen 12 uur samen. Groepeer ze per chat, markeer alles waarin \"urgent\", \"deadline\" of een datum in de komende 48 uur wordt genoemd, en lijst alle directe vragen aan mij op.",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "Weekoverzicht van een druk kanaal",
+        "description": "Loop bij op een druk kanaal zonder door honderden berichten te scrollen.",
+        "prompt": "Bekijk de berichten van de afgelopen 7 dagen in mijn \"AI News\" Telegram-kanaal. Geef me 5 bullets met de meest besproken onderwerpen, met per onderwerp één voorbeeldlink.",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "Vind dat ene deadlinebericht",
+        "description": "Vind een specifiek eerder bericht zonder de exacte woorden te onthouden.",
+        "prompt": "Vind het bericht in onze werkchat waarin iemand de projectdeadline noemde. Toon me de datum, wie het stuurde en 2 berichten context ervoor en erna.",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "Vind gedeelde documenten",
+        "description": "Lijst elk bestand op dat iemand in een chat over een bepaalde periode heeft gedeeld.",
+        "prompt": "Toon me alle PDF- en DOCX-bijlagen die de afgelopen 30 dagen in de Telegram-chat \"Design Team\" zijn gedeeld, gesorteerd van nieuw naar oud, met de bestandsnaam en wie het verstuurde.",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "Alle deze week gedeelde links",
+        "description": "Stel een leeslijst samen van links die uw community deelde.",
+        "prompt": "Lijst elke URL op die deze week is gedeeld in het Telegram-kanaal \"Reading Group\". Verwijder duplicaten, groepeer per domein en voeg de tijdstempel van het bericht aan elk toe.",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "Actiepunten extraheren",
+        "description": "Maak van een informele chatthread een TODO-lijst.",
+        "prompt": "Lees de laatste 50 berichten in mijn teamchat en extraheer alle actiepunten. Vermeld bij elke actie de verantwoordelijke, de deadline indien genoemd en een omschrijving van één regel.",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "Meest actieve communityleden",
+        "description": "Spot helpers en leiders in een communitygroep.",
+        "prompt": "Lijst in onze Telegram-communitygroep de top 10 meest actieve leden van de afgelopen 30 dagen op. Toon voor elk hoeveel berichten ze hebben gestuurd en één representatief recent bericht.",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "Wie heeft mij genoemd",
+        "description": "Vind berichten die u rechtstreeks aanspraken.",
+        "prompt": "Toon me alle berichten van de afgelopen 7 dagen waarin iemand mij heeft genoemd via @username of direct heeft gereageerd op een van mijn berichten. Groepeer per chat.",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "Chatactiviteit door de tijd",
+        "description": "Zie wanneer een chat druk is en wanneer rustig.",
+        "prompt": "Toon voor mijn \"Engineering Team\"-chat het aantal berichten per dag voor de afgelopen 14 dagen. Vertel me welke dagen ongebruikelijke pieken of stiltes hadden.",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "Ongelezen per chat",
+        "description": "Triëer uw inbox met één prompt.",
+        "prompt": "Lijst al mijn Telegram-chats op die op dit moment ongelezen berichten hebben, gesorteerd op aflopend aantal ongelezen berichten. Toon voor elk de chatnaam en de eerste 3 ongelezen berichten.",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "Recente familiefoto's",
+        "description": "Haal recent gedeelde foto's op en bekijk ze direct in het gesprek.",
+        "prompt": "Toon me de foto's die de afgelopen 3 dagen in de Telegram-chat \"Familie\" zijn gestuurd. Geef ze inline weer met de datum en wie elke foto heeft gestuurd.",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "Transcripties van spraakberichten",
+        "description": "Scan lange spraaknotities door ze als tekst te lezen.",
+        "prompt": "Vind alle spraakberichten die deze week in mijn \"Coworking\"-groepschat zijn verstuurd. Transcribeer elk bericht en presenteer ze als een chronologische lijst met afzender en tijdstempel.",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "Snelstart — Verbind Telegram met Claude AI of ChatGPT",
+    "metaDescription": "Stap-voor-stapgids om uw Telegram-account in 30 seconden met Claude AI of ChatGPT te verbinden. Inloggen met QR-code, geen API-sleutels.",
+    "heading": "Snelstart",
+    "subheading": "Verbind uw Telegram in minder dan een minuut. Kies hieronder uw AI-assistent.",
+    "tabClaudeTitle": "Voor Claude AI",
+    "tabClaudeDesc": "Voeg de connector toe in claude.ai · 5 stappen · ~30 seconden",
+    "tabClaudeCta": "Open Claude-gids",
+    "tabChatGPTTitle": "Voor ChatGPT",
+    "tabChatGPTDesc": "Voeg toe als app in ChatGPT · 3 stappen · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "Open ChatGPT-gids",
+    "needAccount": "U heeft een Telegram-account op uw telefoon nodig met een recente Telegram-client (zodat de QR-login-optie beschikbaar is).",
+    "claudeMetaTitle": "Claude AI Snelstart — Telegram verbinden",
+    "claudeMetaDescription": "Verbind Telegram in 5 stappen met Claude.ai via het Connectors-menu. Lees berichten, doorzoek chats, haal contacten op.",
+    "claudeHeading": "Telegram met Claude AI verbinden",
+    "claudeIntro": "Vijf stappen. Ongeveer dertig seconden. Geen API-sleutels.",
+    "claudeStep1Title": "Open de Claude.ai-instellingen",
+    "claudeStep1Desc": "Log in op claude.ai en open Instellingen. De Free-, Pro-, Max- en Team-abonnementen ondersteunen allemaal connectors.",
+    "claudeStep2Title": "Ga naar Connectors",
+    "claudeStep2Desc": "Zoek in Instellingen het Connectors-gedeelte en klik op \"Add custom connector\".",
+    "claudeStep3Title": "Plak de MCP-URL",
+    "claudeStep3Desc": "Voer de onderstaande URL in het connectorvenster in en klik op Connect.",
+    "claudeStep4Title": "OAuth goedkeuren + QR scannen",
+    "claudeStep4Desc": "Claude.ai stuurt u door naar ons OAuth-toestemmingsscherm. Klik op Approve en er verschijnt een QR-code. Open Telegram → Instellingen → Apparaten → Desktopapparaat koppelen → scan de QR.",
+    "claudeStep5Title": "Begin met vragen",
+    "claudeStep5Desc": "Claude.ai stuurt u terug; u ziet een groene \"Connected\"-status. Vraag het uw chats te lezen: \"Vat mijn ongelezen berichten samen\" is een goede eerste prompt.",
+    "claudeTroubleshootHeading": "Probleemoplossing",
+    "claudeTroubleshootQRTitle": "QR-code verlopen of niet gescand",
+    "claudeTroubleshootQRDesc": "QR-codes zijn ongeveer 30 seconden geldig. Ververs het connectorvenster en probeer opnieuw. Zorg dat uw telefoon internettoegang heeft tijdens het scannen.",
+    "claudeTroubleshootDisconnectedTitle": "Connector toont \"disconnected\"",
+    "claudeTroubleshootDisconnectedDesc": "Open de connector in Claude.ai en klik op Reconnect — u krijgt een nieuwe QR. Sessies kunnen ook worden ingetrokken via Telegram → Instellingen → Apparaten.",
+    "claudeTroubleshootChatsTitle": "Lege chatlijst",
+    "claudeTroubleshootChatsDesc": "Als Claude zegt dat u geen chats heeft, moet uw Telegram-sessie waarschijnlijk opnieuw geactiveerd worden. Verbreek de verbinding en verbind opnieuw via claude.ai → Instellingen → Connectors.",
+    "chatgptMetaTitle": "ChatGPT Snelstart — Telegram verbinden",
+    "chatgptMetaDescription": "Verbind Telegram in 3 stappen met ChatGPT via Apps Directory. Plus-, Pro-, Team- en Enterprise-abonnementen worden ondersteund.",
+    "chatgptHeading": "Telegram met ChatGPT verbinden",
+    "chatgptIntro": "Drie stappen. ChatGPT Plus, Pro, Team of Enterprise vereist (Apps-functie).",
+    "chatgptStep1Title": "Schakel Ontwikkelaarsmodus in",
+    "chatgptStep1Desc": "Schakel in ChatGPT Instellingen → Connectors → Advanced de Developer Mode in. Hiermee kunt u eigen MCP-apps toevoegen.",
+    "chatgptStep2Title": "Voeg de app-URL toe",
+    "chatgptStep2Desc": "Kies in Instellingen → Connectors → Create de optie I trust this application, plak de onderstaande URL en klik op Create.",
+    "chatgptStep3Title": "OAuth + QR scannen",
+    "chatgptStep3Desc": "ChatGPT stuurt u door naar ons OAuth-scherm. Keur goed en scan vervolgens de QR met Telegram → Instellingen → Apparaten → Desktopapparaat koppelen. ChatGPT stuurt u terug en de app is klaar voor gebruik.",
+    "chatgptTroubleshootHeading": "Probleemoplossing",
+    "chatgptTroubleshootDoubleQRTitle": "Er verschenen twee QR-codes",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT opent bij de eerste verbinding soms twee parallelle OAuth-flows. Scan een van beide QR's — de tweede flow leidt automatisch terug naar de eerste sessie. Het dubbele tabblad sluiten is geen probleem.",
+    "chatgptTroubleshootLinkNotFoundTitle": "\"Link not found\" na herstart",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT herverbindt niet automatisch na een serverherstart. Verbreek de app en verbind hem opnieuw in ChatGPT Instellingen → Apps om de SSE-stream te herstellen.",
+    "urlLabel": "Connector-URL",
+    "copyLabel": "Kopiëren",
+    "copiedLabel": "Gekopieerd!",
+    "backToOverview": "Terug naar Snelstart",
+    "oauthDocsHint": "Bouw je je eigen MCP-client?",
+    "oauthDocsLink": "Bekijk de OAuth-referentie voor ontwikkelaars →"
+  },
+  "oauthDocs": {
+    "metaTitle": "OAuth-ontwikkelaarsreferentie — MCP Telegram",
+    "metaDescription": "Bouw een eigen MCP-client tegen mcp-telegram.com — OAuth volgens RFC 6749/7591/7636/8252 met PKCE en ondersteuning voor loopback-redirects.",
+    "backToQuickstart": "Terug naar Quickstart",
+    "heading": "OAuth voor eigen MCP-clients",
+    "lead": "Als je je eigen MCP-client bouwt (CLI, SDK, IDE-plug-in), beschrijft deze pagina onze OAuth-implementatie: welke standaarden we ondersteunen, endpoints, redirect_uri-regels en hoe je veelvoorkomende fouten oplost. Gebruikers van Claude.ai en ChatGPT hebben deze pagina niet nodig — bekijk in plaats daarvan de Quickstart.",
+    "rfcHeading": "Standaarden die we implementeren",
+    "rfcLead": "mcp-telegram.com is volledig compatibel met de OAuth-specificaties waarop het MCP-ecosysteem leunt — geen propriëtaire uitbreidingen, geen gedeelde secrets die in clients zijn ingebakken.",
+    "rfc6749": "OAuth 2.0 Authorization Framework — basis authorization code grant met refresh tokens",
+    "rfc7591": "Dynamic Client Registration — elke client kan zichzelf registreren via /oauth/register zonder voorafgaande afstemming",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — S256-challenge vereist voor publieke clients",
+    "rfc8252": "OAuth 2.0 for Native Apps — loopback IP redirect URI's met flexibiliteit voor ephemerale poorten",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — discovery-document op /.well-known/oauth-authorization-server",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — discovery van de MCP-resourcegrens",
+    "endpointsHeading": "Endpoints",
+    "endpointMetadata": "Authorization server metadata (RFC 8414)",
+    "endpointRegister": "Dynamic client registration (RFC 7591)",
+    "endpointAuthorize": "Authorization-endpoint",
+    "endpointToken": "Token-endpoint",
+    "endpointMcp": "MCP-resource (Streamable HTTP)",
+    "copyLabel": "Kopiëren",
+    "copiedLabel": "Gekopieerd",
+    "flowHeading": "Authorization code flow met PKCE",
+    "flowLead": "Standaard RFC 6749 §4.1 + RFC 7636 flow. Geen verrassingen — als je OAuth-bibliotheek \"authorization code + PKCE\" aankan, werkt het gewoon.",
+    "flowStep1Title": "Registreer je client",
+    "flowStep1Desc": "POST /oauth/register met { redirect_uris: [\"http://127.0.0.1:<port>/callback\"], client_name: \"jouw-client-naam\" }. De server retourneert client_id + client_secret (het secret is optioneel voor publieke PKCE-clients, maar onschadelijk om te ontvangen).",
+    "flowStep2Title": "Genereer een PKCE-paar",
+    "flowStep2Desc": "Genereer een willekeurige code_verifier van 43–128 tekens en bereken vervolgens code_challenge = BASE64URL(SHA256(code_verifier)). Sla de verifier lokaal op voor stap 4.",
+    "flowStep3Title": "Open /oauth/authorize in een browser",
+    "flowStep3Desc": "Stuur de gebruiker door naar /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256. De server toont een QR-code; de gebruiker scant die in de Telegram-app om te authenticeren.",
+    "flowStep4Title": "Ontvang de authorization code",
+    "flowStep4Desc": "Na het scannen van de QR redirect de server naar jouw redirect_uri met ?code=...&state=.... Controleer of de state-parameter overeenkomt met wat je hebt verzonden.",
+    "flowStep5Title": "Wissel code in voor een token",
+    "flowStep5Desc": "POST /oauth/token met grant_type=authorization_code, code, redirect_uri, code_verifier, client_id. Je ontvangt een access_token (TTL van 10 jaar — zie Token-levensduur hieronder) en een refresh_token. Gebruik het access_token als Authorization: Bearer ... op /mcp-verzoeken.",
+    "redirectUriHeading": "Matchingregels voor redirect_uri",
+    "redirectUriLead": "We volgen RFC 8252 §7.3 en §8.4 strikt. Het matching-algoritme hangt af van of de geregistreerde URI een loopback IP-literal is.",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 of http://[::1])",
+    "redirectUriLoopbackDesc": "Als je een loopback-URI hebt geregistreerd, moet de redirect_uri op het moment van authorize precies overeenkomen qua scheme, host, path en query — maar de poort mag verschillen. Dit wordt vereist door RFC 8252 §7.3 omdat native clients zich binden aan een door het OS toegewezen ephemerale poort die tussen runs kan veranderen.",
+    "redirectUriLoopbackRule1": "Geregistreerd http://127.0.0.1:36201/callback matcht authorize-tijd http://127.0.0.1:50000/callback ✅",
+    "redirectUriLoopbackRule2": "Geregistreerd http://127.0.0.1:36201/callback matcht NIET http://127.0.0.1:50000/different-path — het path moet exact zijn",
+    "redirectUriLoopbackRule3": "Geregistreerd http://[::1]:36201/cb matcht NIET http://127.0.0.1:36201/cb — IPv4- en IPv6-loopback zijn aparte identifiers",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "Byte-voor-byte exacte match vereist, inclusief path, query en poort (RFC 6749 §3.1.2). Geen flexibiliteit.",
+    "redirectUriLocalhostTitle": "localhost (NIET aanbevolen)",
+    "redirectUriLocalhostDesc": "We behandelen http://localhost als een gewone hostnaam — exacte match vereist, geen flexibiliteit op de poort. RFC 8252 §8.3 raadt aan om IP-literals (127.0.0.1 / [::1]) te gebruiken in plaats van localhost, omdat DNS-resolutie afhangt van de implementatie.",
+    "pkceHeading": "PKCE is verplicht",
+    "pkceDesc": "code_challenge_method=S256 is vereist bij elk authorize-verzoek. De methode Plain wordt geweigerd. Als je code_challenge volledig overslaat, faalt de /token-uitwisseling bij de validatie van code_verifier.",
+    "tokenLifetimeHeading": "Token-levensduur",
+    "tokenLifetimeDesc": "De TTL van access_token is bewust lang (10 jaar) omdat sommige MCP-clients refresh_token niet betrouwbaar persistent opslaan. Er wordt nog steeds een refresh_token uitgegeven dat bij elke refresh rouleert (RFC 6819 §5.2.2.3). De gebruiker kan op elk moment alle tokens intrekken via /my/sessions of door uit te loggen bij Telegram. De gebruiker kan ook expliciet POSTen naar /oauth/revoke (RFC 7009) om een sessie te beëindigen.",
+    "troubleshootHeading": "Veelvoorkomende fouten",
+    "troubleshootInvalidRedirectTitle": "HTTP 400 \"Invalid redirect_uri\" op /oauth/authorize",
+    "troubleshootInvalidRedirectDesc": "De query-parameter redirect_uri komt niet overeen met een URI die voor deze client_id is geregistreerd. Voor loopback-clients: controleer of scheme + host + path + query exact overeenkomen (alleen de poort is flexibel). Voor HTTPS-clients: volledige byte-gelijkheid is vereist — let op trailing slashes en verschillen in URL-encoding.",
+    "troubleshootUnknownClientTitle": "HTTP 400 \"Unknown client\"",
+    "troubleshootUnknownClientDesc": "De client_id bestaat niet in onze database. Ofwel heb je de /oauth/register-stap overgeslagen, ofwel is de registratierespons verloren gegaan voordat je het client_id opsloeg, ofwel is de client door de gebruiker ingetrokken via /my/clients.",
+    "troubleshootNeedsAuthTitle": "Client toont herhaaldelijk \"Needs Auth\"",
+    "troubleshootNeedsAuthDesc": "Als je client wel access_token persistent opslaat maar geen refresh_token, zie je dit wanneer het access_token verloopt. Onze access tokens hebben juist een TTL van 10 jaar om dit te verzachten, maar als je client tokens aan clientzijde na een kortere periode laat verlopen, moet je ofwel refresh_token persistent opslaan ofwel op aanvraag /oauth/revoke + opnieuw authenticeren aanroepen.",
+    "testedClientsHeading": "Geteste clients",
+    "testedClientsLead": "Bevestigd interoperabel met onze server. Bouw je iets nieuws en werkt het, stuur ons dan een PR om het hier toe te voegen.",
+    "testedClientClaude": "Claude.ai web — via ingebouwde MCP connector",
+    "testedClientChatGPT": "ChatGPT Apps — via ingebouwde MCP connector",
+    "testedClientHermes": "Hermes Agent — open-source CLI MCP-client (RFC 8252 loopback flow)",
+    "testedClientCursor": "Cursor MCP — IDE-plug-in (RFC 8252 loopback flow)",
+    "testedClientGeneric": "Elke client die voldoet aan RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252 zou aan onze kant zonder codewijzigingen moeten werken.",
+    "multiAccountHeading": "Meerdere Telegram-accounts op één OAuth-verbinding",
+    "multiAccountLead": "Sinds v2.32.0 kan één OAuth-verbinding meerdere Telegram-identiteiten bevatten en met één tool-aanroep tussen accounts wisselen — geen Disconnect/Connect-cyclus, geen nieuwe client-registratie.",
+    "multiAccountStep1Title": "Bekijk wat er gekoppeld is",
+    "multiAccountStep1Desc": "Roep telegram-accounts-list aan. U ziet uw primary (OAuth-gebonden) account gemarkeerd met ⭐ als deze actief is, plus eventuele secundaire accounts die u heeft toegevoegd.",
+    "multiAccountStep2Title": "Koppel nog een account",
+    "multiAccountStep2Desc": "Roep telegram-accounts-add aan met een optionele label (bijv. \"testing\"). De tool retourneert een eenmalige URL (TTL 10 minutes) — open deze op een willekeurig apparaat en scan de QR met het Telegram-account dat u wilt toevoegen.",
+    "multiAccountStep3Title": "Wissel het actieve account",
+    "multiAccountStep3Desc": "Roep telegram-accounts-switch aan met identifier=label, @username, account_id of 'primary'. De volgende telegram-* aanroep gebruikt dit account direct. Geen reconnect nodig.",
+    "multiAccountStep4Title": "Ontkoppel een secundair account",
+    "multiAccountStep4Desc": "Roep telegram-accounts-remove identifier=… aan voor een secundair account. Het Telegram-account zelf wordt NIET uitgelogd — alleen de koppeling hier wordt verwijderd. De primary kan niet op deze manier worden verwijderd; gebruik de Disconnect-flow van uw client om volledig uit te loggen.",
+    "multiAccountSecurityNote": "Elke OAuth-verbinding is geïsoleerd: accounts die u via Hermes koppelt zijn onzichtbaar voor Claude.ai of ChatGPT, zelfs als het om dezelfde Telegram-identiteit gaat. Om verschillende accounts aan verschillende MCP-clients te koppelen, registreer elke client afzonderlijk en gebruik telegram-accounts-add binnen zijn eigen sessie."
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "Ontdek de functies",
+      "lead": "Eenmaal verbonden laten deze handleidingen zien hoe u de AI om de populairste tools kunt vragen.",
+      "cta": "Handleiding openen →",
+      "multiAccountTitle": "Meerdere accounts",
+      "multiAccountDesc": "Voeg meerdere Telegram-accounts toe aan één connector en wissel met één commando.",
+      "storiesTitle": "Stories",
+      "storiesDesc": "Lees uw feed, zie wie die van u heeft bekeken, plaats en pin highlights.",
+      "uploadsTitle": "Bestanden en spraak",
+      "uploadsDesc": "Verstuur documenten, foto's, spraakberichten en albums — vanaf uw computer of een URL."
+    },
+    "multiAccount": {
+      "metaTitle": "Verbind meerdere Telegram-accounts met Claude AI en ChatGPT",
+      "metaDescription": "Voeg meerdere Telegram-accounts toe aan één AI-connector en wissel met één commando — geen Disconnect/Connect nodig. Persoonlijk + werk + testen in dezelfde chat.",
+      "backToOverview": "Terug naar Snelstart",
+      "heading": "Meerdere Telegram-accounts in één AI",
+      "intro": "Verbind één keer via de Snelstart en koppel daarna extra Telegram-accounts (persoonlijk, werk, testen) aan dezelfde Claude AI- of ChatGPT-connector. Bepaal met één commando welk account de volgende tool-aanroep gebruikt — zonder Disconnect/Connect-cyclus.",
+      "step1Title": "Verbind uw eerste account",
+      "step1Desc": "Doorloop de Snelstart voor Claude AI of ChatGPT. Het account waarmee u de QR scant wordt uw primary-account — daaraan is OAuth gekoppeld, gemarkeerd met ⭐ in de accountlijst.",
+      "step2Title": "Vraag de AI om nog een account toe te voegen",
+      "step2Desc": "Zeg: \"Voeg een tweede Telegram-account toe, label 'work'.\" De AI roept telegram-accounts-add aan en antwoordt met een eenmalige URL. De URL is 10 minuten geldig en werkt op elk apparaat — open deze in een browser om een QR-code te zien.",
+      "step3Title": "Scan de QR met het nieuwe account",
+      "step3Desc": "Open Telegram op de telefoon met het account dat u wilt toevoegen. Instellingen → Apparaten → Desktop-apparaat koppelen → scan de QR. Het account wordt gekoppeld, krijgt het door u gekozen label en wordt direct actief.",
+      "step4Title": "Wissel tussen accounts",
+      "step4Desc": "Zeg: \"Wissel naar mijn primary-account\" of \"Wissel naar het 'work'-account.\" De AI roept telegram-accounts-switch aan en de volgende tool-aanroep gebruikt dat account. Gebruik \"toon mijn Telegram-accounts\" om te zien welke gekoppeld zijn.",
+      "step5Title": "Ontkoppel een account als u klaar bent",
+      "step5Desc": "Zeg: \"Verwijder het 'work'-Telegram-account.\" De AI roept telegram-accounts-remove aan. Alleen de koppeling hier wordt verwijderd — het Telegram-account zelf wordt NIET uitgelogd. Uw primary-account kan niet op deze manier worden verwijderd; gebruik de Disconnect-flow in uw AI-client.",
+      "promptsHeading": "Probeer deze prompts",
+      "prompt1": "Toon mijn Telegram-accounts en vertel welk account actief is",
+      "prompt2": "Voeg een nieuw Telegram-account toe, label 'testing'",
+      "prompt3": "Wissel naar @my_work_username en vat de ongelezen berichten samen",
+      "troubleshootHeading": "Probleemoplossing",
+      "troubleshoot1Title": "\"This URL has expired\"",
+      "troubleshoot1Desc": "Add-account-URL's zijn eenmalig en vervallen na 10 minuten. Vraag de AI om een nieuwe te genereren met telegram-accounts-add.",
+      "troubleshoot2Title": "Probeerde mijn primary toe te voegen als secundair",
+      "troubleshoot2Desc": "De add-account-flow weigert dezelfde Telegram-identiteit zowel als primary als secundair te koppelen — dat zou een duplicaat opleveren. Scan met een ander Telegram-account, of gebruik de bestaande primary direct (die is altijd beschikbaar).",
+      "troubleshoot3Title": "Gewisseld maar het volgende antwoord gebruikt nog steeds het verkeerde account",
+      "troubleshoot3Desc": "Bevestig met \"welk Telegram-account is nu actief?\" — de AI roept telegram-accounts-current aan en toont de live status. Als een switch niet aansloeg, kan de identifier het verkeerde account hebben gematcht; probeer het numerieke account_id uit de accountlijst."
+    },
+    "stories": {
+      "metaTitle": "Lees en plaats Telegram Stories met Claude AI en ChatGPT",
+      "metaDescription": "Lees stories van contacten en kanalen, zie wie de uwe heeft bekeken, plaats nieuwe en pin highlights — allemaal via Claude AI of ChatGPT.",
+      "backToOverview": "Terug naar Snelstart",
+      "heading": "Telegram Stories in uw AI",
+      "intro": "Stories die contacten en kanalen die u volgt hebben geplaatst, kijkerslijsten voor de stories die u heeft geplaatst, en tools om uw eigen stories te plaatsen, pinnen, bewerken en verwijderen — allemaal beschikbaar als AI-tools.",
+      "step1Title": "Lees stories uit uw feed",
+      "step1Desc": "Zeg: \"Toon mij actieve stories van mensen die ik volg.\" De AI roept telegram-get-all-stories aan en geeft compacte metadata terug (id, datum, vervaldatum, bijschrift, mediatype, tellers) voor elke story die momenteel in uw feed staat. Paginering wordt ondersteund — vraag om meer om oudere items te laden.",
+      "step2Title": "Zie wie uw story heeft bekeken",
+      "step2Desc": "Zeg: \"Toon de kijkers van mijn laatste story.\" De AI roept telegram-get-story-views aan en geeft kijkers terug met hun reactie-emoji (indien aanwezig) en weergavedatum, plus totalen voor weergaves, doorsturen en reacties. Let op: niet-Premium-accounts krijgen mogelijk niet de volledige kijkerslijst, en zeer oude stories kunnen hun kijkersdata kwijt zijn.",
+      "step3Title": "Plaats een nieuwe story",
+      "step3Desc": "Upload eerst een afbeelding of korte video (open mcp-telegram.com/my/upload, sleep het bestand erin, kopieer de uploadId) of geef een https://-URL door die de cloud kan ophalen. Zeg dan: \"Plaats een nieuwe story op mijn profiel vanuit deze uploadId.\" De AI roept telegram-send-story aan. Privacyregels (everyone / contacts / close friends) worden expliciet doorgegeven.",
+      "step4Title": "Pin highlights of bewerk bijschriften",
+      "step4Desc": "Zeg: \"Pin story 12345 op mijn profiel.\" De AI roept telegram-toggle-story-pinned aan (maximaal 3 stories kunnen worden gepind). Om een bijschrift te bewerken: \"Verander het bijschrift van story 12345 in 'Nieuw bijschrift'\" — de AI roept telegram-edit-story aan. Het mediabestand vervangen wordt niet ondersteund in de cloud; plaats in plaats daarvan een nieuwe story.",
+      "promptsHeading": "Probeer deze prompts",
+      "prompt1": "Toon actieve stories van contacten en lees ze daarna hardop voor",
+      "prompt2": "Wie heeft mijn laatste story bekeken? Groepeer kijkers op reactie-emoji.",
+      "prompt3": "Toon mijn gepinde stories en vraag of ik er een wil ontpinnen",
+      "troubleshootHeading": "Probleemoplossing",
+      "troubleshoot1Title": "Lege kijkerslijst op mijn story",
+      "troubleshoot1Desc": "Twee veelvoorkomende oorzaken: (1) Telegram bewaart de volledige kijkerslijst slechts beperkte tijd en zeer oude stories kunnen die kwijt zijn; (2) sommige accounts (niet-Premium) krijgen de volledige lijst überhaupt niet. De totalen (viewsCount, reactionsCount) worden nog wel teruggegeven.",
+      "troubleshoot2Title": "Kan het mediabestand in een bestaande story niet wijzigen",
+      "troubleshoot2Desc": "telegram-edit-story kan bijschrift en privacyregels bijwerken, maar de cloud weigert expliciet het mediabestand te vervangen (dat zou bytes opnieuw via het bestandssysteem moeten uploaden). Verwijder de oude story en plaats in plaats daarvan een nieuwe."
+    },
+    "uploads": {
+      "metaTitle": "Stuur bestanden, spraakberichten en albums vanuit Claude AI en ChatGPT naar Telegram",
+      "metaDescription": "Stuur documenten, foto's, spraakberichten en albums naar elke Telegram-chat via Claude AI of ChatGPT — vanaf uw computer of direct vanuit een URL.",
+      "backToOverview": "Terug naar Snelstart",
+      "heading": "Bestanden en spraakberichten naar Telegram sturen",
+      "intro": "Documenten, foto's, spraakberichten, video-notities, albums, zelfs stories en een nieuwe profielfoto — alles met bytes eraan. De AI verstuurt namens u, vanuit een bestand dat u één keer heeft geüpload of direct vanuit een publieke https://-URL.",
+      "step1Title": "Kies hoe de bytes binnenkomen",
+      "step1Desc": "Twee paden: (1) upload één keer een bestand op mcp-telegram.com/my/upload, kopieer de teruggegeven uploadId en verwijs ernaar in uw prompts; of (2) geef de AI een https://-URL die naar het bestand wijst — de cloud haalt het op (met SSRF-beveiliging, dus lokale/interne adressen worden geblokkeerd). De maximale bestandsgrootte is ongeveer 50 MB.",
+      "step2Title": "Verstuur een enkel bestand of spraakbericht",
+      "step2Desc": "Zeg: \"Stuur deze PDF naar @friend\" met de uploadId of URL. De AI roept telegram-send-file aan. Voor spraakberichten (OGG/Opus heeft voorkeur, M4A/MP3 werken ook) gebruik telegram-send-voice. Voor ronde video-notities gebruik telegram-send-video-note.",
+      "step3Title": "Verstuur een album van 1-10 foto's of video's",
+      "step3Desc": "Zeg: \"Stuur deze 5 foto's naar mijn familiechat als album, met bijschriften.\" De AI roept telegram-send-album aan. Elk item krijgt zijn eigen uploadId-of-URL en optioneel bijschrift. Het bijschrift van het eerste item verschijnt als albumbijschrift in Telegram.",
+      "step4Title": "Stel een nieuwe profielfoto in",
+      "step4Desc": "Zeg: \"Stel dit in als mijn Telegram-profielfoto\" met een uploadId of URL. De AI roept telegram-set-profile-photo aan. Zowel afbeeldingen als korte MP4's werken. Gebruik fallback:true als u wilt dat de foto getoond wordt wanneer uw account privé is.",
+      "promptsHeading": "Probeer deze prompts",
+      "prompt1": "Stuur het bestand op https://example.com/contract.pdf naar @lawyer",
+      "prompt2": "Maak een album van de 4 foto's die ik heb geüpload en plaats het in de familiechat met het bijschrift 'Weekendtrip'",
+      "prompt3": "Stel mijn nieuwe profielfoto in vanuit uploadId abc123",
+      "troubleshootHeading": "Probleemoplossing",
+      "troubleshoot1Title": "URL ophalen mislukte met \"address not allowed\"",
+      "troubleshoot1Desc": "De SSRF-bescherming blokkeert URL's die naar privé-, link-local-, loopback- of metadata-IP-adressen resolven. Gebruik een publieke https://-URL, of upload het bestand eerst via /my/upload en verwijs naar de uploadId.",
+      "troubleshoot2Title": "Bestand te groot",
+      "troubleshoot2Desc": "Cloud-uploads zijn beperkt tot ongeveer 50 MB. Voor grotere bestanden, host ze op een publieke server en geef de https://-URL door — Telegram zelf ondersteunt tot 2 GB, de cloud-limiet geldt alleen voor de upload-stap.",
+      "troubleshoot3Title": "uploadId verlopen of niet gevonden",
+      "troubleshoot3Desc": "Lopende uploads worden kort bewaard na /my/upload. Als u te lang heeft gewacht met gebruik, upload opnieuw en gebruik de nieuwe uploadId."
+    }
+  },
+  "consent": {
+    "title": "We gebruiken analyse.",
+    "text": "We gebruiken Yandex.Metrika en Google Analytics om te begrijpen hoe de site wordt gebruikt. Er wordt niets bijgehouden totdat je akkoord gaat.",
+    "accept": "Accepteren",
+    "decline": "Weigeren",
+    "privacyLink": "Privacybeleid"
+  },
+  "privacyPage": {
+    "title": "Privacybeleid",
+    "metaDescription": "Privacybeleid voor de gehoste Telegram MCP-connector van {brand}.",
+    "lastUpdated": "Laatst bijgewerkt: {date}",
+    "updatedDate": "2 juni 2026",
+    "overview": {
+      "heading": "Overzicht",
+      "body": "{brand} (<host>{hostLabel}</host>) is een gehoste connector waarmee AI-assistenten (Claude, ChatGPT) toegang krijgen tot je Telegram-account via het MCP-protocol. Je privacy is belangrijk voor ons. Dit beleid legt uit welke gegevens we verzamelen, hoe we ze gebruiken en wat je rechten zijn."
+    },
+    "collect": {
+      "heading": "Wat we verzamelen",
+      "items": {
+        "0": {
+          "term": "Telegram-sessiegegevens",
+          "desc": "Een versleuteld sessietoken wordt op onze server opgeslagen zodat je verbonden blijft tussen verzoeken. Het wordt verwijderd zodra je de verbinding verbreekt."
+        },
+        "1": {
+          "term": "Gebruikslogboeken",
+          "desc": "We loggen welke MCP-tools worden aangeroepen (bijv. \"list-chats\", \"read-messages\"), het tijdstip en je Telegram-gebruikers-ID. We loggen <em>geen</em> berichtinhoud, chatnamen of persoonlijke gegevens uit je chats."
+        },
+        "2": {
+          "term": "OAuth-tokens",
+          "desc": "Tijdelijke tokens om je AI-client (Claude/ChatGPT) bij onze server te authenticeren. Opgeslagen in het geheugen, niet permanent bewaard."
+        }
+      }
+    },
+    "analytics": {
+      "heading": "Website-analyse",
+      "body": "Onze openbare website (niet de MCP-connector zelf) gebruikt <metrikaHref>Yandex.Metrika</metrikaHref> en <gaHref>Google Analytics</gaHref> om te begrijpen hoe bezoekers de site gebruiken. Deze tools plaatsen cookies en kunnen geanonimiseerd gebruik registreren. <strong>Ze worden pas uitgevoerd nadat je de toestemmingsbanner hebt geaccepteerd</strong> — als je weigert, worden er geen analysescripts geladen en geen cookies geplaatst.",
+      "items": {
+        "0": {
+          "term": "Wat het omvat",
+          "desc": "Alleen de marketing-/documentatiewebsite. Je Telegram-gegevens en MCP-verzoeken worden nooit naar een analysedienst gestuurd."
+        },
+        "1": {
+          "term": "Yandex.Metrika",
+          "desc": "Bevat Webvisor (geanonimiseerde sessieweergave van pagina-interacties) en klikkaarten. Formuliervelden worden standaard gemaskeerd; onze pagina's bevatten geen invoerformulieren met persoonlijke gegevens."
+        },
+        "2": {
+          "term": "Afmelden",
+          "desc": "Weiger de toestemmingsbanner, wis de cookie/localStorage <strong>mcpt-consent</strong> om opnieuw gevraagd te worden, of blokkeer analysedomeinen in je browser."
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "Wat we NIET verzamelen",
+      "items": {
+        "0": "Berichtinhoud, mediabestanden of chatgeschiedenis",
+        "1": "Telefoonnummers, contactenlijsten of profielgegevens",
+        "2": "Wachtwoorden of Telegram 2FA-codes"
+      },
+      "twoFactorNote": "Als je account een Telegram-cloudwachtwoord (2FA) gebruikt, wordt dat wachtwoord <strong>alleen</strong> gebruikt om het inloggen te voltooien — het passeert onze server in het geheugen tijdens de controle en wordt <strong>nooit opgeslagen of gelogd</strong>."
+    },
+    "dataFlow": {
+      "heading": "Hoe je gegevens stromen",
+      "body": "Wanneer je Claude of ChatGPT vraagt je Telegram-berichten te lezen, stuurt de AI-client een verzoek naar onze server. Onze server haalt gegevens op uit de API van Telegram met behulp van je sessie, geeft die terug aan de AI-client en bewaart ze niet. Berichtinhoud passeert onze server, maar wordt <strong>niet opgeslagen of gelogd</strong>."
+    },
+    "retention": {
+      "heading": "Gegevensbewaring",
+      "items": {
+        "0": {
+          "term": "Sessietokens",
+          "desc": "Verwijderd wanneer je de verbinding verbreekt of na inactiviteit."
+        },
+        "1": {
+          "term": "Gebruikslogboeken",
+          "desc": "Bewaard voor analyse en snelheidsbeperking. Geen persoonlijke inhoud."
+        },
+        "2": {
+          "term": "OAuth-gegevens",
+          "desc": "Alleen in het geheugen, gewist bij herstart van de server."
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "Derden",
+      "body": "We verkopen, delen of dragen je Telegram-gegevens niet over aan derden. Je Telegram-gegevens worden alleen namens jou benaderd via de officiële Telegram MTProto-API. De AI-client (Anthropic/OpenAI) ontvangt je Telegram-gegevens als onderdeel van het gesprek — hun privacybeleid is op die verwerking van toepassing. Aanbieders van website-analyse (Yandex, Google) ontvangen alleen geanonimiseerde sitegebruiksgegevens, nooit je Telegram-gegevens."
+    },
+    "security": {
+      "heading": "Beveiliging",
+      "body": "Alle verbindingen gebruiken TLS (HTTPS). Telegram-sessies zijn versleuteld. De server draait op speciale infrastructuur waarbij de toegang beperkt is tot de beheerder. We volgen de beste beveiligingspraktijken voor sessiebeheer en het opslaan van inloggegevens."
+    },
+    "rights": {
+      "heading": "Je rechten",
+      "items": {
+        "0": {
+          "term": "Altijd de verbinding verbreken",
+          "desc": "Verwijder de connector in de instellingen van Claude/ChatGPT. Je sessie wordt onmiddellijk verwijderd."
+        },
+        "1": {
+          "term": "Gegevensverwijdering",
+          "desc": "Neem contact met ons op om volledige verwijdering van alle opgeslagen gegevens aan te vragen."
+        },
+        "2": {
+          "term": "Self-hostingoptie",
+          "desc": "Gebruik de <repo>opensourceversie</repo> om alles op je eigen machine te draaien, zonder dat er gegevens je apparaat verlaten."
+        }
+      }
+    },
+    "openSource": {
+      "heading": "Opensource",
+      "body": "De server is opensource onder de MIT-licentie op <repo>{repoLabel}</repo>. Je kunt precies inzien welke gegevens worden benaderd en hoe."
+    },
+    "contact": {
+      "heading": "Contact",
+      "body": "Vragen over dit beleid? Neem contact op via <issues>{issuesLabel}</issues>",
+      "telegram": "of via Telegram <tg>@{handle}</tg>",
+      "email": "of per e-mail <mail>{address}</mail>"
+    }
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "metadata": {
+    "siteTitle": "MCP Telegram — Ваш Telegram в Claude AI и ChatGPT",
+    "siteDescription": "Подключите Telegram к Claude AI или ChatGPT. Читайте сообщения, ищите по чатам, отвечайте и ставьте реакции — прямо из ИИ одним кликом."
+  },
+  "nav": {
+    "features": "Возможности",
+    "howItWorks": "Как это работает",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "quickstart": "Быстрый старт",
+    "examples": "Примеры"
+  },
+  "hero": {
+    "titleStart": "Ваш Telegram в",
+    "titleClaude": "Claude AI",
+    "titleAnd": "и",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "Читайте сообщения, ищите по чатам, отвечайте, ставьте реакции — прямо из Claude.ai или ChatGPT. Подключение через QR-код за 30 секунд.",
+    "ctaQuickstart": "Начать за 30 секунд"
+  },
+  "features": {
+    "heading": "Что вы можете делать",
+    "subheading": "Читайте чаты, отвечайте, ставьте реакции — ваш аккаунт, ваш контроль",
+    "readMessagesTitle": "Чтение сообщений",
+    "readMessagesDesc": "Просматривайте сообщения из любого чата с фильтром по дате и пагинацией",
+    "searchTitle": "Поиск везде",
+    "searchDesc": "Полнотекстовый поиск по чатам, сообщениям, контактам и каналам",
+    "analyticsTitle": "Аналитика чатов",
+    "analyticsDesc": "Информация о чате, список участников, непрочитанные и метаданные",
+    "mediaTitle": "Просмотр медиа",
+    "mediaDesc": "Скачивайте и смотрите фотографии прямо в диалоге с ИИ",
+    "contactsTitle": "Контакты и участники",
+    "contactsDesc": "Доступ к вашим контактам и спискам участников групп/каналов",
+    "writeTitle": "Ответы и реакции",
+    "writeDesc": "Отвечайте на сообщения, отправляйте фото, ставьте реакции и обновляйте черновики",
+    "multiAccountTitle": "Несколько аккаунтов",
+    "multiAccountDesc": "Подключите несколько Telegram-аккаунтов к одному AI и переключайтесь между ними одной командой",
+    "storiesTitle": "Истории",
+    "storiesDesc": "Читайте, публикуйте, редактируйте истории и смотрите кто их посмотрел — у себя и в каналах",
+    "uploadsTitle": "Файлы и голосовые",
+    "uploadsDesc": "Отправляйте документы, фото, голосовые и альбомы с компьютера или по URL"
+  },
+  "examples": {
+    "heading": "О чём спрашивают",
+    "subheading": "Реальные промпты, которые вы можете использовать сразу после подключения",
+    "morningTitle": "Утренний дайджест",
+    "morningPrompt": "Сделай выжимку моих непрочитанных и подсветь срочное",
+    "findTitle": "Найти что угодно",
+    "findPrompt": "Найди сообщения про дедлайн проекта в нашем рабочем чате",
+    "extractTitle": "Извлечь данные",
+    "extractPrompt": "Перечисли все ссылки из дизайн-канала за эту неделю",
+    "peopleTitle": "Найти людей",
+    "peoplePrompt": "Кто самые активные участники в нашей группе?",
+    "overviewTitle": "Обзор чата",
+    "overviewPrompt": "Дай саммари того, что происходило в командном чате сегодня",
+    "mediaTitle": "Просмотр медиа",
+    "mediaPrompt": "Покажи фотографии из семейного чата за вчера",
+    "ctaSeeAll": "Все примеры"
+  },
+  "howItWorks": {
+    "heading": "Как это работает",
+    "subheading": "Три шага, 30 секунд, без API-ключей",
+    "step1Title": "Добавить коннектор",
+    "step1Desc": "Нажмите «Connect» в Claude.ai или добавьте как приложение в ChatGPT",
+    "step2Title": "Отсканировать QR",
+    "step2Desc": "Telegram → Настройки → Устройства → Подключить устройство → Сканировать",
+    "step3Title": "Начать спрашивать",
+    "step3Desc": "Попросите ИИ читать чаты, искать сообщения или делать саммари бесед",
+    "ctaFullGuide": "Полная инструкция"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subheading": "Частые вопросы про безопасность и приватность",
+    "safeQ": "Безопасно ли подключать Telegram?",
+    "safeA": "Да. Аккаунт подключается через QR-код — тот же поток, что в Telegram Web и Desktop, контроль остаётся у вас. Инструменты чтения работают сразу. Инструменты записи (ответить, поставить реакцию, сохранить черновик) доступны, чтобы ИИ мог действовать от вашего имени, когда вы об этом просите. Необратимые действия (удалить, отредактировать, кикнуть) выключены по умолчанию и требуют явного opt-in в настройках — с дневной квотой и логом аудита. Отключиться или отозвать сессию можно в любой момент через Telegram → Настройки → Устройства.",
+    "readQ": "Вы читаете мои сообщения на сервере?",
+    "readAStart": "Мы не храним ваши сообщения. Каждый запрос инструмента берёт данные напрямую из Telegram API и возвращает их ИИ-ассистенту. Ключ Telegram-сессии хранится на нашем сервере, чтобы коннектор работал между запросами, и удаляется при завершении сессии (см. следующий ответ про точные тайминги). Детали хранения и инструкции по hardening — в нашем",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": ".",
+    "protocolQ": "Как это работает без Bot API?",
+    "protocolA": "Используется MTProto — тот же протокол, что в официальных приложениях Telegram. Вы аутентифицируетесь через QR-код, как при подключении нового устройства. С точки зрения Telegram это просто ещё один клиент.",
+    "disconnectQ": "Что происходит при отключении?",
+    "disconnectA": "Если вы явно удаляете коннектор в Claude.ai или ChatGPT, сервер выходит из Telegram-сессии и сразу удаляет ключ. Если просто закрыли ИИ-приложение без revoke — клиент в памяти сбрасывается мгновенно, а сохранённый ключ держится коротко для бесшовного возврата; если в течение нескольких минут не подключитесь, сервер автоматически логаутится и удалит ключ. Принудительный revoke всегда доступен в Telegram → Настройки → Устройства.",
+    "chatgptQ": "Работает ли с ChatGPT?",
+    "chatgptAStart": "Да. Добавьте как приложение в ChatGPT Settings → Apps (Developer Mode). URL —",
+    "chatgptAEnd": "с OAuth-аутентификацией. Работает на планах Plus, Pro, Team и Enterprise.",
+    "openSourceQ": "Открыт ли исходный код?",
+    "openSourceAStart": "Да. Сервер полностью open-source под лицензией MIT на",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "Можно подключить больше одного Telegram-аккаунта?",
+    "multiAccountA": "Да. После подключения первого аккаунта попросите ИИ вызвать `telegram-accounts-add` — он выдаст одноразовую ссылку с QR-кодом для второго аккаунта. Командой `telegram-accounts-switch` выбираете, какой аккаунт использовать в следующих вызовах. Отключаться/переподключаться не нужно."
+  },
+  "footer": {
+    "mit": "Лицензия MIT",
+    "privacy": "Приватность",
+    "terms": "Условия",
+    "tagline": "Telegram для Claude AI и ChatGPT."
+  },
+  "language": {
+    "switcherLabel": "Язык"
+  },
+  "terms": {
+    "title": "Условия использования",
+    "lastUpdated": "Последнее обновление"
+  },
+  "examplesPage": {
+    "metaTitle": "Примеры — что спрашивают у Claude AI и ChatGPT про Telegram",
+    "metaDescription": "12 готовых промптов для Claude AI и ChatGPT по работе с Telegram: утренний дайджест, поиск сообщений, извлечение данных, поиск людей и многое другое.",
+    "heading": "Реальные примеры",
+    "subheading": "Двенадцать готовых к использованию промптов. Каждый работает сразу после подключения Telegram через Quickstart.",
+    "categoryLabel": "Категория",
+    "cat_briefing": "Дайджест",
+    "cat_search": "Поиск",
+    "cat_analytics": "Аналитика",
+    "cat_extract": "Извлечение",
+    "cat_people": "Люди",
+    "cat_media": "Медиа",
+    "tryThis": "Попробовать этот промпт",
+    "items": {
+      "morning": {
+        "title": "Утренний дайджест",
+        "description": "Ежедневная сводка непрочитанных чатов с подсветкой срочного.",
+        "prompt": "Сделай саммари моих непрочитанных Telegram-сообщений за последние 12 часов. Сгруппируй по чатам, подсветь всё с упоминанием «срочно», «дедлайн» или дат в ближайшие 48 часов, и выпиши все прямые вопросы ко мне.",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "Недельный дайджест из шумного канала",
+        "description": "Догнать новости из канала без скролла сотен постов.",
+        "prompt": "Посмотри последние 7 дней сообщений в моём канале «AI News» в Telegram. Дай 5 буллетов про самые обсуждаемые темы с одной примерной ссылкой на каждую.",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "Найти сообщение про дедлайн",
+        "description": "Найти прошлое сообщение, не помня точных слов.",
+        "prompt": "Найди в нашем рабочем чате сообщение, где кто-то говорил про дедлайн проекта. Покажи дату, отправителя и по 2 сообщения контекста до и после.",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "Найти общие документы",
+        "description": "Список всех файлов из чата за период.",
+        "prompt": "Покажи все PDF и DOCX, отправленные в Telegram-чат «Design Team» за последние 30 дней, отсортируй от новых, с именем файла и отправителем.",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "Все ссылки за неделю",
+        "description": "Составить reading list из ссылок сообщества.",
+        "prompt": "Перечисли все ссылки из Telegram-канала «Reading Group» за эту неделю. Удали дубликаты, сгруппируй по домену, добавь timestamp для каждой.",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "Извлечь action items",
+        "description": "Превратить неформальный тред в TODO-список.",
+        "prompt": "Прочитай последние 50 сообщений в моём командном чате и извлеки все action items. Для каждой задачи укажи исполнителя, дедлайн (если упомянут) и однострочное описание.",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "Самые активные участники",
+        "description": "Найти помощников и лидеров в community-группе.",
+        "prompt": "В нашей Telegram-группе перечисли 10 самых активных участников за последние 30 дней. Для каждого покажи число сообщений и одно репрезентативное недавнее сообщение.",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "Кто упомянул меня",
+        "description": "Найти сообщения, обращённые ко мне напрямую.",
+        "prompt": "Покажи все сообщения за последние 7 дней, где меня упомянули через @username или ответили напрямую на моё сообщение. Сгруппируй по чатам.",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "Активность чата по времени",
+        "description": "Понять, когда чат загружен, а когда тихий.",
+        "prompt": "Для моего чата «Engineering Team» покажи число сообщений по дням за последние 14 дней. Скажи, в какие дни были аномальные всплески или тишина.",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "Непрочитанные по чатам",
+        "description": "Сделать триаж inbox одним промптом.",
+        "prompt": "Перечисли все мои Telegram-чаты с непрочитанными сообщениями прямо сейчас, отсортируй по количеству непрочитанных по убыванию. Для каждого покажи название чата и первые 3 непрочитанных сообщения.",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "Недавние семейные фото",
+        "description": "Получить недавние фото и посмотреть прямо в чате.",
+        "prompt": "Покажи фотографии, отправленные в Telegram-чате «Family» за последние 3 дня. Отобрази их прямо в диалоге с датой и отправителем.",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "Транскрипты голосовых",
+        "description": "Просмотреть длинные голосовые как текст.",
+        "prompt": "Найди все голосовые сообщения в моём group-chat «Coworking» за эту неделю. Транскрибируй каждое и подай хронологическим списком с отправителем и timestamp.",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "Быстрый старт — подключить Telegram к Claude AI или ChatGPT",
+    "metaDescription": "Пошаговое руководство по подключению Telegram к Claude AI или ChatGPT за 30 секунд. Вход через QR-код, без API-ключей.",
+    "heading": "Быстрый старт",
+    "subheading": "Подключение Telegram занимает меньше минуты. Выберите ИИ-ассистента ниже.",
+    "tabClaudeTitle": "Для Claude AI",
+    "tabClaudeDesc": "Добавить коннектор в claude.ai · 5 шагов · ~30 секунд",
+    "tabClaudeCta": "Открыть инструкцию для Claude",
+    "tabChatGPTTitle": "Для ChatGPT",
+    "tabChatGPTDesc": "Добавить как приложение в ChatGPT · 3 шага · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "Открыть инструкцию для ChatGPT",
+    "needAccount": "Понадобится аккаунт Telegram на телефоне с относительно свежим клиентом (для входа по QR-коду).",
+    "claudeMetaTitle": "Быстрый старт Claude AI — подключение Telegram",
+    "claudeMetaDescription": "Подключите Telegram к Claude.ai за 5 шагов через меню Connectors. Чтение сообщений, поиск по чатам, контакты.",
+    "claudeHeading": "Подключить Telegram к Claude AI",
+    "claudeIntro": "Пять шагов. Около тридцати секунд. Без API-ключей.",
+    "claudeStep1Title": "Откройте настройки Claude.ai",
+    "claudeStep1Desc": "Войдите на claude.ai и откройте Settings. Тарифы Free, Pro, Max и Team поддерживают коннекторы.",
+    "claudeStep2Title": "Перейдите в Connectors",
+    "claudeStep2Desc": "В Settings найдите раздел Connectors и нажмите «Add custom connector».",
+    "claudeStep3Title": "Вставьте MCP URL",
+    "claudeStep3Desc": "Введите URL ниже в диалоге коннектора и нажмите Connect.",
+    "claudeStep4Title": "Approve OAuth + сканируйте QR",
+    "claudeStep4Desc": "Claude.ai откроет экран OAuth-согласия. Нажмите Approve, появится QR-код. Откройте Telegram → Настройки → Устройства → Подключить устройство → отсканируйте QR.",
+    "claudeStep5Title": "Начните спрашивать",
+    "claudeStep5Desc": "Claude.ai вернёт вас обратно; статус коннектора станет зелёным «Connected». Попросите прочитать чаты: «Сделай саммари моих непрочитанных» — хороший первый промпт.",
+    "claudeTroubleshootHeading": "Решение проблем",
+    "claudeTroubleshootQRTitle": "QR истёк или не отсканировался",
+    "claudeTroubleshootQRDesc": "QR валиден около 30 секунд. Обновите диалог коннектора и попробуйте снова. Убедитесь что у телефона есть интернет во время сканирования.",
+    "claudeTroubleshootDisconnectedTitle": "Коннектор пишет «disconnected»",
+    "claudeTroubleshootDisconnectedDesc": "Откройте коннектор в Claude.ai и нажмите Reconnect — получите новый QR. Сессии также можно отозвать через Telegram → Настройки → Устройства.",
+    "claudeTroubleshootChatsTitle": "Пустой список чатов",
+    "claudeTroubleshootChatsDesc": "Если Claude говорит что чатов нет, скорее всего нужна повторная активация Telegram-сессии. Отключитесь и подключитесь снова в claude.ai → Settings → Connectors.",
+    "chatgptMetaTitle": "Быстрый старт ChatGPT — подключение Telegram",
+    "chatgptMetaDescription": "Подключите Telegram к ChatGPT за 3 шага через Apps Directory. Поддерживаются планы Plus, Pro, Team и Enterprise.",
+    "chatgptHeading": "Подключить Telegram к ChatGPT",
+    "chatgptIntro": "Три шага. Нужен ChatGPT Plus, Pro, Team или Enterprise (фича Apps).",
+    "chatgptStep1Title": "Включите Developer Mode",
+    "chatgptStep1Desc": "В ChatGPT Settings → Connectors → Advanced включите Developer Mode. Это позволяет добавлять кастомные MCP-приложения.",
+    "chatgptStep2Title": "Добавьте URL приложения",
+    "chatgptStep2Desc": "В Settings → Connectors → Create отметьте I trust this application, вставьте URL ниже и нажмите Create.",
+    "chatgptStep3Title": "OAuth + сканирование QR",
+    "chatgptStep3Desc": "ChatGPT откроет экран OAuth. Подтвердите доступ, затем отсканируйте QR через Telegram → Настройки → Устройства → Подключить устройство. ChatGPT вернёт вас обратно — приложение готово.",
+    "chatgptTroubleshootHeading": "Решение проблем",
+    "chatgptTroubleshootDoubleQRTitle": "Появились два QR-кода",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT иногда открывает два параллельных OAuth-флоу при первом подключении. Сканируйте любой QR — второй флоу автоматически переподключится к первой сессии. Дубликат таба можно закрыть.",
+    "chatgptTroubleshootLinkNotFoundTitle": "«Link not found» после перезапуска",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT не переподключается автоматически после рестарта сервера. Отключите и заново подключите приложение в ChatGPT Settings → Apps чтобы восстановить SSE-поток.",
+    "urlLabel": "URL коннектора",
+    "copyLabel": "Скопировать",
+    "copiedLabel": "Скопировано!",
+    "backToOverview": "К Quickstart",
+    "oauthDocsHint": "Пишешь свой MCP-клиент?",
+    "oauthDocsLink": "Смотри OAuth-справочник для разработчиков →"
+  },
+  "oauthDocs": {
+    "metaTitle": "OAuth-справочник для разработчиков — MCP Telegram",
+    "metaDescription": "Сделай свой MCP-клиент для mcp-telegram.com — OAuth по RFC 6749/7591/7636/8252 с PKCE и поддержкой loopback-редиректов.",
+    "backToQuickstart": "Назад в Quickstart",
+    "heading": "OAuth для собственных MCP-клиентов",
+    "lead": "Если ты пишешь свой MCP-клиент (CLI, SDK, плагин для IDE), эта страница описывает нашу реализацию OAuth: какие стандарты мы поддерживаем, endpoint'ы, правила matching'а redirect_uri и как чинить типичные ошибки. Пользователям Claude.ai и ChatGPT эта страница не нужна — смотри Quickstart.",
+    "rfcHeading": "Какие стандарты мы реализуем",
+    "rfcLead": "mcp-telegram.com полностью соответствует OAuth-спекам, на которые опирается экосистема MCP — без проприетарных расширений и без захардкоженных в клиентах секретов.",
+    "rfc6749": "OAuth 2.0 Authorization Framework — базовый authorization code grant с refresh-токенами",
+    "rfc7591": "Dynamic Client Registration — любой клиент регистрируется сам через /oauth/register, без предварительной координации",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — для публичных клиентов обязателен S256 challenge",
+    "rfc8252": "OAuth 2.0 for Native Apps — loopback IP redirect URI с гибкостью эфемерного порта",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — discovery-документ на /.well-known/oauth-authorization-server",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — discovery границы MCP-ресурса",
+    "endpointsHeading": "Endpoint'ы",
+    "endpointMetadata": "Метаданные authorization-сервера (RFC 8414)",
+    "endpointRegister": "Динамическая регистрация клиента (RFC 7591)",
+    "endpointAuthorize": "Authorization endpoint",
+    "endpointToken": "Token endpoint",
+    "endpointMcp": "MCP-ресурс (Streamable HTTP)",
+    "copyLabel": "Копировать",
+    "copiedLabel": "Скопировано",
+    "flowHeading": "Authorization code flow с PKCE",
+    "flowLead": "Стандартный поток RFC 6749 §4.1 + RFC 7636. Никаких сюрпризов — если твоя OAuth-библиотека умеет «authorization code + PKCE», всё заработает.",
+    "flowStep1Title": "Зарегистрируй клиент",
+    "flowStep1Desc": "POST /oauth/register с { redirect_uris: [\"http://127.0.0.1:<порт>/callback\"], client_name: \"имя-клиента\" }. Сервер вернёт client_id и client_secret (секрет необязателен для публичных PKCE-клиентов, но получить его не помешает).",
+    "flowStep2Title": "Сгенерируй PKCE-пару",
+    "flowStep2Desc": "Сделай случайный code_verifier (43–128 символов), затем посчитай code_challenge = BASE64URL(SHA256(code_verifier)). Сохрани verifier локально для шага 4.",
+    "flowStep3Title": "Открой /oauth/authorize в браузере",
+    "flowStep3Desc": "Перенаправь юзера на /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256. Сервер покажет QR-код; юзер сканит его в Telegram-приложении и аутентифицируется.",
+    "flowStep4Title": "Получи authorization code",
+    "flowStep4Desc": "После сканирования QR сервер редиректит на твой redirect_uri с ?code=...&state=.... Проверь, что state совпадает с тем, что ты отправлял.",
+    "flowStep5Title": "Обменяй code на токен",
+    "flowStep5Desc": "POST /oauth/token с grant_type=authorization_code, code, redirect_uri, code_verifier, client_id. Получишь access_token (TTL 10 лет — см. ниже Token lifetime) и refresh_token. Используй access_token как Authorization: Bearer ... в запросах к /mcp.",
+    "redirectUriHeading": "Правила matching'а redirect_uri",
+    "redirectUriLead": "Мы строго следуем RFC 8252 §7.3 и §8.4. Алгоритм matching'а зависит от того, является ли зарегистрированный URI loopback IP-литералом.",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 или http://[::1])",
+    "redirectUriLoopbackDesc": "Если ты зарегистрировал loopback URI, то на /authorize redirect_uri должен точно совпадать по scheme, host, path и query — но порт может отличаться. Этого требует RFC 8252 §7.3, потому что нативные клиенты биндят OS-assigned эфемерный порт, который может меняться между запусками.",
+    "redirectUriLoopbackRule1": "Зарегистрировано http://127.0.0.1:36201/callback — совпадает с http://127.0.0.1:50000/callback ✅",
+    "redirectUriLoopbackRule2": "Зарегистрировано http://127.0.0.1:36201/callback — НЕ совпадает с http://127.0.0.1:50000/different-path: path должен быть точный",
+    "redirectUriLoopbackRule3": "Зарегистрировано http://[::1]:36201/cb — НЕ совпадает с http://127.0.0.1:36201/cb: IPv4 и IPv6 loopback — это разные идентификаторы",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "Точное побайтовое совпадение, включая path, query и порт (RFC 6749 §3.1.2). Без гибкости.",
+    "redirectUriLocalhostTitle": "localhost (НЕ рекомендуется)",
+    "redirectUriLocalhostDesc": "http://localhost мы рассматриваем как обычное hostname — нужен точный match, гибкости по порту нет. RFC 8252 §8.3 рекомендует использовать IP-литералы (127.0.0.1 / [::1]) вместо localhost, потому что разрешение DNS зависит от реализации.",
+    "pkceHeading": "PKCE обязателен",
+    "pkceDesc": "code_challenge_method=S256 нужен в каждом authorize-запросе. Plain method отклоняется. Если совсем пропустить code_challenge, обмен на /token упадёт на валидации code_verifier.",
+    "tokenLifetimeHeading": "Время жизни токена",
+    "tokenLifetimeDesc": "TTL access_token намеренно большой (10 лет), потому что не все MCP-клиенты надёжно сохраняют refresh_token. refresh_token всё равно выдаётся и ротируется на каждом refresh (RFC 6819 §5.2.2.3). Юзер может отозвать все токены в любой момент на /my/sessions или через logout в Telegram. Также можно явно сделать POST /oauth/revoke (RFC 7009), чтобы завершить сессию.",
+    "troubleshootHeading": "Типичные ошибки",
+    "troubleshootInvalidRedirectTitle": "HTTP 400 «Invalid redirect_uri» на /oauth/authorize",
+    "troubleshootInvalidRedirectDesc": "Параметр redirect_uri не совпадает ни с одним URI, зарегистрированным для этого client_id. Для loopback-клиентов: проверь, что scheme + host + path + query совпадают точно (гибкий только порт). Для HTTPS-клиентов: нужно полное побайтовое равенство — следи за trailing-слешами и URL-кодированием.",
+    "troubleshootUnknownClientTitle": "HTTP 400 «Unknown client»",
+    "troubleshootUnknownClientDesc": "client_id не существует в нашей БД. Либо пропущен шаг /oauth/register, либо ответ с регистрацией потерялся до сохранения client_id, либо клиент был отозван юзером через /my/clients.",
+    "troubleshootNeedsAuthTitle": "Клиент постоянно показывает «Needs Auth»",
+    "troubleshootNeedsAuthDesc": "Если твой клиент сохраняет access_token, но не refresh_token, ты увидишь это, когда access_token истечёт. Наши access-токены имеют TTL 10 лет специально, чтобы это смягчить, но если твой клиент сам пер-expir'ит токены раньше, нужно либо сохранять refresh_token, либо вызывать /oauth/revoke + повторный auth по требованию.",
+    "testedClientsHeading": "Проверенные клиенты",
+    "testedClientsLead": "Подтверждённая совместимость. Если ты собрал что-то новое и оно работает — пришли PR, добавим в этот список.",
+    "testedClientClaude": "Claude.ai web — через встроенный MCP connector",
+    "testedClientChatGPT": "ChatGPT Apps — через встроенный MCP connector",
+    "testedClientHermes": "Hermes Agent — open-source CLI MCP-клиент (RFC 8252 loopback flow)",
+    "testedClientCursor": "Cursor MCP — IDE-плагин (RFC 8252 loopback flow)",
+    "testedClientGeneric": "Любой клиент, который соответствует RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252, должен работать без правок с нашей стороны.",
+    "multiAccountHeading": "Несколько Telegram-аккаунтов на одном OAuth-подключении",
+    "multiAccountLead": "С версии v2.32.0 одно OAuth-подключение может держать несколько Telegram-идентичностей и переключаться между ними одним tool-вызовом — без цикла Disconnect/Connect, без регистрации нового клиента.",
+    "multiAccountStep1Title": "Посмотреть что привязано",
+    "multiAccountStep1Desc": "Вызовите telegram-accounts-list. Вы увидите основной (OAuth-bound) аккаунт со значком ⭐ если он активный, плюс любые вторичные, которые вы добавили.",
+    "multiAccountStep2Title": "Привязать ещё один аккаунт",
+    "multiAccountStep2Desc": "Вызовите telegram-accounts-add с опциональной меткой (например, \"testing\"). Tool вернёт одноразовую ссылку (TTL 10 минут) — откройте её на любом устройстве и сосканируйте QR Telegram-аккаунтом, который хотите добавить.",
+    "multiAccountStep3Title": "Переключить активный аккаунт",
+    "multiAccountStep3Desc": "Вызовите telegram-accounts-switch с identifier=label, @username, account_id или 'primary'. Следующий telegram-* вызов сразу пойдёт от выбранного аккаунта. Без переподключения.",
+    "multiAccountStep4Title": "Отвязать вторичный аккаунт",
+    "multiAccountStep4Desc": "Вызовите telegram-accounts-remove identifier=… для вторичного. Сам Telegram-аккаунт НЕ выходит из системы — отвязывается только привязка здесь. Основной аккаунт так удалить нельзя; используйте Disconnect в клиенте для полного выхода.",
+    "multiAccountSecurityNote": "Каждое OAuth-подключение изолировано: аккаунты, которые вы добавили через Hermes, не видны Claude.ai или ChatGPT, даже если это та же Telegram-идентичность. Чтобы подключить разные аккаунты к разным MCP-клиентам, зарегистрируйте каждый клиент отдельно и используйте telegram-accounts-add внутри его сессии."
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "Изучите возможности",
+      "lead": "После подключения — эти гайды покажут, как просить ИИ использовать самые популярные инструменты.",
+      "cta": "Открыть гайд →",
+      "multiAccountTitle": "Несколько аккаунтов",
+      "multiAccountDesc": "Привяжите несколько Telegram-аккаунтов к одному коннектору и переключайтесь одной командой.",
+      "storiesTitle": "Истории",
+      "storiesDesc": "Читайте ленту, смотрите кто посмотрел ваши, публикуйте и закрепляйте.",
+      "uploadsTitle": "Файлы и голосовые",
+      "uploadsDesc": "Отправляйте документы, фото, голосовые и альбомы — с компьютера или по URL."
+    },
+    "multiAccount": {
+      "metaTitle": "Несколько Telegram-аккаунтов в Claude AI и ChatGPT",
+      "metaDescription": "Подключите несколько Telegram-аккаунтов к одному AI-коннектору и переключайтесь между ними одной командой — без disconnect/connect. Личный + рабочий + тестовый в одном чате.",
+      "backToOverview": "К Быстрому старту",
+      "heading": "Несколько Telegram-аккаунтов в одном AI",
+      "intro": "Подключитесь один раз через Быстрый старт, потом привяжите дополнительные Telegram-аккаунты (личный, рабочий, тестовый) к тому же Claude AI или ChatGPT-коннектору. Переключайтесь между ними одной командой — без цикла Disconnect/Connect.",
+      "step1Title": "Подключите первый аккаунт",
+      "step1Desc": "Пройдите Быстрый старт для Claude AI или ChatGPT. Аккаунт, которым вы отсканировали QR, становится основным — к нему привязан OAuth, в списке он помечен ⭐.",
+      "step2Title": "Попросите ИИ добавить ещё один аккаунт",
+      "step2Desc": "Скажите: «Добавь второй Telegram-аккаунт с меткой 'работа'.» ИИ вызовет telegram-accounts-add и ответит одноразовой ссылкой. Ссылка действует 10 минут и работает с любого устройства — откройте её в браузере, увидите QR-код.",
+      "step3Title": "Отсканируйте QR новым аккаунтом",
+      "step3Desc": "Откройте Telegram на телефоне с аккаунтом, который хотите добавить. Настройки → Устройства → Подключить устройство → отсканируйте QR. Аккаунт привязан, получил выбранную метку и сразу становится активным.",
+      "step4Title": "Переключайтесь между аккаунтами",
+      "step4Desc": "Скажите: «Переключись на основной» или «Переключись на 'работа'.» ИИ вызовет telegram-accounts-switch и следующий tool-вызов уйдёт через этот аккаунт. «Покажи мои Telegram-аккаунты» — чтобы увидеть список.",
+      "step5Title": "Отвяжите, когда не нужно",
+      "step5Desc": "Скажите: «Удали аккаунт 'работа'.» ИИ вызовет telegram-accounts-remove. Удаляется только привязка здесь — сам Telegram-аккаунт НЕ выходит из системы. Основной аккаунт так удалить нельзя; используйте Disconnect в AI-клиенте.",
+      "promptsHeading": "Попробуйте промпты",
+      "prompt1": "Покажи мои Telegram-аккаунты и какой сейчас активен",
+      "prompt2": "Добавь новый Telegram-аккаунт с меткой 'тестинг'",
+      "prompt3": "Переключись на @мой_рабочий_username и сделай выжимку непрочитанных",
+      "troubleshootHeading": "Что-то пошло не так",
+      "troubleshoot1Title": "«Ссылка устарела»",
+      "troubleshoot1Desc": "Ссылки add-account одноразовые и действуют 10 минут. Попросите ИИ сгенерировать новую через telegram-accounts-add.",
+      "troubleshoot2Title": "Пытались добавить основной аккаунт как вторичный",
+      "troubleshoot2Desc": "Add-account отказывается привязать ту же Telegram-идентичность и как primary, и как secondary — получится дубликат. Сканируйте другим аккаунтом, либо используйте существующий primary (он всегда доступен).",
+      "troubleshoot3Title": "Переключились, но следующий ответ от другого аккаунта",
+      "troubleshoot3Desc": "Уточните: «Какой Telegram-аккаунт сейчас активен?» — ИИ вызовет telegram-accounts-current и покажет live-состояние. Если switch не сработал, identifier мог попасть не в тот аккаунт; попробуйте численный account_id из списка."
+    },
+    "stories": {
+      "metaTitle": "Telegram Stories через Claude AI и ChatGPT",
+      "metaDescription": "Читайте истории контактов и каналов, смотрите кто посмотрел ваши, публикуйте новые и закрепляйте — всё через Claude AI или ChatGPT.",
+      "backToOverview": "К Быстрому старту",
+      "heading": "Telegram-истории в вашем AI",
+      "intro": "Активные истории контактов и каналов, на которые вы подписаны, списки зрителей ваших историй и инструменты публикации, закрепления, редактирования и удаления своих — всё доступно как AI-tools.",
+      "step1Title": "Читайте истории из ленты",
+      "step1Desc": "Скажите: «Покажи активные истории людей, на которых я подписан.» ИИ вызовет telegram-get-all-stories и вернёт компактные метаданные (id, дата, дата истечения, подпись, тип медиа, счётчики) по каждой истории в ленте. Поддерживается пагинация — попросите «ещё», чтобы загрузить старые.",
+      "step2Title": "Смотрите кто посмотрел вашу историю",
+      "step2Desc": "Скажите: «Покажи зрителей моей последней истории.» ИИ вызовет telegram-get-story-views и вернёт зрителей с их реакцией-эмодзи (если есть) и датой просмотра, плюс итоги по просмотрам, форвардам и реакциям. Заметка: не-Premium аккаунты могут не получить полный список зрителей, а у очень старых историй данные могут быть утеряны.",
+      "step3Title": "Опубликуйте новую историю",
+      "step3Desc": "Сначала загрузите картинку или короткое видео (откройте mcp-telegram.com/my/upload, бросьте файл, скопируйте uploadId) или передайте https:// URL, который облако само скачает. Потом скажите: «Опубликуй историю на моём профиле из этого uploadId.» ИИ вызовет telegram-send-story. Правила приватности (все / контакты / близкие) передаются явно.",
+      "step4Title": "Закрепляйте highlights и редактируйте подписи",
+      "step4Desc": "Скажите: «Закрепи историю 12345 на моём профиле.» ИИ вызовет telegram-toggle-story-pinned (можно закрепить до 3 историй). Изменить подпись: «Измени подпись истории 12345 на 'Новая подпись'» — ИИ вызовет telegram-edit-story. Замена медиа-файла в облаке не поддерживается; опубликуйте новую историю.",
+      "promptsHeading": "Попробуйте промпты",
+      "prompt1": "Покажи активные истории контактов и прочитай их вслух",
+      "prompt2": "Кто посмотрел мою последнюю историю? Сгруппируй зрителей по эмодзи-реакции.",
+      "prompt3": "Перечисли мои закреплённые истории и спроси, хочу ли я что-то открепить",
+      "troubleshootHeading": "Что-то пошло не так",
+      "troubleshoot1Title": "Пустой список зрителей у моей истории",
+      "troubleshoot1Desc": "Две частые причины: (1) Telegram хранит полный список зрителей ограниченное время, и у очень старых историй он может быть утерян; (2) у некоторых аккаунтов (не-Premium) полного списка не бывает вообще. Итоги (viewsCount, reactionsCount) всё равно возвращаются.",
+      "troubleshoot2Title": "Не получается заменить медиа в существующей истории",
+      "troubleshoot2Desc": "telegram-edit-story умеет менять подпись и правила приватности, но облако явно отказывается заменять медиа-файл (потребовалась бы переаплоада байтов через файловую систему). Удалите старую историю и опубликуйте новую."
+    },
+    "uploads": {
+      "metaTitle": "Отправка файлов, голосовых и альбомов в Telegram через Claude AI и ChatGPT",
+      "metaDescription": "Отправляйте документы, фото, голосовые и альбомы в любой Telegram-чат через Claude AI или ChatGPT — с компьютера или по URL.",
+      "backToOverview": "К Быстрому старту",
+      "heading": "Отправка файлов и голосовых в Telegram",
+      "intro": "Документы, фото, голосовые, видео-кружочки, альбомы, даже истории и новое фото профиля — всё, что состоит из байтов. ИИ отправит от вашего имени, либо из заранее загруженного файла, либо прямо по публичной https:// ссылке.",
+      "step1Title": "Выберите как доставить байты",
+      "step1Desc": "Два пути: (1) загрузите файл один раз на mcp-telegram.com/my/upload, скопируйте возвращённый uploadId и используйте его в промптах; либо (2) дайте ИИ https:// URL на файл — облако само скачает (с SSRF-защитой: локальные/внутренние адреса заблокированы). Максимальный размер — около 50 МБ.",
+      "step2Title": "Отправьте файл или голосовое",
+      "step2Desc": "Скажите: «Отправь этот PDF @friend» с uploadId или URL. ИИ вызовет telegram-send-file. Для голосовых (OGG/Opus предпочтительно, M4A/MP3 тоже работают) — telegram-send-voice. Для круглых видео-сообщений — telegram-send-video-note.",
+      "step3Title": "Отправьте альбом 1–10 фото или видео",
+      "step3Desc": "Скажите: «Отправь эти 5 фото в семейный чат альбомом, с подписями.» ИИ вызовет telegram-send-album. У каждого элемента свой uploadId-или-URL и опциональная подпись. Подпись первого элемента становится подписью альбома в Telegram.",
+      "step4Title": "Поставьте новое фото профиля",
+      "step4Desc": "Скажите: «Поставь это как моё фото профиля Telegram» с uploadId или URL. ИИ вызовет telegram-set-profile-photo. Работают и картинки, и короткие MP4. fallback:true — если хотите задать фото, которое показывается при приватном аккаунте.",
+      "promptsHeading": "Попробуйте промпты",
+      "prompt1": "Отправь файл с https://example.com/contract.pdf на @lawyer",
+      "prompt2": "Сделай альбом из 4 загруженных фото и отправь в семейный чат с подписью «Выходные»",
+      "prompt3": "Поставь моё новое фото профиля из uploadId abc123",
+      "troubleshootHeading": "Что-то пошло не так",
+      "troubleshoot1Title": "URL не скачался: «адрес не разрешён»",
+      "troubleshoot1Desc": "SSRF-защита блокирует URL, которые резолвятся в приватные, link-local, loopback или metadata IP-адреса. Используйте публичный https:// URL, либо загрузите файл через /my/upload и используйте uploadId.",
+      "troubleshoot2Title": "Файл слишком большой",
+      "troubleshoot2Desc": "Аплоад в облако ограничен ~50 МБ. Для бóльших файлов разместите на публичном сервере и передайте https:// URL — сам Telegram поддерживает до 2 ГБ, лимит только на шаге аплоада в облако.",
+      "troubleshoot3Title": "uploadId устарел или не найден",
+      "troubleshoot3Desc": "Pending-аплоады хранятся ограниченное время после /my/upload. Если затянули — загрузите снова и используйте новый uploadId."
+    }
+  },
+  "consent": {
+    "title": "Мы используем аналитику.",
+    "text": "Мы используем Яндекс.Метрику и Google Analytics, чтобы понимать, как используется сайт. Никакого отслеживания до вашего согласия.",
+    "accept": "Принять",
+    "decline": "Отклонить",
+    "privacyLink": "Политика конфиденциальности"
+  },
+  "privacyPage": {
+    "title": "Политика конфиденциальности",
+    "metaDescription": "Политика конфиденциальности хостингового MCP-коннектора Telegram {brand}.",
+    "lastUpdated": "Обновлено: {date}",
+    "updatedDate": "2 июня 2026",
+    "overview": {
+      "heading": "Обзор",
+      "body": "{brand} (<host>{hostLabel}</host>) — это хостинговый коннектор, позволяющий ИИ-ассистентам (Claude, ChatGPT) обращаться к вашему аккаунту Telegram по протоколу MCP. Ваша конфиденциальность важна для нас. Эта политика объясняет, какие данные мы собираем, как используем их и какие у вас права."
+    },
+    "collect": {
+      "heading": "Что мы собираем",
+      "items": {
+        "0": {
+          "term": "Данные сессии Telegram",
+          "desc": "Зашифрованный токен сессии хранится на нашем сервере, чтобы вы оставались подключены между запросами. Он удаляется при отключении."
+        },
+        "1": {
+          "term": "Журналы использования",
+          "desc": "Мы записываем, какие MCP-инструменты вызываются (например, «list-chats», «read-messages»), время вызова и ваш Telegram user ID. Мы <em>не</em> записываем содержимое сообщений, названия чатов или какие-либо личные данные из ваших переписок."
+        },
+        "2": {
+          "term": "OAuth-токены",
+          "desc": "Временные токены для аутентификации вашего ИИ-клиента (Claude/ChatGPT) на нашем сервере. Хранятся в памяти, не сохраняются на диск."
+        }
+      }
+    },
+    "analytics": {
+      "heading": "Аналитика сайта",
+      "body": "Наш публичный сайт (не сам MCP-коннектор) использует <metrikaHref>Яндекс.Метрику</metrikaHref> и <gaHref>Google Analytics</gaHref>, чтобы понимать, как посетители пользуются сайтом. Эти инструменты устанавливают cookie и могут записывать обезличенную статистику. <strong>Они запускаются только после того, как вы примете баннер согласия</strong> — если вы откажетесь, скрипты аналитики не загружаются и cookie не устанавливаются.",
+      "items": {
+        "0": {
+          "term": "Что охватывается",
+          "desc": "Только маркетинговый/документационный сайт. Ваши данные Telegram и MCP-запросы никогда не передаются в сервисы аналитики."
+        },
+        "1": {
+          "term": "Яндекс.Метрика",
+          "desc": "Включает Вебвизор (обезличенную запись взаимодействий со страницей) и карты кликов. Поля ввода маскируются по умолчанию; на наших страницах нет форм ввода с личными данными."
+        },
+        "2": {
+          "term": "Отказ",
+          "desc": "Отклоните баннер согласия, очистите cookie/localStorage <strong>mcpt-consent</strong>, чтобы вопрос задали снова, или заблокируйте домены аналитики в браузере."
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "Что мы НЕ собираем",
+      "items": {
+        "0": "Содержимое сообщений, медиафайлы или историю переписки",
+        "1": "Номера телефонов, списки контактов или данные профиля",
+        "2": "Пароли или коды двухфакторной аутентификации Telegram"
+      },
+      "twoFactorNote": "Если у вашего аккаунта включён облачный пароль Telegram (2FA), этот пароль используется <strong>только</strong> для завершения входа — он проходит через наш сервер в памяти на время проверки и <strong>никогда не сохраняется и не логируется</strong>."
+    },
+    "dataFlow": {
+      "heading": "Как движутся ваши данные",
+      "body": "Когда вы просите Claude или ChatGPT прочитать ваши сообщения Telegram, ИИ-клиент отправляет запрос на наш сервер. Наш сервер получает данные из API Telegram, используя вашу сессию, возвращает их ИИ-клиенту и не сохраняет их. Содержимое сообщений проходит через наш сервер, но <strong>не хранится и не журналируется</strong>."
+    },
+    "retention": {
+      "heading": "Хранение данных",
+      "items": {
+        "0": {
+          "term": "Токены сессии",
+          "desc": "Удаляются при отключении или после периода неактивности."
+        },
+        "1": {
+          "term": "Журналы использования",
+          "desc": "Хранятся для аналитики и ограничения частоты запросов. Без личного содержимого."
+        },
+        "2": {
+          "term": "Данные OAuth",
+          "desc": "Только в памяти, очищаются при перезапуске сервера."
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "Третьи стороны",
+      "body": "Мы не продаём, не передаём и не раскрываем ваши данные Telegram третьим сторонам. Доступ к вашим данным Telegram осуществляется только через официальный API Telegram MTProto от вашего имени. ИИ-клиент (Anthropic/OpenAI) получает ваши данные Telegram в рамках диалога — к этой обработке применяются их политики конфиденциальности. Провайдеры аналитики сайта (Яндекс, Google) получают только обезличенные данные об использовании сайта, но никогда не ваши данные Telegram."
+    },
+    "security": {
+      "heading": "Безопасность",
+      "body": "Все соединения используют TLS (HTTPS). Сессии Telegram зашифрованы. Сервер работает на выделенной инфраструктуре с доступом, ограниченным оператором. Мы следуем лучшим практикам безопасности для управления сессиями и хранения учётных данных."
+    },
+    "rights": {
+      "heading": "Ваши права",
+      "items": {
+        "0": {
+          "term": "Отключение в любой момент",
+          "desc": "Удалите коннектор в настройках Claude/ChatGPT. Ваша сессия удаляется немедленно."
+        },
+        "1": {
+          "term": "Удаление данных",
+          "desc": "Свяжитесь с нами, чтобы запросить полное удаление любых сохранённых данных."
+        },
+        "2": {
+          "term": "Вариант самостоятельного хостинга",
+          "desc": "Используйте <repo>версию с открытым исходным кодом</repo>, чтобы запускать всё на своём устройстве — данные не покидают вашу машину."
+        }
+      }
+    },
+    "openSource": {
+      "heading": "Открытый исходный код",
+      "body": "Сервер имеет открытый исходный код под лицензией MIT по адресу <repo>{repoLabel}</repo>. Вы можете точно проверить, к каким данным происходит доступ и как."
+    },
+    "contact": {
+      "heading": "Контакты",
+      "body": "Вопросы по этой политике? Напишите нам через <issues>{issuesLabel}</issues>",
+      "telegram": "или в Telegram <tg>@{handle}</tg>",
+      "email": "или на почту <mail>{address}</mail>"
+    }
+  }
+}

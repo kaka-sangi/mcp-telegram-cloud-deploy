@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "sourceSha": "b794801",
+    "sourceFile": "en.json",
+    "translatedAt": "2026-05-10T20:22:30Z",
+    "model": "claude-opus-4-7-inline",
+    "autoTranslated": true,
+    "retranslatedAt": "2026-05-20T18:00:00Z"
+  },
+  "metadata": {
+    "siteTitle": "MCP Telegram — Claude AI ve ChatGPT'de Telegram'ınız",
+    "siteDescription": "Telegram'ınızı Claude AI veya ChatGPT'ye bağlayın. Mesajları okuyun, sohbetlerde arama yapın, yanıt gönderin ve tepki verin — hepsi tek tıklamayla yapay zekâdan."
+  },
+  "nav": {
+    "features": "Özellikler",
+    "howItWorks": "Nasıl çalışır",
+    "faq": "SSS",
+    "github": "GitHub",
+    "quickstart": "Hızlı başlangıç",
+    "examples": "Örnekler"
+  },
+  "hero": {
+    "titleStart": "Telegram'ınız",
+    "titleClaude": "Claude AI",
+    "titleAnd": "ve",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "Mesajları okuyun, sohbetlerde arama yapın, yanıt gönderin, gönderilere tepki verin — hepsi Claude.ai veya ChatGPT içinden. QR kod ile 30 saniyede bağlanın.",
+    "ctaQuickstart": "30 saniyede başlayın"
+  },
+  "features": {
+    "heading": "Neler yapabilirsiniz",
+    "subheading": "Sohbetlerinizi okuyun, yanıt gönderin, gönderilere tepki verin — sizin hesabınız, sizin kontrolünüzde",
+    "readMessagesTitle": "Mesajları okuyun",
+    "readMessagesDesc": "Tarih filtresi ve sayfalama ile her sohbetteki mesajlara göz atın",
+    "searchTitle": "Her şeyde arayın",
+    "searchDesc": "Sohbetler, mesajlar, kişiler ve kanallarda tam metin araması",
+    "analyticsTitle": "Sohbet analitiği",
+    "analyticsDesc": "Sohbet bilgileri, üye listeleri, okunmamış sayıları ve ayrıntılı üst veriler",
+    "mediaTitle": "Medyayı görüntüleyin",
+    "mediaDesc": "Fotoğrafları yapay zekâ sohbeti içinde doğrudan indirip görüntüleyin",
+    "contactsTitle": "Kişiler ve üyeler",
+    "contactsDesc": "Kişi listenize ve grup/kanal üye listelerine erişin",
+    "writeTitle": "Gönder ve tepki ver",
+    "writeDesc": "Mesajlara yanıt verin, fotoğraf gönderin, tepki ekleyin ve taslakları güncelleyin",
+    "multiAccountTitle": "Birden çok hesap",
+    "multiAccountDesc": "Birden fazla Telegram hesabını tek bir yapay zekâ asistanına bağlayın ve aralarında tek komutla geçiş yapın",
+    "storiesTitle": "Hikâyeler",
+    "storiesDesc": "Hikâyelerinizi okuyun, paylaşın, düzenleyin ve kimlerin görüntülediğini inceleyin — kendiniz ve yönettiğiniz kanallar için",
+    "uploadsTitle": "Dosyalar ve ses",
+    "uploadsDesc": "Belgeleri, fotoğrafları, sesli notları ve albümleri bilgisayarınızdan veya bir URL'den gönderin"
+  },
+  "examples": {
+    "heading": "İnsanlar neler soruyor",
+    "subheading": "Bağlandıktan hemen sonra kullanabileceğiniz gerçek istemler",
+    "morningTitle": "Sabah brifingi",
+    "morningPrompt": "Okunmamış mesajlarımı özetle ve acil olanları öne çıkar",
+    "findTitle": "Her şeyi bulun",
+    "findPrompt": "İş sohbetimizdeki proje son teslim tarihiyle ilgili mesajları bul",
+    "extractTitle": "Veriyi çıkarın",
+    "extractPrompt": "Bu hafta tasarım kanalında paylaşılan tüm bağlantıları listele",
+    "peopleTitle": "Kişi araması",
+    "peoplePrompt": "Topluluk grubumuzdaki en aktif üyeler kimler?",
+    "overviewTitle": "Sohbet özeti",
+    "overviewPrompt": "Bugün ekip sohbetinde olanların bir özetini ver",
+    "mediaTitle": "Medya incelemesi",
+    "mediaPrompt": "Aile sohbetinde dün gönderilen fotoğrafları göster",
+    "ctaSeeAll": "Tüm örnekleri gör"
+  },
+  "howItWorks": {
+    "heading": "Nasıl çalışır",
+    "subheading": "Üç adım, 30 saniye, API anahtarı gerektirmez",
+    "step1Title": "Bağlayıcıyı ekleyin",
+    "step1Desc": "Claude.ai'de \"Connect\" düğmesine tıklayın veya ChatGPT'ye uygulama olarak ekleyin",
+    "step2Title": "QR kodunu tarayın",
+    "step2Desc": "Telegram'ı açın → Ayarlar → Cihazlar → Masaüstü Cihaza Bağla → Tara",
+    "step3Title": "Sorular sormaya başlayın",
+    "step3Desc": "Yapay zekâdan sohbetlerinizi okumasını, mesajları aramasını veya konuşmaları özetlemesini isteyin",
+    "ctaFullGuide": "Tam kılavuzu oku"
+  },
+  "faq": {
+    "heading": "SSS",
+    "subheading": "Güvenlik ve gizlilik hakkında sık sorulan sorular",
+    "safeQ": "Telegram'ımı bağlamak güvenli mi?",
+    "safeA": "Evet. Hesabınız QR kod ile bağlanır — Telegram Web ve Masaüstü ile aynı akış kullanılır, böylece kontrol sizde kalır. Salt okunur araçlar kutudan çıktığı gibi çalışır. Yazma araçları (yanıt gönderme, tepki verme, taslak kaydetme), siz istediğinizde yapay zekânın sizin adınıza hareket edebilmesi için mevcuttur. Geri alınamaz eylemler (silme, düzenleme, çıkarma) varsayılan olarak kapalıdır ve günlük kota ile denetim kaydı dahil olmak üzere ayarlarınızdan kullanıcı tarafından açıkça etkinleştirilmesini gerektirir. Telegram → Ayarlar → Cihazlar üzerinden istediğiniz zaman bağlantıyı kesebilir veya oturumu iptal edebilirsiniz.",
+    "readQ": "Mesajlarımı sunucuda okuyabilir misiniz?",
+    "readAStart": "Mesajlarınızı saklamıyoruz. Her araç çağrısı verileri doğrudan Telegram'ın API'sinden alır ve yapay zekâ asistanına döndürür. Telegram oturum anahtarınız, bağlayıcının istekler arasında çalışmaya devam edebilmesi için sunucumuzda saklanır ve oturumunuz sona erdiğinde silinir (tam zamanlama için bir sonraki yanıta bakın). Saklama ayrıntıları ve sıkılaştırma rehberi şu belgemizde:",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": ".",
+    "protocolQ": "Bot API olmadan nasıl bağlanıyor?",
+    "protocolA": "MTProto kullanır — Telegram'ın resmi uygulamalarının kullandığı protokolün aynısı. Yeni bir cihaz bağlar gibi QR kodu ile kimlik doğrulaması yaparsınız. Telegram açısından bu da oturum açmış başka bir istemcidir.",
+    "disconnectQ": "Bağlantıyı kesince ne oluyor?",
+    "disconnectA": "Bağlayıcıyı Claude.ai veya ChatGPT'den açıkça kaldırırsanız, sunucu Telegram oturumunu kapatır ve oturum anahtarını hemen siler. Yapay zekâ uygulamasını iptal etmeden kapatırsanız, bellekteki istemci anında bırakılır ve sorunsuz devam edebilmeniz için saklanan oturum anahtarı kısa bir süre tutulur; kısa bir boşta kalma süresi (birkaç dakika) içinde tekrar bağlanmazsanız, sunucu otomatik olarak çıkış yapar ve anahtarı siler. Ayrıca istediğiniz zaman Telegram → Ayarlar → Cihazlar üzerinden tam iptal işlemi gerçekleştirebilirsiniz.",
+    "chatgptQ": "ChatGPT ile çalışıyor mu?",
+    "chatgptAStart": "Evet. ChatGPT Ayarlar → Uygulamalar (Geliştirici Modu) üzerinden uygulama olarak ekleyin. Şu URL'yi kullanın:",
+    "chatgptAEnd": "OAuth kimlik doğrulamasıyla. Plus, Pro, Team ve Enterprise planlarında çalışır.",
+    "openSourceQ": "Kaynak kodu açık mı?",
+    "openSourceAStart": "Evet. Sunucu, MIT lisansı altında tamamen açık kaynaktır:",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "Birden fazla Telegram hesabını bağlayabilir miyim?",
+    "multiAccountA": "Evet. İlk hesabınızı bağladıktan sonra asistandan `telegram-accounts-add` aracıyla başka bir hesap eklemesini isteyin — ikinci hesap için QR kodlu tek kullanımlık bir URL alırsınız. Sonraki araç çağrısının hangi hesabı kullanacağını değiştirmek için `telegram-accounts-switch` kullanın. Bağlantı kesip yeniden bağlanmaya gerek yok."
+  },
+  "footer": {
+    "mit": "MIT lisanslı",
+    "privacy": "Gizlilik",
+    "terms": "Şartlar",
+    "tagline": "Claude AI ve ChatGPT için Telegram."
+  },
+  "language": {
+    "switcherLabel": "Dil"
+  },
+  "terms": {
+    "title": "Hizmet Şartları",
+    "lastUpdated": "Son güncelleme"
+  },
+  "examplesPage": {
+    "metaTitle": "Örnekler — İnsanlar Claude AI ve ChatGPT'ye Telegram hakkında neler soruyor",
+    "metaDescription": "Claude AI ve ChatGPT için Telegram sohbetlerinizi okuyacak 12 hazır istem: sabah brifingleri, mesaj bulma, veri çıkarma, kişi araması ve daha fazlası.",
+    "heading": "Gerçek hayattan örnekler",
+    "subheading": "On iki yapıştırmaya hazır istem. Her biri, Hızlı Başlangıç ile Telegram'ı bağladıktan sonra çalışır.",
+    "categoryLabel": "Kategori",
+    "cat_briefing": "Brifing",
+    "cat_search": "Arama",
+    "cat_analytics": "Analitik",
+    "cat_extract": "Çıkarma",
+    "cat_people": "Kişiler",
+    "cat_media": "Medya",
+    "tryThis": "Bu istemi dene",
+    "items": {
+      "morning": {
+        "title": "Sabah brifingi",
+        "description": "Okunmamış sohbetlerin günlük özeti, acil olanlar en üste alınır.",
+        "prompt": "Son 12 saatteki okunmamış Telegram mesajlarımı özetle. Sohbete göre grupla, \"acil\", \"son tarih\" veya önümüzdeki 48 saat içindeki bir tarihten bahseden her şeyi öne çıkar ve bana yöneltilmiş tüm doğrudan soruları listele.",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "Yoğun bir kanaldan haftalık özet",
+        "description": "Yüzlerce gönderiyi kaydırmadan gürültülü bir kanalı yakalayın.",
+        "prompt": "\"AI News\" Telegram kanalımdaki son 7 günün mesajlarına bak. En çok tartışılan konular hakkında, her konu için bir örnek bağlantı ile birlikte 5 maddelik bir özet ver.",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "Şu son tarih mesajını bul",
+        "description": "Tam sözcükleri hatırlamadan belirli bir geçmiş mesajı bulun.",
+        "prompt": "İş sohbetimizde birinin proje son tarihinden bahsettiği mesajı bul. Tarihi, kimin gönderdiğini ve öncesindeki ve sonrasındaki 2'şer mesajlık bağlamı göster.",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "Paylaşılan belgeleri bul",
+        "description": "Bir sohbette bir tarih aralığında paylaşılan tüm dosyaları listeleyin.",
+        "prompt": "Son 30 günde \"Design Team\" Telegram sohbetinde paylaşılan tüm PDF ve DOCX eklerini, en yeniden başlayarak, dosya adı ve gönderici bilgisiyle birlikte göster.",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "Bu hafta paylaşılan tüm bağlantılar",
+        "description": "Topluluğunuzun paylaştığı bağlantılardan okuma listesi oluşturun.",
+        "prompt": "\"Reading Group\" Telegram kanalında bu hafta paylaşılan her URL'yi listele. Yinelenenleri kaldır, alan adına göre grupla ve her birine mesaj zaman damgasını ekle.",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "Eylem maddelerini çıkar",
+        "description": "Resmi olmayan bir sohbet konusunu TODO listesine dönüştürün.",
+        "prompt": "Ekip sohbetimdeki son 50 mesajı oku ve tüm eylem maddelerini çıkar. Her eylem için sorumlu kişiyi, varsa son tarihi ve tek satırlık bir açıklamayı ekle.",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "En aktif topluluk üyeleri",
+        "description": "Bir topluluk grubunda yardımcıları ve liderleri tespit edin.",
+        "prompt": "Topluluk Telegram grubumuzda son 30 günün en aktif 10 üyesini listele. Her biri için kaç mesaj gönderdiğini ve son zamanlardan temsili bir mesajı göster.",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "Beni kim bahsetti",
+        "description": "Size doğrudan hitap eden mesajları bulun.",
+        "prompt": "Son 7 günde birinin beni @username ile bahsettiği veya mesajlarımdan birine doğrudan yanıt verdiği tüm mesajları göster. Sohbete göre grupla.",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "Zaman içinde sohbet etkinliği",
+        "description": "Bir sohbetin ne zaman yoğun, ne zaman sakin olduğunu görün.",
+        "prompt": "\"Engineering Team\" sohbetim için son 14 günde günlük mesaj sayılarını göster. Hangi günlerde olağandışı artışlar veya sessizlikler olduğunu söyle.",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "Sohbet bazında okunmamış",
+        "description": "Tek bir istemle gelen kutunuzu önceliklendirin.",
+        "prompt": "Şu anda okunmamış mesajları olan tüm Telegram sohbetlerimi, okunmamış sayısına göre azalan sırada listele. Her biri için sohbet adını ve ilk 3 okunmamış mesajı göster.",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "Son aile fotoğrafları",
+        "description": "Son paylaşılan fotoğrafları çekip yerinde görüntüleyin.",
+        "prompt": "Son 3 günde \"Aile\" Telegram sohbetinde gönderilen fotoğrafları göster. Her fotoğrafın tarihi ve gönderenle birlikte sohbet içinde göster.",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "Sesli mesaj transkriptleri",
+        "description": "Uzun ses notlarını metin olarak okuyarak göz gezdirin.",
+        "prompt": "\"Coworking\" grup sohbetimde bu hafta gönderilen tüm sesli mesajları bul. Her birini transkribe et ve gönderen ile zaman damgasıyla birlikte kronolojik bir liste olarak sun.",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "Hızlı başlangıç — Telegram'ı Claude AI veya ChatGPT'ye bağlayın",
+    "metaDescription": "Telegram hesabınızı 30 saniyede Claude AI veya ChatGPT'ye bağlamak için adım adım kılavuz. QR kodu ile giriş, API anahtarı gerekmez.",
+    "heading": "Hızlı başlangıç",
+    "subheading": "Telegram'ı bir dakikadan kısa sürede bağlayın. Aşağıdan yapay zekâ asistanınızı seçin.",
+    "tabClaudeTitle": "Claude AI için",
+    "tabClaudeDesc": "claude.ai'de bağlayıcıyı ekleyin · 5 adım · ~30 saniye",
+    "tabClaudeCta": "Claude kılavuzunu aç",
+    "tabChatGPTTitle": "ChatGPT için",
+    "tabChatGPTDesc": "ChatGPT'de uygulama olarak ekleyin · 3 adım · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "ChatGPT kılavuzunu aç",
+    "needAccount": "Telefonunuzda güncel bir Telegram istemcisi olan bir Telegram hesabına ihtiyacınız olacak (böylece QR ile giriş seçeneği kullanılabilir olur).",
+    "claudeMetaTitle": "Claude AI Hızlı başlangıç — Telegram'ı bağlayın",
+    "claudeMetaDescription": "Connectors menüsü üzerinden 5 adımda Telegram'ı Claude.ai'ye bağlayın. Mesajları okuyun, sohbetlerde arama yapın, kişilere ulaşın.",
+    "claudeHeading": "Telegram'ı Claude AI'ye bağlayın",
+    "claudeIntro": "Beş adım. Yaklaşık otuz saniye. API anahtarı yok.",
+    "claudeStep1Title": "Claude.ai ayarlarını açın",
+    "claudeStep1Desc": "claude.ai'ye giriş yapın ve Ayarlar'ı açın. Free, Pro, Max ve Team planlarının tümü bağlayıcıları destekler.",
+    "claudeStep2Title": "Connectors bölümüne gidin",
+    "claudeStep2Desc": "Ayarlar'da Connectors bölümünü bulun ve \"Add custom connector\" düğmesine tıklayın.",
+    "claudeStep3Title": "MCP URL'sini yapıştırın",
+    "claudeStep3Desc": "Bağlayıcı iletişim kutusuna aşağıdaki URL'yi girin ve Connect'e tıklayın.",
+    "claudeStep4Title": "OAuth onayı + QR taraması",
+    "claudeStep4Desc": "Claude.ai, OAuth onay ekranımıza yönlendirir. Approve'a tıklayın, ardından bir QR kodu görünür. Telegram'ı açın → Ayarlar → Cihazlar → Masaüstü Cihaza Bağla → QR'ı tarayın.",
+    "claudeStep5Title": "Sorular sormaya başlayın",
+    "claudeStep5Desc": "Claude.ai sizi geri yönlendirir; yeşil bir \"Connected\" durumu göreceksiniz. Sohbetlerinizi okumasını isteyin: \"Okunmamış mesajlarımı özetle\" iyi bir ilk istemdir.",
+    "claudeTroubleshootHeading": "Sorun giderme",
+    "claudeTroubleshootQRTitle": "QR kodu süresi doldu veya taranmadı",
+    "claudeTroubleshootQRDesc": "QR kodları ~30 saniye geçerlidir. Bağlayıcı iletişim kutusunu yenileyip tekrar deneyin. Tarama sırasında telefonunuzda internet erişimi olduğundan emin olun.",
+    "claudeTroubleshootDisconnectedTitle": "Bağlayıcı \"disconnected\" diyor",
+    "claudeTroubleshootDisconnectedDesc": "Claude.ai'de bağlayıcıyı açın ve Reconnect'e tıklayın — yeni bir QR alacaksınız. Oturumlar Telegram → Ayarlar → Cihazlar üzerinden de iptal edilebilir.",
+    "claudeTroubleshootChatsTitle": "Boş sohbet listesi",
+    "claudeTroubleshootChatsDesc": "Claude size hiç sohbetiniz olmadığını söylüyorsa, Telegram oturumunuzun büyük ihtimalle yeniden etkinleştirilmesi gerekiyor. claude.ai → Ayarlar → Connectors üzerinden bağlantıyı kesip yeniden bağlanın.",
+    "chatgptMetaTitle": "ChatGPT Hızlı başlangıç — Telegram'ı bağlayın",
+    "chatgptMetaDescription": "Apps Directory üzerinden 3 adımda Telegram'ı ChatGPT'ye bağlayın. Plus, Pro, Team ve Enterprise planları desteklenir.",
+    "chatgptHeading": "Telegram'ı ChatGPT'ye bağlayın",
+    "chatgptIntro": "Üç adım. ChatGPT Plus, Pro, Team veya Enterprise gereklidir (Apps özelliği).",
+    "chatgptStep1Title": "Geliştirici Modunu etkinleştirin",
+    "chatgptStep1Desc": "ChatGPT Ayarlar → Connectors → Advanced üzerinden Developer Mode'u açın. Bu, özel MCP uygulamaları eklemenizi sağlar.",
+    "chatgptStep2Title": "Uygulama URL'sini ekleyin",
+    "chatgptStep2Desc": "Ayarlar → Connectors → Create üzerinden I trust this application'ı seçin, aşağıdaki URL'yi yapıştırın ve Create'e tıklayın.",
+    "chatgptStep3Title": "OAuth + QR taraması",
+    "chatgptStep3Desc": "ChatGPT, OAuth ekranımıza yönlendirir. Onaylayın, ardından Telegram → Ayarlar → Cihazlar → Masaüstü Cihaza Bağla ile QR'ı tarayın. ChatGPT sizi geri yönlendirir ve uygulama hazır olur.",
+    "chatgptTroubleshootHeading": "Sorun giderme",
+    "chatgptTroubleshootDoubleQRTitle": "İki QR kodu göründü",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT, ilk bağlantıda bazen iki paralel OAuth akışı açar. Herhangi bir QR'ı tarayın — ikinci akış otomatik olarak ilk oturuma yönlendirir. Yinelenen sekmeyi kapatmanız sorun değildir.",
+    "chatgptTroubleshootLinkNotFoundTitle": "Yeniden başlatma sonrası \"Link not found\"",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT, sunucu yeniden başlatıldıktan sonra otomatik olarak yeniden bağlanmaz. SSE akışını yeniden kurmak için ChatGPT Ayarlar → Apps üzerinden uygulamayı bağlantıdan çıkarıp yeniden bağlayın.",
+    "urlLabel": "Bağlayıcı URL'si",
+    "copyLabel": "Kopyala",
+    "copiedLabel": "Kopyalandı!",
+    "backToOverview": "Hızlı başlangıca dön",
+    "oauthDocsHint": "Kendi MCP istemcini mi yapıyorsun?",
+    "oauthDocsLink": "Geliştiriciler için OAuth referansına bak →"
+  },
+  "oauthDocs": {
+    "metaTitle": "OAuth Geliştirici Referansı — MCP Telegram",
+    "metaDescription": "mcp-telegram.com için özel bir MCP istemcisi geliştir — PKCE ve loopback redirect destekli RFC 6749/7591/7636/8252 OAuth.",
+    "backToQuickstart": "Hızlı Başlangıç'a dön",
+    "heading": "Özel MCP istemcileri için OAuth",
+    "lead": "Kendi MCP istemcini (CLI, SDK, IDE eklentisi) geliştiriyorsan, bu sayfa OAuth uygulamamızı anlatır: desteklediğimiz standartlar, uç noktalar, redirect_uri kuralları ve yaygın hataların nasıl giderileceği. Claude.ai ve ChatGPT kullanıcılarının bu sayfaya ihtiyacı yok — onun yerine Hızlı Başlangıç'a bak.",
+    "rfcHeading": "Uyguladığımız standartlar",
+    "rfcLead": "mcp-telegram.com, MCP ekosisteminin dayandığı OAuth spesifikasyonlarına tamamen uyumludur — özel uzantılar yok, istemcilere gömülü paylaşılan sırlar yok.",
+    "rfc6749": "OAuth 2.0 Authorization Framework — refresh token'lı temel authorization code grant",
+    "rfc7591": "Dynamic Client Registration — her istemci /oauth/register üzerinden, önceden anlaşma olmadan kendini kaydedebilir",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — açık (public) istemciler için S256 challenge zorunlu",
+    "rfc8252": "OAuth 2.0 for Native Apps — loopback IP redirect URI ve geçici (ephemeral) port esnekliği",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — /.well-known/oauth-authorization-server adresinde keşif belgesi",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — MCP kaynak sınırının keşfi",
+    "endpointsHeading": "Uç noktalar",
+    "endpointMetadata": "Authorization server metadata (RFC 8414)",
+    "endpointRegister": "Dynamic client registration (RFC 7591)",
+    "endpointAuthorize": "Authorization uç noktası",
+    "endpointToken": "Token uç noktası",
+    "endpointMcp": "MCP kaynağı (Streamable HTTP)",
+    "copyLabel": "Kopyala",
+    "copiedLabel": "Kopyalandı",
+    "flowHeading": "PKCE ile authorization code akışı",
+    "flowLead": "Standart RFC 6749 §4.1 + RFC 7636 akışı. Sürpriz yok — OAuth kütüphanen \"authorization code + PKCE\" destekliyorsa çalışacak.",
+    "flowStep1Title": "İstemcini kaydet",
+    "flowStep1Desc": "POST /oauth/register isteğini { redirect_uris: [\"http://127.0.0.1:<port>/callback\"], client_name: \"istemci-adın\" } ile gönder. Sunucu client_id + client_secret döner (secret, public PKCE istemcileri için isteğe bağlıdır ama almakta da bir zarar yoktur).",
+    "flowStep2Title": "PKCE çiftini üret",
+    "flowStep2Desc": "43–128 karakterlik rastgele bir code_verifier üret, ardından code_challenge = BASE64URL(SHA256(code_verifier)) hesapla. Verifier'ı 4. adım için yerelde sakla.",
+    "flowStep3Title": "Tarayıcıda /oauth/authorize'ı aç",
+    "flowStep3Desc": "Kullanıcıyı /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256 adresine yönlendir. Sunucu bir QR kodu gösterir; kullanıcı kimlik doğrulaması için bunu Telegram uygulamasında tarar.",
+    "flowStep4Title": "Authorization code'unu al",
+    "flowStep4Desc": "QR taramasının ardından sunucu, redirect_uri'ne ?code=...&state=... ile geri yönlendirir. state parametresinin gönderdiğinle eşleştiğini doğrula.",
+    "flowStep5Title": "Code'u token ile değiştir",
+    "flowStep5Desc": "POST /oauth/token isteğini grant_type=authorization_code, code, redirect_uri, code_verifier, client_id ile gönder. access_token (10 yıllık TTL — aşağıdaki Token Lifetime bölümüne bak) ve refresh_token alırsın. /mcp isteklerinde access_token'ı Authorization: Bearer ... olarak kullan.",
+    "redirectUriHeading": "redirect_uri eşleştirme kuralları",
+    "redirectUriLead": "RFC 8252 §7.3 ve §8.4'ü sıkıca takip ediyoruz. Eşleştirme algoritması, kayıtlı URI'nın loopback IP literali olup olmadığına bağlıdır.",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 veya http://[::1])",
+    "redirectUriLoopbackDesc": "Loopback bir URI kaydettiysen, authorize sırasındaki redirect_uri scheme, host, path ve query bakımından tam olarak eşleşmek zorundadır — ancak port farklı olabilir. Bu, RFC 8252 §7.3 tarafından zorunlu kılınmıştır çünkü yerel (native) istemciler işletim sisteminin atadığı ve çalıştırmalar arasında değişebilen geçici (ephemeral) bir porta bağlanır.",
+    "redirectUriLoopbackRule1": "Kayıtlı http://127.0.0.1:36201/callback, authorize sırasındaki http://127.0.0.1:50000/callback ile eşleşir ✅",
+    "redirectUriLoopbackRule2": "Kayıtlı http://127.0.0.1:36201/callback, http://127.0.0.1:50000/different-path ile eşleşMEZ — path birebir aynı olmalıdır",
+    "redirectUriLoopbackRule3": "Kayıtlı http://[::1]:36201/cb, http://127.0.0.1:36201/cb ile eşleşMEZ — IPv4 ve IPv6 loopback ayrı tanımlayıcılardır",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "Path, query ve port dahil bayt bayt tam eşleşme zorunludur (RFC 6749 §3.1.2). Esneklik yoktur.",
+    "redirectUriLocalhostTitle": "localhost (önerilmez)",
+    "redirectUriLocalhostDesc": "http://localhost'u sıradan bir hostname olarak değerlendiriyoruz — tam eşleşme gerekir, portta esneklik yoktur. RFC 8252 §8.3, DNS çözümlemesi uygulamaya bağlı olduğundan, localhost yerine IP literalleri (127.0.0.1 / [::1]) kullanılmasını önerir.",
+    "pkceHeading": "PKCE zorunludur",
+    "pkceDesc": "code_challenge_method=S256 her authorize isteğinde gereklidir. Plain yöntemi reddedilir. code_challenge'ı tamamen atlarsan, /token değişimi code_verifier doğrulamasında başarısız olur.",
+    "tokenLifetimeHeading": "Token ömrü",
+    "tokenLifetimeDesc": "access_token TTL'i kasıtlı olarak uzundur (10 yıl), çünkü bazı MCP istemcileri refresh_token'ı güvenilir biçimde saklamaz. Yine de bir refresh_token verilir ve her yenilemede rotasyona girer (RFC 6819 §5.2.2.3). Kullanıcı, tüm token'ları istediği zaman /my/sessions üzerinden veya Telegram'dan çıkış yaparak iptal edebilir. Kullanıcı ayrıca bir oturumu sonlandırmak için açıkça /oauth/revoke (RFC 7009) adresine POST isteği gönderebilir.",
+    "troubleshootHeading": "Yaygın hatalar",
+    "troubleshootInvalidRedirectTitle": "/oauth/authorize'da HTTP 400 \"Invalid redirect_uri\"",
+    "troubleshootInvalidRedirectDesc": "redirect_uri query parametresi, bu client_id için kayıtlı hiçbir URI ile eşleşmiyor. Loopback istemciler için: scheme + host + path + query'nin birebir eşleştiğini kontrol et (yalnızca port esnektir). HTTPS istemciler için: tam bayt eşitliği gerekir — sondaki eğik çizgilere ve URL kodlama farklarına dikkat et.",
+    "troubleshootUnknownClientTitle": "HTTP 400 \"Unknown client\"",
+    "troubleshootUnknownClientDesc": "client_id veritabanımızda yok. Ya /oauth/register adımını atladın, ya client_id'yi kaydetmeden önce kayıt yanıtı kayboldu, ya da istemci kullanıcı tarafından /my/clients üzerinden iptal edildi.",
+    "troubleshootNeedsAuthTitle": "İstemci sürekli \"Needs Auth\" gösteriyor",
+    "troubleshootNeedsAuthDesc": "İstemcin access_token'ı saklıyor ama refresh_token'ı saklamıyorsa, access_token'ın süresi dolduğunda bunu görürsün. access token'larımız özellikle bunu hafifletmek için 10 yıllık TTL'e sahiptir; ancak istemcin token'ları daha kısa bir pencerede istemci tarafında süresi dolmuş kabul ediyorsa, ya refresh_token'ı saklamalı ya da gerektiğinde /oauth/revoke + yeniden auth çağırmalısın.",
+    "testedClientsHeading": "Test edilmiş istemciler",
+    "testedClientsLead": "Sunucumuzla birlikte çalıştığı doğrulandı. Yeni bir şey geliştirip çalıştığında, bu listeye eklemek için bize PR gönder.",
+    "testedClientClaude": "Claude.ai web — yerleşik MCP connector aracılığıyla",
+    "testedClientChatGPT": "ChatGPT Apps — yerleşik MCP connector aracılığıyla",
+    "testedClientHermes": "Hermes Agent — açık kaynak CLI MCP istemcisi (RFC 8252 loopback akışı)",
+    "testedClientCursor": "Cursor MCP — IDE eklentisi (RFC 8252 loopback akışı)",
+    "testedClientGeneric": "RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252 ile uyumlu herhangi bir istemci, bizim tarafımızda kod değişikliği olmadan çalışmalıdır.",
+    "multiAccountHeading": "Tek bir OAuth bağlantısında birden fazla Telegram hesabı",
+    "multiAccountLead": "v2.32.0 sürümünden itibaren tek bir OAuth bağlantısı birden çok Telegram kimliğini barındırabilir ve tek bir tool çağrısıyla aralarında geçiş yapabilirsiniz — Disconnect/Connect döngüsü yok, yeni client kaydı gerekmez.",
+    "multiAccountStep1Title": "Bağlı olanları listeleyin",
+    "multiAccountStep1Desc": "telegram-accounts-list çağırın. Aktifse ⭐ ile işaretlenmiş primary (OAuth'a bağlı) hesabınızı ve eklediğiniz tüm ikincil hesapları görürsünüz.",
+    "multiAccountStep2Title": "Başka bir hesap ekleyin",
+    "multiAccountStep2Desc": "telegram-accounts-add çağırın, isteğe bağlı bir label verin (ör. \"testing\"). Tool tek kullanımlık bir URL döndürür (TTL 10 minutes) — herhangi bir cihazda açın ve eklemek istediğiniz Telegram hesabıyla QR'ı tarayın.",
+    "multiAccountStep3Title": "Aktif hesabı değiştirin",
+    "multiAccountStep3Desc": "telegram-accounts-switch çağırın; identifier=label, @username, account_id veya 'primary' verin. Sonraki telegram-* çağrısı anında bu hesabı kullanır. Yeniden bağlanma gerekmez.",
+    "multiAccountStep4Title": "İkincil hesabı kaldırın",
+    "multiAccountStep4Desc": "İkincil bir hesap için telegram-accounts-remove identifier=… çağırın. Telegram hesabının kendisi oturumdan ÇIKMAZ — yalnızca buradaki bağ kaldırılır. Primary bu yolla kaldırılamaz; tamamen oturum kapatmak için istemcinizin Disconnect akışını kullanın.",
+    "multiAccountSecurityNote": "Her OAuth bağlantısı yalıtılmıştır: Hermes üzerinden eklediğiniz hesaplar, aynı Telegram kimliği olsa bile Claude.ai veya ChatGPT için görünmezdir. Farklı hesapları farklı MCP istemcilerine bağlamak için her istemciyi ayrı ayrı kaydedin ve kendi oturumu içinde telegram-accounts-add kullanın."
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "Özellikleri keşfedin",
+      "lead": "Bağlandıktan sonra bu kılavuzlar, yapay zekâdan en popüler araçları nasıl isteyeceğinizi gösterir.",
+      "cta": "Kılavuzu aç →",
+      "multiAccountTitle": "Birden çok hesap",
+      "multiAccountDesc": "Tek bir bağlayıcıya birden fazla Telegram hesabı ekleyin ve tek komutla geçiş yapın.",
+      "storiesTitle": "Hikâyeler",
+      "storiesDesc": "Akışınızı okuyun, kimlerin gördüğünü inceleyin, hikâye paylaşın ve öne çıkanları sabitleyin.",
+      "uploadsTitle": "Dosyalar ve ses",
+      "uploadsDesc": "Belgeleri, fotoğrafları, sesli notları ve albümleri gönderin — bilgisayarınızdan veya bir URL'den."
+    },
+    "multiAccount": {
+      "metaTitle": "Claude AI ve ChatGPT'ye birden çok Telegram hesabı bağlayın",
+      "metaDescription": "Tek bir AI bağlantısına birden fazla Telegram hesabı ekleyin ve aralarında tek komutla geçiş yapın — disconnect/reconnect gerekmez. Kişisel + iş + test aynı sohbette.",
+      "backToOverview": "Quickstart'a geri dön",
+      "heading": "Tek AI'da birden fazla Telegram hesabı",
+      "intro": "Quickstart ile bir kez bağlanın, ardından aynı Claude AI veya ChatGPT bağlantısına ek Telegram hesapları (kişisel, iş, test) ekleyin. Sonraki tool çağrısının hangi hesabı kullanacağını tek komutla değiştirin — Disconnect/Connect döngüsü olmadan.",
+      "step1Title": "İlk hesabınızı bağlayın",
+      "step1Desc": "Claude AI veya ChatGPT için Quickstart'ı tamamlayın. QR'ı taradığınız hesap primary hesabınız olur — OAuth bu hesaba bağlıdır ve hesap listesinde ⭐ ile işaretlidir.",
+      "step2Title": "AI'dan başka bir hesap eklemesini isteyin",
+      "step2Desc": "Şunu söyleyin: \"İkinci bir Telegram hesabı ekle, etiketi 'work' olsun.\" AI, telegram-accounts-add çağırır ve tek kullanımlık bir URL döndürür. URL 10 dakika geçerlidir ve herhangi bir cihazda çalışır — bir tarayıcıda açtığınızda QR kod görünür.",
+      "step3Title": "QR'ı yeni hesapla tarayın",
+      "step3Desc": "Eklemek istediğiniz hesabın telefonunda Telegram'ı açın. Ayarlar → Cihazlar → Masaüstü Cihazı Bağla → QR'ı tarayın. Hesap bağlanır, seçtiğiniz etiketi alır ve hemen aktif hale gelir.",
+      "step4Title": "Hesaplar arasında geçiş yapın",
+      "step4Desc": "Şunu söyleyin: \"Primary hesabıma geç\" veya \"'work' hesabına geç.\" AI, telegram-accounts-switch çağırır ve sonraki tool çağrısı bu hesabı kullanır. Neyin bağlı olduğunu görmek için \"Telegram hesaplarımı listele\" deyin.",
+      "step5Title": "İşin bittiğinde hesabı ayırın",
+      "step5Desc": "Şunu söyleyin: \"'work' Telegram hesabını kaldır.\" AI, telegram-accounts-remove çağırır. Yalnızca buradaki bağ kaldırılır — Telegram hesabının kendisi oturumdan ÇIKMAZ. Primary hesabınız bu yolla kaldırılamaz; AI istemcinizdeki Disconnect akışını kullanın.",
+      "promptsHeading": "Bu promptları deneyin",
+      "prompt1": "Telegram hesaplarımı listele ve hangisinin aktif olduğunu söyle",
+      "prompt2": "Yeni bir Telegram hesabı ekle, etiketi 'testing' olsun",
+      "prompt3": "@my_work_username hesabına geç ve okunmamış mesajları özetle",
+      "troubleshootHeading": "Sorun giderme",
+      "troubleshoot1Title": "\"This URL has expired\"",
+      "troubleshoot1Desc": "Hesap ekleme URL'leri tek kullanımlıktır ve 10 dakika sonra geçersiz olur. AI'dan telegram-accounts-add ile yenisini üretmesini isteyin.",
+      "troubleshoot2Title": "Primary hesabımı ikincil olarak eklemeye çalıştım",
+      "troubleshoot2Desc": "Hesap ekleme akışı, aynı Telegram kimliğini hem primary hem ikincil olarak bağlamayı reddeder — bu bir kopya oluştururdu. Farklı bir Telegram hesabıyla tarayın ya da mevcut primary'yi doğrudan kullanın (her zaman erişilebilir).",
+      "troubleshoot3Title": "Geçiş yaptım ama sonraki yanıt hâlâ yanlış hesabı kullanıyor",
+      "troubleshoot3Desc": "\"Şu anda hangi Telegram hesabı aktif?\" diye onaylatın — AI, telegram-accounts-current çağırır ve canlı durumu gösterir. Geçiş tutmadıysa identifier yanlış hesapla eşleşmiş olabilir; hesap listesindeki sayısal account_id'yi deneyin."
+    },
+    "stories": {
+      "metaTitle": "Claude AI ve ChatGPT ile Telegram Hikâyelerini okuyup paylaşın",
+      "metaDescription": "Kontaklardan ve kanallardan hikâyeleri okuyun, kendi hikâyelerinizi kimlerin görüntülediğini görün, yenilerini paylaşın ve öne çıkanları sabitleyin — hepsi Claude AI veya ChatGPT üzerinden.",
+      "backToOverview": "Quickstart'a geri dön",
+      "heading": "AI'nızda Telegram Hikâyeleri",
+      "intro": "Takip ettiğiniz kontakların ve kanalların paylaştığı hikâyeler, kendi hikâyelerinizin görüntüleyen listeleri ve kendi hikâyelerinizi paylaşmak, sabitlemek, düzenlemek ve silmek için araçlar — hepsi AI tool'ları olarak kullanılabilir.",
+      "step1Title": "Feed'inizden hikâyeleri okuyun",
+      "step1Desc": "Şunu söyleyin: \"Takip ettiğim kişilerin aktif hikâyelerini göster.\" AI, telegram-get-all-stories çağırır ve şu anda feed'inizdeki her hikâye için kompakt metadata (id, tarih, son kullanma tarihi, başlık, medya türü, sayaçlar) döndürür. Sayfalama desteklenir — daha eskilerini yüklemek için daha fazlasını isteyin.",
+      "step2Title": "Hikâyenizi kimlerin görüntülediğini görün",
+      "step2Desc": "Şunu söyleyin: \"Son hikâyemin görüntüleyenlerini listele.\" AI, telegram-get-story-views çağırır ve görüntüleyenleri reaksiyon emoji (varsa) ve görüntüleme tarihi ile birlikte, ayrıca toplam görüntüleme, ileri gönderim ve reaksiyon sayılarıyla döndürür. Not: non-Premium hesaplar tam görüntüleyen listesini alamayabilir ve çok eski hikâyeler görüntüleyen verilerini kaybetmiş olabilir.",
+      "step3Title": "Yeni bir hikâye paylaşın",
+      "step3Desc": "Önce bir görsel veya kısa video yükleyin (mcp-telegram.com/my/upload'ı açın, dosyayı bırakın, uploadId'yi kopyalayın) veya bulutun çekebileceği bir https:// URL geçirin. Sonra şunu söyleyin: \"Bu uploadId'den profilime yeni bir hikâye paylaş.\" AI, telegram-send-story çağırır. Gizlilik kuralları (everyone / contacts / close friends) açıkça geçirilir.",
+      "step4Title": "Öne çıkanları sabitleyin veya başlıkları düzenleyin",
+      "step4Desc": "Şunu söyleyin: \"Hikâye 12345'i profilime sabitle.\" AI, telegram-toggle-story-pinned çağırır (en fazla 3 hikâye sabitlenebilir). Başlığı düzenlemek için: \"Hikâye 12345'in başlığını 'Yeni başlık' olarak değiştir\" — AI, telegram-edit-story çağırır. Bulutta medya dosyasını değiştirme desteklenmez; bunun yerine yeni bir hikâye paylaşın.",
+      "promptsHeading": "Bu promptları deneyin",
+      "prompt1": "Kontaklardan aktif hikâyeleri göster, sonra sesli oku",
+      "prompt2": "Son hikâyemi kim görüntüledi? Görüntüleyenleri reaksiyon emojisine göre grupla.",
+      "prompt3": "Sabitlenmiş hikâyelerimi listele ve sabitlemeyi kaldırmak isteyip istemediğimi sor",
+      "troubleshootHeading": "Sorun giderme",
+      "troubleshoot1Title": "Hikâyemde boş görüntüleyen listesi",
+      "troubleshoot1Desc": "İki yaygın neden: (1) Telegram tam görüntüleyen listesini sınırlı bir süre saklar ve çok eski hikâyeler bu veriyi kaybetmiş olabilir; (2) bazı hesaplar (non-Premium) tam listeyi hiç almaz. Toplamlar (viewsCount, reactionsCount) yine de döndürülür.",
+      "troubleshoot2Title": "Mevcut bir hikâyedeki medya dosyasını değiştiremiyorum",
+      "troubleshoot2Desc": "telegram-edit-story başlık ve gizlilik kurallarını güncelleyebilir, ancak bulut medya dosyasını değiştirmeyi açıkça reddeder (bu, dosya sistemi üzerinden baytların yeniden yüklenmesini gerektirirdi). Eski hikâyeyi silin ve yenisini paylaşın."
+    },
+    "uploads": {
+      "metaTitle": "Claude AI ve ChatGPT'den Telegram'a dosya, ses ve albüm gönderin",
+      "metaDescription": "Claude AI veya ChatGPT üzerinden herhangi bir Telegram sohbetine belge, fotoğraf, sesli not ve albüm gönderin — bilgisayarınızdan veya doğrudan bir URL'den.",
+      "backToOverview": "Quickstart'a geri dön",
+      "heading": "Telegram'a dosya ve ses gönderin",
+      "intro": "Belgeler, fotoğraflar, sesli notlar, video notlar, albümler, hatta hikâyeler ve yeni bir profil fotoğrafı — baytları olan her şey. AI bunları sizin adınıza gönderir; ya bir kez yüklediğiniz bir dosyadan ya da doğrudan herkese açık bir https:// URL'den.",
+      "step1Title": "Baytların nasıl içeri gireceğini seçin",
+      "step1Desc": "İki yol: (1) dosyayı bir kez mcp-telegram.com/my/upload'a yükleyin, dönen uploadId'yi kopyalayın ve promptlarınızda buna atıfta bulunun; veya (2) AI'ya dosyaya işaret eden bir https:// URL verin — bulut onu çeker (SSRF korumasıyla, yani yerel/iç adresler engellenir). Maksimum dosya boyutu yaklaşık 50 MB'dır.",
+      "step2Title": "Tek bir dosya veya sesli not gönderin",
+      "step2Desc": "Şunu söyleyin: \"Bu PDF'i @friend'e gönder\" uploadId veya URL ile. AI, telegram-send-file çağırır. Sesli mesajlar için (tercihen OGG/Opus, M4A/MP3 de çalışır) telegram-send-voice kullanın. Yuvarlak video mesajları için telegram-send-video-note kullanın.",
+      "step3Title": "1-10 fotoğraf veya videodan oluşan bir albüm gönderin",
+      "step3Desc": "Şunu söyleyin: \"Bu 5 fotoğrafı aile sohbetime albüm olarak başlıklarla birlikte gönder.\" AI, telegram-send-album çağırır. Her öğenin kendi uploadId-veya-URL'si ve isteğe bağlı başlığı olur. İlk öğenin başlığı Telegram'da albümün başlığı olarak görünür.",
+      "step4Title": "Yeni bir profil fotoğrafı ayarlayın",
+      "step4Desc": "Şunu söyleyin: \"Bunu Telegram profil fotoğrafım olarak ayarla\" uploadId veya URL ile. AI, telegram-set-profile-photo çağırır. Hem görseller hem de kısa MP4'ler çalışır. Hesabınız gizli olduğunda fotoğrafın gösterilmesini istiyorsanız fallback:true kullanın.",
+      "promptsHeading": "Bu promptları deneyin",
+      "prompt1": "https://example.com/contract.pdf adresindeki dosyayı @lawyer'a gönder",
+      "prompt2": "Yüklediğim 4 fotoğraftan bir albüm yap ve 'Hafta sonu gezisi' başlığıyla aile sohbetine paylaş",
+      "prompt3": "uploadId abc123'ten yeni profil fotoğrafımı ayarla",
+      "troubleshootHeading": "Sorun giderme",
+      "troubleshoot1Title": "URL çekme \"address not allowed\" hatasıyla başarısız oldu",
+      "troubleshoot1Desc": "SSRF koruması, özel, link-local, loopback veya metadata IP adreslerine çözümlenen URL'leri engeller. Herkese açık bir https:// URL kullanın veya dosyayı önce /my/upload üzerinden yükleyip uploadId'yi referans alın.",
+      "troubleshoot2Title": "Dosya çok büyük",
+      "troubleshoot2Desc": "Bulut yüklemeleri yaklaşık 50 MB ile sınırlıdır. Daha büyük dosyalar için bunları herkese açık bir sunucuda barındırın ve https:// URL'yi geçirin — Telegram'ın kendisi 2 GB'a kadar destekler, bulut sınırı yalnızca yükleme adımında geçerlidir.",
+      "troubleshoot3Title": "uploadId süresi doldu veya bulunamadı",
+      "troubleshoot3Desc": "Bekleyen yüklemeler /my/upload sonrasında kısa bir süre saklanır. Kullanmak için çok beklediyseniz tekrar yükleyin ve yeni uploadId'yi kullanın."
+    }
+  },
+  "consent": {
+    "title": "Analiz araçları kullanıyoruz",
+    "text": "Sitenin nasıl kullanıldığını anlamak için Yandex.Metrika ve Google Analytics kullanıyoruz. Siz kabul edene kadar hiçbir takip yapılmaz.",
+    "accept": "Kabul et",
+    "decline": "Reddet",
+    "privacyLink": "Gizlilik Politikası"
+  },
+  "privacyPage": {
+    "title": "Gizlilik Politikası",
+    "metaDescription": "{brand} barındırılan Telegram MCP bağlayıcısı için gizlilik politikası.",
+    "lastUpdated": "Son güncelleme: {date}",
+    "updatedDate": "2 Haziran 2026",
+    "overview": {
+      "heading": "Genel bakış",
+      "body": "{brand} (<host>{hostLabel}</host>), yapay zeka asistanlarının (Claude, ChatGPT) MCP protokolü aracılığıyla Telegram hesabınıza erişmesini sağlayan barındırılan bir bağlayıcıdır. Gizliliğiniz bizim için önemlidir. Bu politika, hangi verileri topladığımızı, bunları nasıl kullandığımızı ve haklarınızı açıklar."
+    },
+    "collect": {
+      "heading": "Neler topluyoruz",
+      "items": {
+        "0": {
+          "term": "Telegram oturum verileri",
+          "desc": "İstekler arasında bağlı kalmanız için sunucumuzda şifrelenmiş bir oturum jetonu saklanır. Bağlantıyı kestiğinizde silinir."
+        },
+        "1": {
+          "term": "Kullanım günlükleri",
+          "desc": "Hangi MCP araçlarının çağrıldığını (ör. \"list-chats\", \"read-messages\"), zaman damgasını ve Telegram kullanıcı kimliğinizi günlüğe kaydederiz. Mesaj içeriğini, sohbet adlarını veya sohbetlerinizdeki herhangi bir kişisel veriyi günlüğe <em>kaydetmeyiz</em>."
+        },
+        "2": {
+          "term": "OAuth jetonları",
+          "desc": "Yapay zeka istemcinizin (Claude/ChatGPT) sunucumuza kimliğini doğrulamak için kullanılan geçici jetonlar. Bellekte saklanır, kalıcı olarak tutulmaz."
+        }
+      }
+    },
+    "analytics": {
+      "heading": "Web sitesi analitiği",
+      "body": "Genel web sitemiz (MCP bağlayıcısının kendisi değil), ziyaretçilerin siteyi nasıl kullandığını anlamak için <metrikaHref>Yandex.Metrika</metrikaHref> ve <gaHref>Google Analytics</gaHref> kullanır. Bu araçlar çerezler ayarlar ve anonimleştirilmiş kullanımı kaydedebilir. <strong>Yalnızca onay banner'ını kabul ettikten sonra çalışırlar</strong> — reddederseniz hiçbir analitik betiği yüklenmez ve hiçbir çerez ayarlanmaz.",
+      "items": {
+        "0": {
+          "term": "Neyi kapsar",
+          "desc": "Yalnızca pazarlama/dokümantasyon web sitesini. Telegram verileriniz ve MCP istekleriniz hiçbir analitik hizmetine gönderilmez."
+        },
+        "1": {
+          "term": "Yandex.Metrika",
+          "desc": "Webvisor (sayfa etkileşimlerinin anonimleştirilmiş oturum tekrarı) ve tıklama haritalarını içerir. Form alanları varsayılan olarak maskelenir; sayfalarımızda kişisel veri içeren giriş formu bulunmaz."
+        },
+        "2": {
+          "term": "Vazgeçme",
+          "desc": "Onay banner'ını reddedin, tekrar sorulması için <strong>mcpt-consent</strong> çerezini/localStorage'ı temizleyin veya tarayıcınızda analitik alan adlarını engelleyin."
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "Neleri toplamıyoruz",
+      "items": {
+        "0": "Mesaj içeriği, medya dosyaları veya sohbet geçmişi",
+        "1": "Telefon numaraları, kişi listeleri veya profil verileri",
+        "2": "Parolalar veya Telegram 2FA kodları"
+      },
+      "twoFactorNote": "Hesabınız bir Telegram bulut parolası (2FA) kullanıyorsa, bu parola <strong>yalnızca</strong> oturum açmayı tamamlamak için kullanılır — doğrulama süresince sunucumuzdan bellekte geçer ve <strong>asla saklanmaz veya günlüğe kaydedilmez</strong>."
+    },
+    "dataFlow": {
+      "heading": "Verileriniz nasıl akar",
+      "body": "Claude veya ChatGPT'den Telegram mesajlarınızı okumasını istediğinizde, yapay zeka istemcisi sunucumuza bir istek gönderir. Sunucumuz, oturumunuzu kullanarak Telegram'ın API'sinden verileri çeker, bunları yapay zeka istemcisine geri döndürür ve saklamaz. Mesaj içeriği sunucumuzdan geçer ancak <strong>saklanmaz veya günlüğe kaydedilmez</strong>."
+    },
+    "retention": {
+      "heading": "Veri saklama",
+      "items": {
+        "0": {
+          "term": "Oturum jetonları",
+          "desc": "Bağlantıyı kestiğinizde veya hareketsizlik sonrasında silinir."
+        },
+        "1": {
+          "term": "Kullanım günlükleri",
+          "desc": "Analitik ve hız sınırlaması için saklanır. Kişisel içerik yoktur."
+        },
+        "2": {
+          "term": "OAuth verileri",
+          "desc": "Yalnızca bellekte; sunucu yeniden başlatıldığında temizlenir."
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "Üçüncü taraflar",
+      "body": "Telegram verilerinizi üçüncü taraflara satmaz, paylaşmaz veya aktarmayız. Telegram verilerinize yalnızca sizin adınıza resmi Telegram MTProto API aracılığıyla erişilir. Yapay zeka istemcisi (Anthropic/OpenAI), Telegram verilerinizi konuşmanın bir parçası olarak alır — bu işleme için kendi gizlilik politikaları geçerlidir. Web sitesi analitik sağlayıcıları (Yandex, Google) yalnızca anonimleştirilmiş site kullanım verilerini alır, asla Telegram verilerinizi almaz."
+    },
+    "security": {
+      "heading": "Güvenlik",
+      "body": "Tüm bağlantılar TLS (HTTPS) kullanır. Telegram oturumları şifrelenir. Sunucu, erişimi yalnızca operatörle sınırlı, özel bir altyapıda çalışır. Oturum yönetimi ve kimlik bilgisi depolama için güvenlik en iyi uygulamalarını izleriz."
+    },
+    "rights": {
+      "heading": "Haklarınız",
+      "items": {
+        "0": {
+          "term": "İstediğiniz zaman bağlantıyı kesin",
+          "desc": "Claude/ChatGPT ayarlarından bağlayıcıyı kaldırın. Oturumunuz anında silinir."
+        },
+        "1": {
+          "term": "Veri silme",
+          "desc": "Saklanan tüm verilerin tamamen silinmesini talep etmek için bizimle iletişime geçin."
+        },
+        "2": {
+          "term": "Kendi sunucunuzda barındırma seçeneği",
+          "desc": "Her şeyi kendi makinenizde çalıştırmak ve cihazınızdan hiçbir verinin çıkmaması için <repo>açık kaynak sürümünü</repo> kullanın."
+        }
+      }
+    },
+    "openSource": {
+      "heading": "Açık kaynak",
+      "body": "Sunucu, <repo>{repoLabel}</repo> adresinde MIT lisansı altında açık kaynaktır. Tam olarak hangi verilere ve nasıl erişildiğini inceleyebilirsiniz."
+    },
+    "contact": {
+      "heading": "İletişim",
+      "body": "Bu politikayla ilgili sorularınız mı var? <issues>{issuesLabel}</issues> üzerinden bize ulaşın",
+      "telegram": "veya Telegram <tg>@{handle}</tg>",
+      "email": "veya e-posta <mail>{address}</mail>"
+    }
+  }
+}

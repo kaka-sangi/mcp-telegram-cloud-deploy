@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "sourceSha": "b794801",
+    "sourceFile": "en.json",
+    "translatedAt": "2026-05-10T20:22:30Z",
+    "model": "claude-opus-4-7-inline",
+    "autoTranslated": true,
+    "retranslatedAt": "2026-05-20T18:00:00Z"
+  },
+  "metadata": {
+    "siteTitle": "MCP Telegram — Claude AI와 ChatGPT에서 사용하는 당신의 Telegram",
+    "siteDescription": "Telegram을 Claude AI 또는 ChatGPT에 연결하세요. 메시지를 읽고, 대화방을 검색하고, 답장을 보내고, 반응까지 — 모두 AI에서 한 번의 클릭으로."
+  },
+  "nav": {
+    "features": "기능",
+    "howItWorks": "작동 방식",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "quickstart": "빠른 시작",
+    "examples": "예시"
+  },
+  "hero": {
+    "titleStart": "당신의 Telegram을",
+    "titleClaude": "Claude AI",
+    "titleAnd": "와",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "메시지 읽기, 대화방 검색, 답장 보내기, 게시물에 반응까지 — 모두 Claude.ai 또는 ChatGPT 안에서. QR 코드로 30초 만에 연결하세요.",
+    "ctaQuickstart": "30초 만에 시작하기"
+  },
+  "features": {
+    "heading": "할 수 있는 일",
+    "subheading": "대화방을 읽고, 답장을 보내고, 게시물에 반응하기 — 당신의 계정, 당신의 제어 아래",
+    "readMessagesTitle": "메시지 읽기",
+    "readMessagesDesc": "날짜 필터와 페이지네이션으로 모든 대화방의 메시지를 탐색합니다",
+    "searchTitle": "전체 검색",
+    "searchDesc": "대화방, 메시지, 연락처, 채널을 아우르는 전문(全文) 검색",
+    "analyticsTitle": "대화방 분석",
+    "analyticsDesc": "대화방 정보, 멤버 목록, 안 읽은 메시지 수, 자세한 메타데이터를 가져옵니다",
+    "mediaTitle": "미디어 보기",
+    "mediaDesc": "AI 대화 안에서 사진을 직접 다운로드하고 인라인으로 볼 수 있습니다",
+    "contactsTitle": "연락처와 멤버",
+    "contactsDesc": "연락처 목록과 그룹/채널 멤버 목록에 접근할 수 있습니다",
+    "writeTitle": "전송 및 반응",
+    "writeDesc": "메시지에 답장하고, 사진을 보내고, 반응을 추가하며, 임시 보관함을 업데이트할 수 있습니다",
+    "multiAccountTitle": "다중 계정",
+    "multiAccountDesc": "여러 Telegram 계정을 하나의 AI 어시스턴트에 연결하고 명령 한 번으로 전환할 수 있습니다",
+    "storiesTitle": "스토리",
+    "storiesDesc": "스토리를 읽고, 게시하고, 편집하고, 누가 보았는지 확인할 수 있습니다 — 본인 계정과 운영하는 채널 모두",
+    "uploadsTitle": "파일과 음성",
+    "uploadsDesc": "컴퓨터나 URL에서 문서, 사진, 음성 메모, 앨범을 보낼 수 있습니다"
+  },
+  "examples": {
+    "heading": "사람들이 묻는 것",
+    "subheading": "연결 직후 바로 사용할 수 있는 실제 프롬프트",
+    "morningTitle": "아침 브리핑",
+    "morningPrompt": "안 읽은 메시지를 요약하고 긴급한 내용을 강조해 주세요",
+    "findTitle": "무엇이든 찾기",
+    "findPrompt": "업무 대화방에서 프로젝트 마감일에 관한 메시지를 찾아 주세요",
+    "extractTitle": "데이터 추출",
+    "extractPrompt": "이번 주 디자인 채널에서 공유된 모든 링크를 나열해 주세요",
+    "peopleTitle": "사람 찾기",
+    "peoplePrompt": "우리 커뮤니티 그룹에서 가장 활발한 멤버는 누구인가요?",
+    "overviewTitle": "대화방 개요",
+    "overviewPrompt": "오늘 팀 대화방에서 일어난 일을 요약해 주세요",
+    "mediaTitle": "미디어 리뷰",
+    "mediaPrompt": "어제 가족 대화방에서 보낸 사진을 보여 주세요",
+    "ctaSeeAll": "모든 예시 보기"
+  },
+  "howItWorks": {
+    "heading": "작동 방식",
+    "subheading": "세 단계, 30초, API 키 불필요",
+    "step1Title": "커넥터 추가",
+    "step1Desc": "Claude.ai에서 \"Connect\"를 클릭하거나 ChatGPT에서 앱으로 추가합니다",
+    "step2Title": "QR 코드 스캔",
+    "step2Desc": "Telegram 열기 → 설정 → 기기 → 데스크톱 기기 연결 → 스캔",
+    "step3Title": "질문 시작",
+    "step3Desc": "AI에게 대화방 읽기, 메시지 검색, 대화 요약을 요청합니다",
+    "ctaFullGuide": "전체 가이드 읽기"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subheading": "보안과 프라이버시에 관한 자주 묻는 질문",
+    "safeQ": "Telegram을 연결해도 안전한가요?",
+    "safeA": "예. 계정은 QR 코드로 연결됩니다 — Telegram Web과 데스크톱이 사용하는 것과 동일한 흐름이므로 제어는 사용자에게 남습니다. 읽기 전용 도구는 별도 설정 없이 바로 작동합니다. 쓰기 도구(답장 보내기, 반응하기, 임시 보관함 저장)는 사용자가 요청할 때 AI가 사용자를 대신해 동작할 수 있도록 제공됩니다. 되돌릴 수 없는 작업(삭제, 편집, 추방)은 기본적으로 꺼져 있으며, 설정에서 명시적인 옵트인이 필요하고 일일 할당량과 감사 로그가 적용됩니다. Telegram → 설정 → 기기에서 언제든지 연결을 해제하거나 세션을 회수할 수 있습니다.",
+    "readQ": "서버에서 제 메시지를 읽을 수 있나요?",
+    "readAStart": "사용자의 메시지를 저장하지 않습니다. 각 도구 호출은 Telegram API에서 직접 데이터를 가져와 AI 어시스턴트에 반환합니다. Telegram 세션 키는 요청 간에 커넥터가 계속 작동할 수 있도록 서버에 저장되며, 세션이 종료될 때 삭제됩니다(정확한 시점은 다음 답변을 참조하세요). 저장에 관한 세부 사항과 하드닝 가이드는",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": "에 있습니다.",
+    "protocolQ": "Bot API 없이 어떻게 연결되나요?",
+    "protocolA": "MTProto를 사용합니다 — Telegram의 공식 앱이 사용하는 것과 동일한 프로토콜입니다. 새 기기를 연결할 때처럼 QR 코드로 인증합니다. Telegram의 관점에서는 또 하나의 로그인된 클라이언트일 뿐입니다.",
+    "disconnectQ": "연결을 해제하면 어떻게 되나요?",
+    "disconnectA": "Claude.ai나 ChatGPT에서 커넥터를 명시적으로 제거하면, 서버는 Telegram 세션을 로그아웃하고 세션 키를 즉시 삭제합니다. 권한 회수 없이 AI 앱을 그냥 닫으면, 메모리상의 클라이언트는 즉시 폐기되고 저장된 세션 키는 매끄러운 재개를 위해 잠시 보관됩니다. 짧은 유휴 시간(몇 분) 안에 다시 연결하지 않으면, 서버는 자동으로 로그아웃하고 키를 삭제합니다. Telegram → 설정 → 기기에서 언제든지 강제로 권한을 회수할 수도 있습니다.",
+    "chatgptQ": "ChatGPT에서도 작동하나요?",
+    "chatgptAStart": "예. ChatGPT 설정 → Apps(Developer Mode)에서 앱으로 추가하세요. URL은 다음을 사용합니다:",
+    "chatgptAEnd": "OAuth 인증을 사용합니다. Plus, Pro, Team, Enterprise 요금제에서 작동합니다.",
+    "openSourceQ": "소스 코드가 공개되어 있나요?",
+    "openSourceAStart": "예. 서버는 MIT 라이선스로 완전히 오픈 소스입니다:",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "Telegram 계정을 두 개 이상 연결할 수 있나요?",
+    "multiAccountA": "예. 첫 번째 계정을 연결한 뒤, 어시스턴트에게 `telegram-accounts-add` 도구로 또 다른 계정을 추가해 달라고 요청하세요 — 두 번째 계정용 QR 코드가 포함된 일회용 URL을 받게 됩니다. 다음 도구 호출에 사용할 계정을 바꾸려면 `telegram-accounts-switch`를 사용하세요. 연결을 해제하거나 다시 연결할 필요는 없습니다."
+  },
+  "footer": {
+    "mit": "MIT 라이선스",
+    "privacy": "개인정보",
+    "terms": "이용약관",
+    "tagline": "Claude AI 및 ChatGPT를 위한 Telegram."
+  },
+  "language": {
+    "switcherLabel": "언어"
+  },
+  "terms": {
+    "title": "이용약관",
+    "lastUpdated": "최종 업데이트"
+  },
+  "examplesPage": {
+    "metaTitle": "예시 — 사람들이 Telegram에 관해 Claude AI와 ChatGPT에 묻는 것",
+    "metaDescription": "Claude AI와 ChatGPT로 Telegram 대화방을 읽기 위한 즉시 사용 가능한 12개 프롬프트: 아침 브리핑, 메시지 찾기, 데이터 추출, 사람 찾기 등.",
+    "heading": "실전 예시",
+    "subheading": "그대로 붙여 쓸 수 있는 12개의 프롬프트입니다. 각 프롬프트는 빠른 시작으로 Telegram을 연결한 후 바로 작동합니다.",
+    "categoryLabel": "카테고리",
+    "cat_briefing": "브리핑",
+    "cat_search": "검색",
+    "cat_analytics": "분석",
+    "cat_extract": "추출",
+    "cat_people": "사람",
+    "cat_media": "미디어",
+    "tryThis": "이 프롬프트 시도하기",
+    "items": {
+      "morning": {
+        "title": "아침 브리핑",
+        "description": "안 읽은 대화의 일일 요약. 긴급 항목을 맨 위로 가져옵니다.",
+        "prompt": "지난 12시간 동안의 안 읽은 Telegram 메시지를 요약해 주세요. 대화방별로 묶고, \"긴급\", \"마감\", 또는 향후 48시간 내의 날짜를 언급한 내용을 강조하며, 저에게 직접 향한 모든 질문을 나열해 주세요.",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "분주한 채널의 주간 다이제스트",
+        "description": "수백 개의 게시물을 스크롤하지 않고도 소란스러운 채널의 흐름을 따라잡습니다.",
+        "prompt": "제 \"AI News\" Telegram 채널의 지난 7일간의 메시지를 살펴봐 주세요. 가장 많이 논의된 주제 5가지를 글머리표로 정리하고, 각 주제마다 대표 링크 한 개를 함께 제시해 주세요.",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "그 마감일 메시지 찾기",
+        "description": "정확한 단어를 기억하지 못해도 특정 과거 메시지를 찾아냅니다.",
+        "prompt": "우리 업무 대화방에서 누군가가 프로젝트 마감일을 언급한 메시지를 찾아 주세요. 날짜, 보낸 사람, 그리고 앞뒤 2개의 컨텍스트 메시지를 보여 주세요.",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "공유된 문서 찾기",
+        "description": "특정 기간 동안 대화방에서 공유된 모든 파일을 나열합니다.",
+        "prompt": "지난 30일 동안 \"Design Team\" Telegram 대화방에서 공유된 모든 PDF 및 DOCX 첨부 파일을 최신순으로, 파일명과 보낸 사람과 함께 보여 주세요.",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "이번 주 공유된 모든 링크",
+        "description": "커뮤니티에서 공유한 링크로 독서 목록을 만듭니다.",
+        "prompt": "\"Reading Group\" Telegram 채널에서 이번 주에 공유된 모든 URL을 나열해 주세요. 중복을 제거하고 도메인별로 묶으며, 각 메시지의 타임스탬프를 추가해 주세요.",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "액션 아이템 추출",
+        "description": "비공식적인 대화 스레드를 TODO 목록으로 변환합니다.",
+        "prompt": "제 팀 대화방의 마지막 50개 메시지를 읽고 모든 액션 아이템을 추출해 주세요. 각 액션마다 담당자, 언급된 경우 마감일, 그리고 한 줄 설명을 포함해 주세요.",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "가장 활발한 커뮤니티 멤버",
+        "description": "커뮤니티 그룹에서 도움을 주는 사람과 리더 격 멤버를 찾아냅니다.",
+        "prompt": "우리 커뮤니티 Telegram 그룹에서 지난 30일간 가장 활발한 상위 10명의 멤버를 나열해 주세요. 각 멤버에 대해 보낸 메시지 수와 대표적인 최근 메시지 하나를 보여 주세요.",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "누가 나를 언급했는가",
+        "description": "당신에게 직접 향한 메시지를 찾습니다.",
+        "prompt": "지난 7일 동안 누군가가 @username으로 저를 언급했거나 제 메시지 중 하나에 직접 답장한 모든 메시지를 보여 주세요. 대화방별로 묶어 주세요.",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "시간에 따른 대화방 활동",
+        "description": "대화방이 분주할 때와 조용할 때를 한눈에 확인합니다.",
+        "prompt": "제 \"Engineering Team\" 대화방의 지난 14일 동안 일자별 메시지 수를 보여 주세요. 비정상적으로 급증하거나 조용했던 날을 알려 주세요.",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "대화방별 안 읽은 메시지",
+        "description": "프롬프트 하나로 받은편지함을 분류합니다.",
+        "prompt": "현재 안 읽은 메시지가 있는 모든 Telegram 대화방을 안 읽은 수 내림차순으로 나열해 주세요. 각 대화방마다 이름과 처음 3개의 안 읽은 메시지를 보여 주세요.",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "최근 가족 사진",
+        "description": "최근에 공유된 사진을 가져와 인라인으로 봅니다.",
+        "prompt": "지난 3일 동안 \"Family\" Telegram 대화방에서 보낸 사진을 보여 주세요. 각 사진의 날짜와 보낸 사람과 함께 인라인으로 표시해 주세요.",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "음성 메시지 텍스트 변환",
+        "description": "긴 음성 메모를 텍스트로 읽어 빠르게 훑어봅니다.",
+        "prompt": "이번 주 제 \"Coworking\" 그룹 대화방에 전송된 모든 음성 메시지를 찾아 주세요. 각각을 받아쓰고, 보낸 사람과 타임스탬프를 포함한 시간순 목록으로 제시해 주세요.",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "빠른 시작 — Telegram을 Claude AI 또는 ChatGPT에 연결",
+    "metaDescription": "Telegram 계정을 Claude AI 또는 ChatGPT에 30초 만에 연결하는 단계별 가이드. QR 코드 로그인, API 키 불필요.",
+    "heading": "빠른 시작",
+    "subheading": "Telegram 연결은 1분 이내에 끝납니다. 아래에서 AI 어시스턴트를 선택하세요.",
+    "tabClaudeTitle": "Claude AI용",
+    "tabClaudeDesc": "claude.ai에 커넥터 추가 · 5단계 · 약 30초",
+    "tabClaudeCta": "Claude 가이드 열기",
+    "tabChatGPTTitle": "ChatGPT용",
+    "tabChatGPTDesc": "ChatGPT에 앱으로 추가 · 3단계 · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "ChatGPT 가이드 열기",
+    "needAccount": "휴대폰에 Telegram 계정이 있고, QR 로그인 옵션을 사용할 수 있는 비교적 최신 Telegram 클라이언트가 필요합니다.",
+    "claudeMetaTitle": "Claude AI 빠른 시작 — Telegram 연결",
+    "claudeMetaDescription": "Connectors 메뉴를 통해 5단계로 Telegram을 Claude.ai에 연결합니다. 메시지 읽기, 대화방 검색, 연락처 가져오기.",
+    "claudeHeading": "Telegram을 Claude AI에 연결",
+    "claudeIntro": "다섯 단계. 약 30초. API 키 불필요.",
+    "claudeStep1Title": "Claude.ai 설정 열기",
+    "claudeStep1Desc": "claude.ai에 로그인하고 Settings을 엽니다. Free, Pro, Max, Team 요금제 모두 커넥터를 지원합니다.",
+    "claudeStep2Title": "Connectors로 이동",
+    "claudeStep2Desc": "Settings에서 Connectors 섹션을 찾아 \"Add custom connector\"를 클릭합니다.",
+    "claudeStep3Title": "MCP URL 붙여넣기",
+    "claudeStep3Desc": "커넥터 대화창에 아래 URL을 입력하고 Connect를 클릭합니다.",
+    "claudeStep4Title": "OAuth 승인 + QR 스캔",
+    "claudeStep4Desc": "Claude.ai가 OAuth 동의 화면으로 리디렉션합니다. Approve를 클릭하면 QR 코드가 나타납니다. Telegram → 설정 → 기기 → 데스크톱 기기 연결 → QR을 스캔하세요.",
+    "claudeStep5Title": "질문 시작",
+    "claudeStep5Desc": "Claude.ai가 다시 돌아오고, 녹색 \"Connected\" 상태가 표시됩니다. 대화방을 읽어 보라고 요청해 보세요: \"안 읽은 메시지를 요약해 줘\"가 첫 프롬프트로 좋습니다.",
+    "claudeTroubleshootHeading": "문제 해결",
+    "claudeTroubleshootQRTitle": "QR 코드가 만료됐거나 스캔되지 않음",
+    "claudeTroubleshootQRDesc": "QR 코드는 약 30초 동안 유효합니다. 커넥터 대화창을 새로 고치고 다시 시도하세요. 스캔하는 동안 휴대폰이 인터넷에 연결되어 있는지 확인하세요.",
+    "claudeTroubleshootDisconnectedTitle": "커넥터에 \"disconnected\"라고 표시됨",
+    "claudeTroubleshootDisconnectedDesc": "Claude.ai에서 커넥터를 열고 Reconnect를 클릭하면 새 QR을 받게 됩니다. 세션은 Telegram → 설정 → 기기에서도 해지할 수 있습니다.",
+    "claudeTroubleshootChatsTitle": "빈 대화방 목록",
+    "claudeTroubleshootChatsDesc": "Claude가 대화방이 없다고 한다면, Telegram 세션의 재활성화가 필요할 수 있습니다. claude.ai → Settings → Connectors에서 연결을 해제했다가 다시 연결하세요.",
+    "chatgptMetaTitle": "ChatGPT 빠른 시작 — Telegram 연결",
+    "chatgptMetaDescription": "Apps Directory를 통해 3단계로 Telegram을 ChatGPT에 연결합니다. Plus, Pro, Team, Enterprise 요금제를 지원합니다.",
+    "chatgptHeading": "Telegram을 ChatGPT에 연결",
+    "chatgptIntro": "세 단계. ChatGPT Plus, Pro, Team 또는 Enterprise가 필요합니다(Apps 기능).",
+    "chatgptStep1Title": "Developer Mode 활성화",
+    "chatgptStep1Desc": "ChatGPT Settings → Connectors → Advanced에서 Developer Mode를 켭니다. 이렇게 하면 커스텀 MCP 앱을 추가할 수 있습니다.",
+    "chatgptStep2Title": "앱 URL 추가",
+    "chatgptStep2Desc": "Settings → Connectors → Create에서 I trust this application을 선택하고 아래 URL을 붙여 넣은 다음 Create를 클릭합니다.",
+    "chatgptStep3Title": "OAuth + QR 스캔",
+    "chatgptStep3Desc": "ChatGPT가 OAuth 화면으로 리디렉션합니다. 승인한 다음 Telegram → 설정 → 기기 → 데스크톱 기기 연결로 QR을 스캔합니다. ChatGPT가 다시 돌아오면 앱 사용 준비가 끝납니다.",
+    "chatgptTroubleshootHeading": "문제 해결",
+    "chatgptTroubleshootDoubleQRTitle": "QR 코드가 두 개 나타남",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT는 첫 연결 시 두 개의 OAuth 플로우를 동시에 여는 경우가 있습니다. 둘 중 어느 QR이든 스캔하세요 — 두 번째 플로우는 자동으로 첫 번째 세션으로 리디렉션됩니다. 중복된 탭은 닫아도 됩니다.",
+    "chatgptTroubleshootLinkNotFoundTitle": "재시작 후 \"Link not found\"",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT는 서버 재시작 후 자동으로 다시 연결하지 않습니다. SSE 스트림을 다시 설정하려면 ChatGPT Settings → Apps에서 앱의 연결을 해제했다가 다시 연결하세요.",
+    "urlLabel": "커넥터 URL",
+    "copyLabel": "복사",
+    "copiedLabel": "복사됨!",
+    "backToOverview": "빠른 시작으로 돌아가기",
+    "oauthDocsHint": "자체 MCP 클라이언트를 만들고 계신가요?",
+    "oauthDocsLink": "개발자용 OAuth 참조 문서 보기 →"
+  },
+  "oauthDocs": {
+    "metaTitle": "OAuth 개발자 레퍼런스 — MCP Telegram",
+    "metaDescription": "mcp-telegram.com용 커스텀 MCP 클라이언트 만들기 — PKCE 및 loopback 리다이렉트를 지원하는 RFC 6749/7591/7636/8252 OAuth.",
+    "backToQuickstart": "Quickstart로 돌아가기",
+    "heading": "커스텀 MCP 클라이언트를 위한 OAuth",
+    "lead": "자체 MCP 클라이언트(CLI, SDK, IDE 플러그인)를 만들고 있다면, 이 페이지는 우리의 OAuth 구현을 설명합니다: 지원하는 표준, 엔드포인트, redirect_uri 규칙, 그리고 일반적인 오류 디버깅 방법입니다. Claude.ai와 ChatGPT 사용자에게는 이 페이지가 필요하지 않습니다 — 대신 Quickstart를 사용하세요.",
+    "rfcHeading": "우리가 구현하는 표준",
+    "rfcLead": "mcp-telegram.com은 MCP 생태계가 의존하는 OAuth 사양을 완벽히 준수합니다 — 독점 확장도 없고, 클라이언트에 박혀 있는 공유 시크릿도 없습니다.",
+    "rfc6749": "OAuth 2.0 Authorization Framework — refresh 토큰을 갖춘 기본 authorization code grant",
+    "rfc7591": "Dynamic Client Registration — 사전 조정 없이 어떤 클라이언트든 /oauth/register에서 스스로 등록 가능",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — 퍼블릭 클라이언트에는 S256 challenge가 필수",
+    "rfc8252": "OAuth 2.0 for Native Apps — 임시 포트 유연성을 갖춘 loopback IP redirect URI",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — /.well-known/oauth-authorization-server의 discovery 문서",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — MCP 리소스 경계의 discovery",
+    "endpointsHeading": "엔드포인트",
+    "endpointMetadata": "Authorization 서버 메타데이터 (RFC 8414)",
+    "endpointRegister": "동적 클라이언트 등록 (RFC 7591)",
+    "endpointAuthorize": "Authorization 엔드포인트",
+    "endpointToken": "Token 엔드포인트",
+    "endpointMcp": "MCP 리소스 (Streamable HTTP)",
+    "copyLabel": "복사",
+    "copiedLabel": "복사됨",
+    "flowHeading": "PKCE를 사용한 authorization code 플로우",
+    "flowLead": "표준 RFC 6749 §4.1 + RFC 7636 플로우입니다. 깜짝 놀랄 일은 없습니다 — 여러분의 OAuth 라이브러리가 \"authorization code + PKCE\"를 처리할 수 있다면 그대로 작동합니다.",
+    "flowStep1Title": "클라이언트 등록하기",
+    "flowStep1Desc": "POST /oauth/register에 { redirect_uris: [\"http://127.0.0.1:<port>/callback\"], client_name: \"your-client-name\" }을 전송합니다. 서버는 client_id와 client_secret을 반환합니다 (시크릿은 퍼블릭 PKCE 클라이언트에는 선택 사항이지만 받아도 무방합니다).",
+    "flowStep2Title": "PKCE 쌍 생성하기",
+    "flowStep2Desc": "43–128자의 랜덤한 code_verifier를 생성한 다음, code_challenge = BASE64URL(SHA256(code_verifier))를 계산합니다. verifier는 4단계를 위해 로컬에 저장하세요.",
+    "flowStep3Title": "브라우저에서 /oauth/authorize 열기",
+    "flowStep3Desc": "사용자를 /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256로 리다이렉트합니다. 서버는 QR 코드를 표시하며, 사용자가 Telegram 앱에서 스캔하여 인증합니다.",
+    "flowStep4Title": "authorization code 받기",
+    "flowStep4Desc": "QR 스캔 후 서버는 ?code=...&state=...과 함께 여러분의 redirect_uri로 리다이렉트합니다. state 파라미터가 보낸 값과 일치하는지 확인하세요.",
+    "flowStep5Title": "code를 토큰으로 교환하기",
+    "flowStep5Desc": "POST /oauth/token에 grant_type=authorization_code, code, redirect_uri, code_verifier, client_id를 전송합니다. access_token(TTL 10년 — 아래 Token Lifetime 참조)과 refresh_token을 받게 됩니다. /mcp 요청에서는 access_token을 Authorization: Bearer ...로 사용합니다.",
+    "redirectUriHeading": "redirect_uri 매칭 규칙",
+    "redirectUriLead": "우리는 RFC 8252 §7.3과 §8.4를 엄격히 따릅니다. 매칭 알고리즘은 등록된 URI가 loopback IP 리터럴인지 여부에 따라 달라집니다.",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 또는 http://[::1])",
+    "redirectUriLoopbackDesc": "loopback URI를 등록했다면, authorize 시점의 redirect_uri는 scheme, host, path, query가 정확히 일치해야 합니다 — 단 포트는 달라도 됩니다. 네이티브 클라이언트는 실행마다 바뀔 수 있는 OS 할당 임시 포트에 바인드하기 때문에, 이는 RFC 8252 §7.3에서 요구하는 사항입니다.",
+    "redirectUriLoopbackRule1": "등록된 http://127.0.0.1:36201/callback은 authorize 시점의 http://127.0.0.1:50000/callback과 일치합니다 ✅",
+    "redirectUriLoopbackRule2": "등록된 http://127.0.0.1:36201/callback은 http://127.0.0.1:50000/different-path와는 일치하지 않습니다 — path는 정확히 일치해야 합니다",
+    "redirectUriLoopbackRule3": "등록된 http://[::1]:36201/cb는 http://127.0.0.1:36201/cb와는 일치하지 않습니다 — IPv4와 IPv6 loopback은 별개의 식별자입니다",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "path, query, 포트를 포함해 바이트 단위로 정확한 일치가 필요합니다 (RFC 6749 §3.1.2). 유연성은 없습니다.",
+    "redirectUriLocalhostTitle": "localhost (권장하지 않음)",
+    "redirectUriLocalhostDesc": "우리는 http://localhost를 일반 호스트명으로 취급합니다 — 정확한 일치가 필요하며, 포트 유연성은 없습니다. RFC 8252 §8.3에서는 DNS 해석이 구현에 의존하기 때문에 localhost 대신 IP 리터럴 (127.0.0.1 / [::1])을 사용할 것을 권장합니다.",
+    "pkceHeading": "PKCE는 필수입니다",
+    "pkceDesc": "모든 authorize 요청에 code_challenge_method=S256이 필요합니다. Plain method는 거부됩니다. code_challenge를 완전히 건너뛰면 /token 교환이 code_verifier 검증에서 실패합니다.",
+    "tokenLifetimeHeading": "토큰 수명",
+    "tokenLifetimeDesc": "access_token TTL은 의도적으로 길게 설정되어 있습니다 (10년). 일부 MCP 클라이언트가 refresh_token을 안정적으로 유지하지 못하기 때문입니다. refresh_token도 함께 발급되며 refresh마다 로테이션됩니다 (RFC 6819 §5.2.2.3). 사용자는 언제든지 /my/sessions에서 모든 토큰을 취소하거나 Telegram에서 로그아웃할 수 있습니다. 또한 명시적으로 POST /oauth/revoke (RFC 7009)를 호출하여 세션을 종료할 수도 있습니다.",
+    "troubleshootHeading": "일반적인 오류",
+    "troubleshootInvalidRedirectTitle": "/oauth/authorize에서 HTTP 400 \"Invalid redirect_uri\"",
+    "troubleshootInvalidRedirectDesc": "redirect_uri 쿼리 파라미터가 이 client_id에 등록된 어떤 URI와도 일치하지 않습니다. loopback 클라이언트의 경우: scheme + host + path + query가 정확히 일치하는지 확인하세요 (포트만 유연합니다). HTTPS 클라이언트의 경우: 바이트 단위의 완전한 일치가 필요합니다 — 끝의 슬래시와 URL 인코딩 차이를 주의하세요.",
+    "troubleshootUnknownClientTitle": "HTTP 400 \"Unknown client\"",
+    "troubleshootUnknownClientDesc": "client_id가 우리 데이터베이스에 존재하지 않습니다. /oauth/register 단계를 건너뛰었거나, client_id를 저장하기 전에 등록 응답이 손실되었거나, 사용자가 /my/clients를 통해 클라이언트를 취소한 경우입니다.",
+    "troubleshootNeedsAuthTitle": "클라이언트가 \"Needs Auth\"를 반복적으로 표시함",
+    "troubleshootNeedsAuthDesc": "클라이언트가 access_token은 유지하지만 refresh_token은 유지하지 않는다면, access_token이 만료될 때 이런 현상을 보게 됩니다. 우리의 access 토큰은 이를 완화하기 위해 특별히 10년 TTL을 갖지만, 클라이언트가 더 짧은 기간에 토큰을 만료시킨다면 refresh_token을 유지하거나 필요할 때 /oauth/revoke + 재인증을 호출해야 합니다.",
+    "testedClientsHeading": "테스트된 클라이언트",
+    "testedClientsLead": "우리 서버와의 상호 운용성이 확인되었습니다. 새로운 것을 만들어서 작동한다면, PR을 보내서 여기에 추가해 주세요.",
+    "testedClientClaude": "Claude.ai web — 내장 MCP connector 사용",
+    "testedClientChatGPT": "ChatGPT Apps — 내장 MCP connector 사용",
+    "testedClientHermes": "Hermes Agent — 오픈소스 CLI MCP 클라이언트 (RFC 8252 loopback flow)",
+    "testedClientCursor": "Cursor MCP — IDE 플러그인 (RFC 8252 loopback flow)",
+    "testedClientGeneric": "RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252를 준수하는 모든 클라이언트는 우리 쪽에서 코드 변경 없이 작동해야 합니다.",
+    "multiAccountHeading": "하나의 OAuth 연결로 여러 Telegram 계정 관리",
+    "multiAccountLead": "v2.32.0부터 하나의 OAuth 연결로 여러 Telegram 아이덴티티를 보유하고 단일 도구 호출로 전환할 수 있습니다. Disconnect/Connect 사이클이나 새로운 클라이언트 등록이 필요하지 않습니다.",
+    "multiAccountStep1Title": "연결된 계정 확인하기",
+    "multiAccountStep1Desc": "telegram-accounts-list를 호출합니다. 프라이머리(OAuth에 바인딩된) 계정이 활성 상태인 경우 ⭐ 표시와 함께 표시되며, 추가한 세컨더리 계정도 함께 표시됩니다.",
+    "multiAccountStep2Title": "다른 계정 추가하기",
+    "multiAccountStep2Desc": "telegram-accounts-add를 호출하며, 선택적으로 라벨(예: \"testing\")을 지정할 수 있습니다. 도구는 일회용 URL(TTL 10분)을 반환하므로, 원하는 디바이스에서 열어 추가하려는 Telegram 계정으로 QR을 스캔하십시오.",
+    "multiAccountStep3Title": "활성 계정 전환하기",
+    "multiAccountStep3Desc": "telegram-accounts-switch를 identifier=label, @username, account_id 또는 'primary'와 함께 호출합니다. 다음 telegram-* 도구 호출부터 해당 계정이 즉시 사용됩니다. 재연결은 필요하지 않습니다.",
+    "multiAccountStep4Title": "세컨더리 계정 분리하기",
+    "multiAccountStep4Desc": "세컨더리 계정에 대해 telegram-accounts-remove identifier=…를 호출합니다. Telegram 계정 자체는 로그아웃되지 않으며, 여기서의 바인딩만 해제됩니다. 프라이머리는 이 방법으로 제거할 수 없습니다. 완전히 로그아웃하려면 클라이언트의 Disconnect 흐름을 사용하십시오.",
+    "multiAccountSecurityNote": "각 OAuth 연결은 격리되어 있습니다. Hermes를 통해 추가한 계정은 동일한 Telegram 아이덴티티라도 Claude.ai나 ChatGPT에서는 보이지 않습니다. 서로 다른 MCP 클라이언트에 서로 다른 계정을 연결하려면 각 클라이언트를 개별적으로 등록하고 해당 세션 내에서 telegram-accounts-add를 사용하십시오."
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "기능 살펴보기",
+      "lead": "연결 후, 이 가이드에서 가장 인기 있는 도구를 AI에 어떻게 요청하는지 확인하세요.",
+      "cta": "가이드 열기 →",
+      "multiAccountTitle": "다중 계정",
+      "multiAccountDesc": "여러 Telegram 계정을 하나의 커넥터에 추가하고 명령 한 번으로 전환하세요.",
+      "storiesTitle": "스토리",
+      "storiesDesc": "피드를 읽고, 본 사람을 확인하고, 스토리를 게시하고 하이라이트를 고정하세요.",
+      "uploadsTitle": "파일과 음성",
+      "uploadsDesc": "문서, 사진, 음성 메모, 앨범을 보내세요 — 컴퓨터나 URL에서."
+    },
+    "multiAccount": {
+      "metaTitle": "여러 Telegram 계정을 Claude AI와 ChatGPT에 연결하기",
+      "metaDescription": "하나의 AI 커넥터에 여러 Telegram 계정을 추가하고 명령 하나로 전환하세요 — Disconnect/Reconnect가 필요 없습니다. 개인 + 업무 + 테스트 계정을 같은 채팅에서 사용할 수 있습니다.",
+      "backToOverview": "빠른 시작으로 돌아가기",
+      "heading": "하나의 AI에서 여러 Telegram 계정 사용하기",
+      "intro": "빠른 시작으로 한 번 연결한 다음, 같은 Claude AI 또는 ChatGPT 커넥터에 추가 Telegram 계정(개인, 업무, 테스트용)을 연결할 수 있습니다. 다음 도구 호출이 사용할 계정을 명령 하나로 전환 가능 — Disconnect/Connect 사이클이 필요하지 않습니다.",
+      "step1Title": "첫 번째 계정 연결하기",
+      "step1Desc": "Claude AI 또는 ChatGPT의 빠른 시작을 완료합니다. QR을 스캔한 계정이 프라이머리 계정이 됩니다 — OAuth가 바인딩된 계정이며, 계정 목록에서 ⭐ 표시로 표시됩니다.",
+      "step2Title": "AI에게 다른 계정을 추가하도록 요청하기",
+      "step2Desc": "이렇게 말하세요: \"두 번째 Telegram 계정을 추가하고 라벨을 'work'로 지정해 줘.\" AI가 telegram-accounts-add를 호출하고 일회용 URL을 반환합니다. 이 URL은 10분 동안 유효하며 어떤 디바이스에서도 작동합니다 — 브라우저에서 열면 QR 코드를 볼 수 있습니다.",
+      "step3Title": "새 계정으로 QR 스캔하기",
+      "step3Desc": "추가하려는 계정이 있는 전화기에서 Telegram을 엽니다. 설정 → 디바이스 → 데스크톱 디바이스 연결 → QR 스캔. 계정이 연결되고 선택한 라벨이 부여되며 즉시 활성화됩니다.",
+      "step4Title": "계정 간 전환하기",
+      "step4Desc": "이렇게 말하세요: \"프라이머리 계정으로 전환해 줘\" 또는 \"'work' 계정으로 전환해 줘.\" AI가 telegram-accounts-switch를 호출하고 다음 도구 호출은 해당 계정을 사용합니다. \"내 Telegram 계정 목록을 보여 줘\"라고 말해서 연결된 계정을 확인할 수 있습니다.",
+      "step5Title": "다 사용한 계정 분리하기",
+      "step5Desc": "이렇게 말하세요: \"'work' Telegram 계정을 제거해 줘.\" AI가 telegram-accounts-remove를 호출합니다. 여기서의 바인딩만 제거되고 — Telegram 계정 자체는 로그아웃되지 않습니다. 프라이머리 계정은 이 방법으로 제거할 수 없습니다. AI 클라이언트의 Disconnect 흐름을 사용하십시오.",
+      "promptsHeading": "다음 프롬프트를 시도해 보세요",
+      "prompt1": "내 Telegram 계정 목록을 보여 주고 어떤 것이 활성 상태인지 알려 줘",
+      "prompt2": "새 Telegram 계정을 추가하고 라벨을 'testing'으로 지정해 줘",
+      "prompt3": "@my_work_username으로 전환하고 읽지 않은 메시지를 요약해 줘",
+      "troubleshootHeading": "문제 해결",
+      "troubleshoot1Title": "\"이 URL이 만료되었습니다\"",
+      "troubleshoot1Desc": "계정 추가 URL은 일회용이며 10분 후 만료됩니다. AI에게 telegram-accounts-add로 새 URL을 생성해 달라고 요청하십시오.",
+      "troubleshoot2Title": "프라이머리 계정을 세컨더리로 추가하려 했음",
+      "troubleshoot2Desc": "계정 추가 흐름은 동일한 Telegram 아이덴티티를 프라이머리와 세컨더리 모두에 바인딩하는 것을 거부합니다 — 중복이 생기기 때문입니다. 다른 Telegram 계정으로 스캔하거나, 기존 프라이머리를 직접 사용하십시오(항상 사용 가능합니다).",
+      "troubleshoot3Title": "전환했지만 다음 응답이 여전히 잘못된 계정을 사용함",
+      "troubleshoot3Desc": "\"지금 활성 상태인 Telegram 계정은 어느 것이야?\"라고 확인하십시오 — AI가 telegram-accounts-current를 호출하여 현재 상태를 표시합니다. 전환이 적용되지 않았다면 identifier가 잘못된 계정에 매칭되었을 수 있습니다. 계정 목록의 숫자 account_id를 시도해 보십시오."
+    },
+    "stories": {
+      "metaTitle": "Claude AI와 ChatGPT로 Telegram 스토리 읽고 게시하기",
+      "metaDescription": "연락처와 채널의 스토리를 읽고, 내 스토리를 본 사람을 확인하고, 새 스토리를 게시하고, 하이라이트를 고정 — 모두 Claude AI 또는 ChatGPT를 통해 가능합니다.",
+      "backToOverview": "빠른 시작으로 돌아가기",
+      "heading": "AI에서 Telegram 스토리 사용하기",
+      "intro": "팔로우 중인 연락처와 채널이 게시한 스토리, 내가 게시한 스토리의 시청자 목록, 그리고 내 스토리를 게시·고정·편집·삭제하는 도구 — 모두 AI 도구로 사용할 수 있습니다.",
+      "step1Title": "피드에서 스토리 읽기",
+      "step1Desc": "이렇게 말하세요: \"내가 팔로우하는 사람들의 활성 스토리를 보여 줘.\" AI가 telegram-get-all-stories를 호출하고 현재 피드에 있는 각 스토리의 간결한 메타데이터(id, 날짜, 만료일, 캡션, 미디어 유형, 카운터)를 반환합니다. 페이지네이션 지원 — 더 많이 요청하면 오래된 항목을 불러올 수 있습니다.",
+      "step2Title": "내 스토리를 본 사람 확인하기",
+      "step2Desc": "이렇게 말하세요: \"최근 스토리의 시청자 목록을 보여 줘.\" AI가 telegram-get-story-views를 호출하고 시청자의 리액션 이모지(있는 경우)와 시청 날짜, 그리고 조회 수·전달 수·리액션 수의 합계를 반환합니다. 참고: Premium이 아닌 계정에서는 전체 시청자 목록을 받지 못할 수 있으며, 매우 오래된 스토리는 시청자 데이터를 잃었을 수 있습니다.",
+      "step3Title": "새 스토리 게시하기",
+      "step3Desc": "먼저 이미지나 짧은 비디오를 업로드합니다(mcp-telegram.com/my/upload를 열고 파일을 드롭한 후 uploadId를 복사). 또는 클라우드가 가져올 수 있는 https:// URL을 전달합니다. 그런 다음 이렇게 말하세요: \"이 uploadId에서 내 프로필에 새 스토리를 게시해 줘.\" AI가 telegram-send-story를 호출합니다. 개인정보 설정(모두 / 연락처 / 친한 친구)은 명시적으로 전달됩니다.",
+      "step4Title": "하이라이트 고정하기 또는 캡션 편집하기",
+      "step4Desc": "이렇게 말하세요: \"스토리 12345를 내 프로필에 고정해 줘.\" AI가 telegram-toggle-story-pinned를 호출합니다(최대 3개까지 고정 가능). 캡션을 편집하려면: \"스토리 12345의 캡션을 'New caption'으로 변경해 줘\" — AI가 telegram-edit-story를 호출합니다. 클라우드에서는 미디어 파일 교체가 지원되지 않습니다. 대신 새 스토리를 게시하십시오.",
+      "promptsHeading": "다음 프롬프트를 시도해 보세요",
+      "prompt1": "연락처의 활성 스토리를 보여 주고 소리 내어 읽어 줘",
+      "prompt2": "내 마지막 스토리를 누가 봤어? 리액션 이모지로 시청자를 그룹화해 줘.",
+      "prompt3": "고정된 스토리 목록을 보여 주고 고정 해제하고 싶은 게 있는지 물어봐 줘",
+      "troubleshootHeading": "문제 해결",
+      "troubleshoot1Title": "내 스토리의 시청자 목록이 비어 있음",
+      "troubleshoot1Desc": "흔한 원인 두 가지: (1) Telegram은 전체 시청자 목록을 제한된 시간 동안만 유지하므로 매우 오래된 스토리는 이를 잃었을 수 있습니다. (2) 일부 계정(Premium이 아닌 경우)에서는 전체 목록을 전혀 받지 못합니다. 합계(viewsCount, reactionsCount)는 여전히 반환됩니다.",
+      "troubleshoot2Title": "기존 스토리의 미디어 파일을 변경할 수 없음",
+      "troubleshoot2Desc": "telegram-edit-story는 캡션과 개인정보 설정을 업데이트할 수 있지만, 클라우드는 미디어 파일 교체를 명시적으로 거부합니다(파일 시스템을 통해 바이트를 재업로드해야 하기 때문입니다). 오래된 스토리를 삭제하고 새 스토리를 게시하십시오."
+    },
+    "uploads": {
+      "metaTitle": "Claude AI와 ChatGPT에서 Telegram으로 파일, 음성 메모, 앨범 보내기",
+      "metaDescription": "Claude AI 또는 ChatGPT를 통해 문서, 사진, 음성 메모, 앨범을 모든 Telegram 채팅에 보낼 수 있습니다 — 컴퓨터에서 또는 URL에서 직접.",
+      "backToOverview": "빠른 시작으로 돌아가기",
+      "heading": "Telegram에 파일과 음성 보내기",
+      "intro": "문서, 사진, 음성 메모, 영상 메모, 앨범, 심지어 스토리와 새 프로필 사진까지 — 바이트가 첨부된 모든 것. AI가 여러분을 대신해 보냅니다. 한 번 업로드한 파일에서, 또는 공개 https:// URL에서 직접 보낼 수 있습니다.",
+      "step1Title": "바이트를 가져올 방법 선택하기",
+      "step1Desc": "두 가지 방법: (1) mcp-telegram.com/my/upload에서 파일을 한 번 업로드하고 반환된 uploadId를 복사하여 프롬프트에서 참조; 또는 (2) AI에게 파일을 가리키는 https:// URL을 제공 — 클라우드가 가져옵니다(SSRF 보호 포함, 로컬/내부 주소는 차단됩니다). 최대 파일 크기는 약 50 MB입니다.",
+      "step2Title": "단일 파일 또는 음성 메모 보내기",
+      "step2Desc": "이렇게 말하세요: \"이 PDF를 @friend에게 보내 줘\"와 함께 uploadId 또는 URL을 첨부합니다. AI가 telegram-send-file을 호출합니다. 음성 메시지(OGG/Opus 권장, M4A/MP3도 작동)에는 telegram-send-voice를, 둥근 영상 메시지에는 telegram-send-video-note를 사용하십시오.",
+      "step3Title": "사진이나 비디오 1~10개의 앨범 보내기",
+      "step3Desc": "이렇게 말하세요: \"이 5장의 사진을 캡션과 함께 앨범으로 가족 채팅에 보내 줘.\" AI가 telegram-send-album을 호출합니다. 각 항목에는 고유한 uploadId-또는-URL과 선택적 캡션이 있습니다. Telegram에서는 첫 번째 항목의 캡션이 앨범 캡션으로 표시됩니다.",
+      "step4Title": "새 프로필 사진 설정하기",
+      "step4Desc": "이렇게 말하세요: \"이것을 내 Telegram 프로필 사진으로 설정해 줘\"와 함께 uploadId 또는 URL을 첨부합니다. AI가 telegram-set-profile-photo를 호출합니다. 이미지와 짧은 MP4 모두 작동합니다. 계정이 비공개일 때 표시될 사진을 설정하려면 fallback:true를 사용하십시오.",
+      "promptsHeading": "다음 프롬프트를 시도해 보세요",
+      "prompt1": "https://example.com/contract.pdf에 있는 파일을 @lawyer에게 보내 줘",
+      "prompt2": "내가 업로드한 4장의 사진으로 앨범을 만들어서 'Weekend trip' 캡션과 함께 가족 채팅에 게시해 줘",
+      "prompt3": "uploadId abc123에서 새 프로필 사진을 설정해 줘",
+      "troubleshootHeading": "문제 해결",
+      "troubleshoot1Title": "URL 가져오기가 \"address not allowed\"로 실패함",
+      "troubleshoot1Desc": "SSRF 가드가 사설, 링크 로컬, 루프백 또는 메타데이터 IP 주소로 해석되는 URL을 차단합니다. 공개된 https:// URL을 사용하거나, /my/upload를 통해 파일을 먼저 업로드하고 uploadId를 참조하십시오.",
+      "troubleshoot2Title": "파일이 너무 큼",
+      "troubleshoot2Desc": "클라우드 업로드는 약 50 MB로 제한됩니다. 더 큰 파일은 공개 서버에 호스팅하고 https:// URL을 전달하십시오 — Telegram 자체는 최대 2 GB를 지원하며, 클라우드 제한은 업로드 단계에만 적용됩니다.",
+      "troubleshoot3Title": "uploadId가 만료되었거나 찾을 수 없음",
+      "troubleshoot3Desc": "보류 중인 업로드는 /my/upload 이후 짧은 시간 동안만 유지됩니다. 사용하는 데 너무 오래 걸렸다면 다시 업로드하고 새 uploadId를 사용하십시오."
+    }
+  },
+  "consent": {
+    "title": "분석 도구를 사용합니다.",
+    "text": "사이트가 어떻게 사용되는지 파악하기 위해 Yandex.Metrika와 Google Analytics를 사용합니다. 동의하기 전까지는 어떠한 추적도 이루어지지 않습니다.",
+    "accept": "동의",
+    "decline": "거부",
+    "privacyLink": "개인정보 처리방침"
+  },
+  "privacyPage": {
+    "title": "개인정보 처리방침",
+    "metaDescription": "{brand} 호스팅 Telegram MCP 커넥터에 대한 개인정보 처리방침입니다.",
+    "lastUpdated": "마지막 업데이트: {date}",
+    "updatedDate": "2026년 6월 2일",
+    "overview": {
+      "heading": "개요",
+      "body": "{brand}(<host>{hostLabel}</host>)은(는) AI 어시스턴트(Claude, ChatGPT)가 MCP 프로토콜을 통해 사용자의 Telegram 계정에 접근할 수 있도록 하는 호스팅 커넥터입니다. 저희는 사용자의 개인정보를 소중히 여깁니다. 본 방침은 저희가 어떤 데이터를 수집하고, 이를 어떻게 사용하며, 사용자에게 어떤 권리가 있는지 설명합니다."
+    },
+    "collect": {
+      "heading": "수집하는 정보",
+      "items": {
+        "0": {
+          "term": "Telegram 세션 데이터",
+          "desc": "요청 사이에 연결을 유지하기 위해 암호화된 세션 토큰이 저희 서버에 저장됩니다. 연결을 해제하면 삭제됩니다."
+        },
+        "1": {
+          "term": "사용 로그",
+          "desc": "호출된 MCP 도구(예: \"list-chats\", \"read-messages\"), 타임스탬프, 사용자의 Telegram 사용자 ID를 기록합니다. 메시지 내용, 채팅 이름 또는 채팅의 개인 데이터는 <em>기록하지 않습니다</em>."
+        },
+        "2": {
+          "term": "OAuth 토큰",
+          "desc": "사용자의 AI 클라이언트(Claude/ChatGPT)를 저희 서버에 인증하기 위한 임시 토큰입니다. 메모리에 저장되며 영구 보관되지 않습니다."
+        }
+      }
+    },
+    "analytics": {
+      "heading": "웹사이트 분석",
+      "body": "저희 공개 웹사이트(MCP 커넥터 자체가 아님)는 방문자가 사이트를 어떻게 사용하는지 파악하기 위해 <metrikaHref>Yandex.Metrika</metrikaHref>와 <gaHref>Google Analytics</gaHref>를 사용합니다. 이러한 도구는 쿠키를 설정하고 익명화된 사용 정보를 기록할 수 있습니다. <strong>이들은 사용자가 동의 배너를 수락한 후에만 실행됩니다</strong> — 거부하면 분석 스크립트가 로드되지 않으며 쿠키도 설정되지 않습니다.",
+      "items": {
+        "0": {
+          "term": "적용 범위",
+          "desc": "마케팅/문서 웹사이트에만 적용됩니다. 사용자의 Telegram 데이터와 MCP 요청은 어떤 분석 서비스로도 전송되지 않습니다."
+        },
+        "1": {
+          "term": "Yandex.Metrika",
+          "desc": "Webvisor(페이지 상호작용의 익명화된 세션 재생)와 클릭 맵을 포함합니다. 양식 필드는 기본적으로 마스킹되며, 저희 페이지에는 개인 데이터를 입력하는 양식이 없습니다."
+        },
+        "2": {
+          "term": "수신 거부",
+          "desc": "동의 배너를 거부하거나, 다시 묻도록 <strong>mcpt-consent</strong> 쿠키/localStorage를 삭제하거나, 브라우저에서 분석 도메인을 차단하세요."
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "수집하지 않는 정보",
+      "items": {
+        "0": "메시지 내용, 미디어 파일 또는 채팅 기록",
+        "1": "전화번호, 연락처 목록 또는 프로필 데이터",
+        "2": "비밀번호 또는 Telegram 2단계 인증 코드"
+      },
+      "twoFactorNote": "계정에 Telegram 클라우드 비밀번호(2FA)가 설정되어 있다면, 해당 비밀번호는 로그인을 완료하기 위해서<strong>만</strong> 사용됩니다 — 확인하는 동안에만 메모리 상에서 서버를 거치며 <strong>저장되거나 기록되지 않습니다</strong>."
+    },
+    "dataFlow": {
+      "heading": "데이터 흐름 방식",
+      "body": "Claude 또는 ChatGPT에 Telegram 메시지를 읽어 달라고 요청하면 AI 클라이언트가 저희 서버에 요청을 보냅니다. 저희 서버는 사용자의 세션을 사용해 Telegram API에서 데이터를 가져와 AI 클라이언트에 반환하며 이를 보관하지 않습니다. 메시지 내용은 저희 서버를 거치지만 <strong>저장되거나 기록되지 않습니다</strong>."
+    },
+    "retention": {
+      "heading": "데이터 보관",
+      "items": {
+        "0": {
+          "term": "세션 토큰",
+          "desc": "연결을 해제하거나 일정 기간 비활성 상태가 되면 삭제됩니다."
+        },
+        "1": {
+          "term": "사용 로그",
+          "desc": "분석 및 요청 제한을 위해 보관됩니다. 개인적인 내용은 포함되지 않습니다."
+        },
+        "2": {
+          "term": "OAuth 데이터",
+          "desc": "메모리에만 보관되며 서버 재시작 시 삭제됩니다."
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "제3자",
+      "body": "저희는 사용자의 Telegram 데이터를 제3자에게 판매, 공유 또는 양도하지 않습니다. 사용자의 Telegram 데이터는 사용자를 대신하여 공식 Telegram MTProto API를 통해서만 접근됩니다. AI 클라이언트(Anthropic/OpenAI)는 대화의 일부로 사용자의 Telegram 데이터를 수신하며, 해당 처리에는 각 사의 개인정보 처리방침이 적용됩니다. 웹사이트 분석 제공업체(Yandex, Google)는 익명화된 사이트 사용 데이터만 수신하며, 사용자의 Telegram 데이터는 절대 수신하지 않습니다."
+    },
+    "security": {
+      "heading": "보안",
+      "body": "모든 연결은 TLS(HTTPS)를 사용합니다. Telegram 세션은 암호화됩니다. 서버는 운영자에게만 접근이 제한된 전용 인프라에서 실행됩니다. 저희는 세션 관리와 자격 증명 저장에 대한 보안 모범 사례를 따릅니다."
+    },
+    "rights": {
+      "heading": "사용자의 권리",
+      "items": {
+        "0": {
+          "term": "언제든지 연결 해제",
+          "desc": "Claude/ChatGPT 설정에서 커넥터를 제거하세요. 사용자의 세션이 즉시 삭제됩니다."
+        },
+        "1": {
+          "term": "데이터 삭제",
+          "desc": "저장된 모든 데이터의 완전한 삭제를 요청하려면 저희에게 문의하세요."
+        },
+        "2": {
+          "term": "셀프 호스팅 옵션",
+          "desc": "<repo>오픈소스 버전</repo>을 사용하면 모든 것을 사용자 본인의 기기에서 실행할 수 있으며, 데이터가 기기를 벗어나지 않습니다."
+        }
+      }
+    },
+    "openSource": {
+      "heading": "오픈소스",
+      "body": "서버는 MIT 라이선스에 따라 <repo>{repoLabel}</repo>에서 오픈소스로 제공됩니다. 어떤 데이터에 어떻게 접근하는지 정확히 확인할 수 있습니다."
+    },
+    "contact": {
+      "heading": "문의",
+      "body": "본 방침에 관한 질문이 있으신가요? <issues>{issuesLabel}</issues>를 통해 문의해 주세요",
+      "telegram": "또는 Telegram <tg>@{handle}</tg>으로 문의하세요",
+      "email": "또는 이메일 <mail>{address}</mail>로 문의하세요"
+    }
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "sourceSha": "b794801",
+    "sourceFile": "en.json",
+    "translatedAt": "2026-05-10T20:22:30Z",
+    "model": "claude-opus-4-7-inline",
+    "autoTranslated": true,
+    "retranslatedAt": "2026-05-20T18:00:00Z"
+  },
+  "metadata": {
+    "siteTitle": "MCP Telegram — Telegram ของคุณใน Claude AI และ ChatGPT",
+    "siteDescription": "เชื่อมต่อ Telegram ของคุณกับ Claude AI หรือ ChatGPT อ่านข้อความ ค้นหาแชท ส่งคำตอบและแสดงปฏิกิริยา — ทั้งหมดจาก AI ด้วยคลิกเดียว"
+  },
+  "nav": {
+    "features": "คุณสมบัติ",
+    "howItWorks": "วิธีการทำงาน",
+    "faq": "คำถามที่พบบ่อย",
+    "github": "GitHub",
+    "quickstart": "เริ่มต้นใช้งานอย่างรวดเร็ว",
+    "examples": "ตัวอย่าง"
+  },
+  "hero": {
+    "titleStart": "Telegram ของคุณใน",
+    "titleClaude": "Claude AI",
+    "titleAnd": "และ",
+    "titleChatGPT": "ChatGPT",
+    "subtitle": "อ่านข้อความ ค้นหาแชท ส่งคำตอบ แสดงปฏิกิริยาต่อโพสต์ — ทั้งหมดจาก Claude.ai หรือ ChatGPT เชื่อมต่อใน 30 วินาทีด้วยรหัส QR",
+    "ctaQuickstart": "เริ่มใน 30 วินาที"
+  },
+  "features": {
+    "heading": "สิ่งที่คุณสามารถทำได้",
+    "subheading": "อ่านแชทของคุณ ส่งคำตอบ แสดงปฏิกิริยาต่อโพสต์ — บัญชีของคุณ ภายใต้การควบคุมของคุณ",
+    "readMessagesTitle": "อ่านข้อความ",
+    "readMessagesDesc": "เรียกดูข้อความจากแชทใดก็ได้พร้อมตัวกรองวันที่และการแบ่งหน้า",
+    "searchTitle": "ค้นหาทุกอย่าง",
+    "searchDesc": "ค้นหาข้อความเต็มในแชท ข้อความ รายชื่อผู้ติดต่อ และช่อง",
+    "analyticsTitle": "วิเคราะห์แชท",
+    "analyticsDesc": "รับข้อมูลแชท รายชื่อสมาชิก จำนวนข้อความที่ยังไม่ได้อ่าน และเมตาดาทาโดยละเอียด",
+    "mediaTitle": "ดูสื่อ",
+    "mediaDesc": "ดาวน์โหลดและดูรูปภาพแบบอินไลน์โดยตรงในการสนทนากับ AI",
+    "contactsTitle": "รายชื่อผู้ติดต่อและสมาชิก",
+    "contactsDesc": "เข้าถึงรายชื่อผู้ติดต่อและรายชื่อสมาชิกกลุ่ม/ช่องของคุณ",
+    "writeTitle": "ส่งและตอบกลับ",
+    "writeDesc": "ตอบกลับข้อความ ส่งรูปภาพ เพิ่มปฏิกิริยา และอัปเดตฉบับร่าง",
+    "multiAccountTitle": "หลายบัญชี",
+    "multiAccountDesc": "เชื่อมต่อบัญชี Telegram หลายบัญชีกับผู้ช่วย AI ตัวเดียวและสลับระหว่างกันด้วยคำสั่งเดียว",
+    "storiesTitle": "สตอรี่",
+    "storiesDesc": "อ่าน โพสต์ แก้ไข และดูว่าใครชมสตอรี่ของคุณ — สำหรับตัวคุณเองและช่องที่คุณดูแล",
+    "uploadsTitle": "ไฟล์และเสียง",
+    "uploadsDesc": "ส่งเอกสาร รูปภาพ ข้อความเสียง และอัลบั้มจากคอมพิวเตอร์ของคุณหรือจาก URL"
+  },
+  "examples": {
+    "heading": "สิ่งที่ผู้คนถาม",
+    "subheading": "พรอมต์จริงที่คุณสามารถใช้ได้ทันทีหลังการเชื่อมต่อ",
+    "morningTitle": "สรุปข่าวสารตอนเช้า",
+    "morningPrompt": "สรุปข้อความที่ยังไม่ได้อ่านของฉันและเน้นสิ่งที่เร่งด่วน",
+    "findTitle": "ค้นหาทุกอย่าง",
+    "findPrompt": "ค้นหาข้อความเกี่ยวกับเส้นตายของโครงการในแชทงานของเรา",
+    "extractTitle": "สกัดข้อมูล",
+    "extractPrompt": "แสดงรายการลิงก์ทั้งหมดที่แชร์ในช่องการออกแบบสัปดาห์นี้",
+    "peopleTitle": "ค้นหาผู้คน",
+    "peoplePrompt": "ใครเป็นสมาชิกที่กระตือรือร้นที่สุดในกลุ่มชุมชนของเรา",
+    "overviewTitle": "ภาพรวมของแชท",
+    "overviewPrompt": "สรุปสิ่งที่เกิดขึ้นในแชททีมวันนี้ให้ฉันฟัง",
+    "mediaTitle": "ตรวจสอบสื่อ",
+    "mediaPrompt": "แสดงรูปภาพที่ส่งในแชทครอบครัวเมื่อวานนี้",
+    "ctaSeeAll": "ดูตัวอย่างทั้งหมด"
+  },
+  "howItWorks": {
+    "heading": "วิธีการทำงาน",
+    "subheading": "สามขั้นตอน 30 วินาที ไม่ต้องใช้ API key",
+    "step1Title": "เพิ่ม connector",
+    "step1Desc": "คลิก \"Connect\" ใน Claude.ai หรือเพิ่มเป็นแอปใน ChatGPT",
+    "step2Title": "สแกนรหัส QR",
+    "step2Desc": "เปิด Telegram → การตั้งค่า → อุปกรณ์ → เชื่อมต่ออุปกรณ์เดสก์ท็อป → สแกน",
+    "step3Title": "เริ่มถามคำถาม",
+    "step3Desc": "ขอให้ AI อ่านแชท ค้นหาข้อความ หรือสรุปการสนทนาของคุณ",
+    "ctaFullGuide": "อ่านคู่มือฉบับเต็ม"
+  },
+  "faq": {
+    "heading": "คำถามที่พบบ่อย",
+    "subheading": "คำถามทั่วไปเกี่ยวกับความปลอดภัยและความเป็นส่วนตัว",
+    "safeQ": "การเชื่อมต่อ Telegram ของฉันปลอดภัยหรือไม่",
+    "safeA": "ใช่ บัญชีของคุณเชื่อมต่อผ่านรหัส QR — โฟลว์เดียวกับที่ Telegram Web และ Desktop ใช้ ดังนั้นคุณยังคงควบคุมได้ เครื่องมืออ่านอย่างเดียวพร้อมใช้งานทันที เครื่องมือเขียน (ส่งคำตอบ แสดงปฏิกิริยา บันทึกฉบับร่าง) มีให้ใช้เพื่อให้ AI สามารถดำเนินการแทนคุณได้เมื่อคุณร้องขอ การกระทำที่ไม่สามารถย้อนกลับได้ (ลบ แก้ไข ขับออก) ถูกปิดใช้งานตามค่าเริ่มต้นและต้องการการอนุญาตอย่างชัดเจนในการตั้งค่าของคุณ พร้อมโควตารายวันและบันทึกการตรวจสอบ คุณสามารถยกเลิกการเชื่อมต่อหรือเพิกถอนเซสชันได้ทุกเมื่อจาก Telegram → การตั้งค่า → อุปกรณ์",
+    "readQ": "คุณสามารถอ่านข้อความของฉันบนเซิร์ฟเวอร์ได้หรือไม่",
+    "readAStart": "เราไม่จัดเก็บข้อความของคุณ การเรียกใช้เครื่องมือแต่ละครั้งจะดึงข้อมูลโดยตรงจาก API ของ Telegram และส่งคืนให้ผู้ช่วย AI คีย์เซสชัน Telegram ของคุณถูกเก็บไว้บนเซิร์ฟเวอร์ของเราเพื่อให้ connector สามารถทำงานต่อเนื่องระหว่างคำขอ และจะถูกลบเมื่อเซสชันของคุณสิ้นสุด (ดูคำตอบถัดไปสำหรับเวลาที่แน่นอน) รายละเอียดการจัดเก็บและคำแนะนำการเสริมความปลอดภัยอยู่ใน",
+    "readALinkLabel": "SECURITY.md",
+    "readAEnd": " ของเรา",
+    "protocolQ": "มันเชื่อมต่อได้อย่างไรโดยไม่ใช้ Bot API",
+    "protocolA": "มันใช้ MTProto — โปรโตคอลเดียวกับที่แอปทางการของ Telegram ใช้ คุณยืนยันตัวตนผ่านรหัส QR เหมือนการเชื่อมต่ออุปกรณ์ใหม่ จากมุมมองของ Telegram มันเป็นเพียงไคลเอนต์อื่นที่ล็อกอินอยู่",
+    "disconnectQ": "เกิดอะไรขึ้นเมื่อฉันยกเลิกการเชื่อมต่อ",
+    "disconnectA": "หากคุณลบ connector ออกอย่างชัดเจนใน Claude.ai หรือ ChatGPT เซิร์ฟเวอร์จะออกจากระบบเซสชัน Telegram และลบคีย์เซสชันทันที หากคุณเพียงปิดแอป AI โดยไม่เพิกถอน ไคลเอนต์ในหน่วยความจำจะถูกทิ้งทันที และคีย์เซสชันที่จัดเก็บไว้จะถูกเก็บไว้ชั่วครู่เพื่อให้คุณสามารถกลับมาใช้งานต่อได้อย่างราบรื่น หากคุณไม่เชื่อมต่อใหม่ภายในช่วงเวลาว่างสั้นๆ (ไม่กี่นาที) เซิร์ฟเวอร์จะออกจากระบบและลบคีย์โดยอัตโนมัติ คุณยังสามารถบังคับเพิกถอนทั้งหมดได้ทุกเมื่อจาก Telegram → การตั้งค่า → อุปกรณ์",
+    "chatgptQ": "ใช้งานกับ ChatGPT ได้หรือไม่",
+    "chatgptAStart": "ได้ เพิ่มเป็นแอปใน ChatGPT Settings → Apps (Developer Mode) ใช้ URL",
+    "chatgptAEnd": "พร้อมการยืนยันตัวตน OAuth ใช้งานได้กับแพ็กเกจ Plus, Pro, Team และ Enterprise",
+    "openSourceQ": "ซอร์สโค้ดเป็นโอเพนซอร์สหรือไม่",
+    "openSourceAStart": "ใช่ เซิร์ฟเวอร์เป็นโอเพนซอร์สอย่างสมบูรณ์ภายใต้ใบอนุญาต MIT ที่",
+    "openSourceAEnd": ".",
+    "multiAccountQ": "ฉันสามารถเชื่อมต่อบัญชี Telegram มากกว่าหนึ่งบัญชีได้หรือไม่",
+    "multiAccountA": "ได้ หลังจากเชื่อมต่อบัญชีแรกแล้ว ขอให้ผู้ช่วยเพิ่มอีกบัญชีหนึ่งด้วยเครื่องมือ `telegram-accounts-add` — คุณจะได้รับ URL แบบใช้ครั้งเดียวพร้อมรหัส QR สำหรับบัญชีที่สอง ใช้ `telegram-accounts-switch` เพื่อเปลี่ยนว่าการเรียกเครื่องมือครั้งต่อไปจะใช้บัญชีใด ไม่จำเป็นต้องยกเลิกการเชื่อมต่อ/เชื่อมต่อใหม่"
+  },
+  "footer": {
+    "mit": "ใบอนุญาต MIT",
+    "privacy": "ความเป็นส่วนตัว",
+    "terms": "ข้อกำหนด",
+    "tagline": "Telegram สำหรับ Claude AI และ ChatGPT"
+  },
+  "language": {
+    "switcherLabel": "ภาษา"
+  },
+  "terms": {
+    "title": "ข้อกำหนดในการให้บริการ",
+    "lastUpdated": "อัปเดตล่าสุด"
+  },
+  "examplesPage": {
+    "metaTitle": "ตัวอย่าง — สิ่งที่ผู้คนถาม Claude AI และ ChatGPT เกี่ยวกับ Telegram",
+    "metaDescription": "12 พรอมต์พร้อมใช้งานสำหรับ Claude AI และ ChatGPT เพื่ออ่านแชท Telegram ของคุณ: สรุปข่าวสารตอนเช้า การค้นหาข้อความ การสกัดข้อมูล การค้นหาผู้คน และอีกมากมาย",
+    "heading": "ตัวอย่างจากโลกแห่งความเป็นจริง",
+    "subheading": "สิบสองพรอมต์พร้อมวางใช้งาน แต่ละพรอมต์ทำงานได้หลังจากเชื่อมต่อ Telegram ผ่าน Quickstart",
+    "categoryLabel": "หมวดหมู่",
+    "cat_briefing": "สรุปข่าวสาร",
+    "cat_search": "ค้นหา",
+    "cat_analytics": "วิเคราะห์",
+    "cat_extract": "สกัดข้อมูล",
+    "cat_people": "ผู้คน",
+    "cat_media": "สื่อ",
+    "tryThis": "ลองใช้พรอมต์นี้",
+    "items": {
+      "morning": {
+        "title": "สรุปข่าวสารตอนเช้า",
+        "description": "สรุปประจำวันของแชทที่ยังไม่ได้อ่าน พร้อมรายการเร่งด่วนที่ดึงไปไว้ด้านบน",
+        "prompt": "สรุปข้อความ Telegram ที่ยังไม่ได้อ่านของฉันจาก 12 ชั่วโมงที่ผ่านมา จัดกลุ่มตามแชท เน้นทุกอย่างที่กล่าวถึง \"urgent\", \"deadline\", หรือวันที่ภายใน 48 ชั่วโมงข้างหน้า และแสดงรายการคำถามตรงๆ ที่ส่งถึงฉัน",
+        "category": "briefing"
+      },
+      "weeklyDigest": {
+        "title": "สรุปรายสัปดาห์จากช่องที่มีข้อความเยอะ",
+        "description": "ตามข่าวสารจากช่องที่มีข้อความเยอะโดยไม่ต้องเลื่อนผ่านโพสต์หลายร้อย",
+        "prompt": "ดูข้อความ 7 วันล่าสุดในช่อง Telegram \"AI News\" ของฉัน ให้ฉัน 5 หัวข้อสำคัญที่มีการพูดคุยมากที่สุด พร้อมลิงก์ตัวอย่างหนึ่งลิงก์ต่อหัวข้อ",
+        "category": "briefing"
+      },
+      "findDeadline": {
+        "title": "ค้นหาข้อความเกี่ยวกับเส้นตาย",
+        "description": "ค้นหาข้อความในอดีตเฉพาะโดยไม่ต้องจำคำที่แน่นอน",
+        "prompt": "ค้นหาข้อความในแชทงานของเราที่มีคนพูดถึงเส้นตายของโครงการ แสดงวันที่ ใครส่ง และข้อความบริบท 2 ข้อความก่อนและหลัง",
+        "category": "search"
+      },
+      "findFiles": {
+        "title": "ค้นหาเอกสารที่แชร์",
+        "description": "แสดงรายการไฟล์ทุกไฟล์ที่มีคนแชร์ในแชทในช่วงวันที่กำหนด",
+        "prompt": "แสดงไฟล์แนบ PDF และ DOCX ทั้งหมดที่แชร์ในแชท Telegram \"Design Team\" ในช่วง 30 วันที่ผ่านมา เรียงจากใหม่สุดก่อน พร้อมชื่อไฟล์และผู้ส่ง",
+        "category": "search"
+      },
+      "linksThisWeek": {
+        "title": "ลิงก์ทั้งหมดที่แชร์สัปดาห์นี้",
+        "description": "สร้างรายการอ่านจากลิงก์ที่ชุมชนของคุณแชร์",
+        "prompt": "แสดงรายการ URL ทุกอันที่แชร์ในช่อง Telegram \"Reading Group\" สัปดาห์นี้ ลบรายการซ้ำ จัดกลุ่มตามโดเมน และเพิ่ม timestamp ของข้อความสำหรับแต่ละรายการ",
+        "category": "extract"
+      },
+      "extractActions": {
+        "title": "สกัดรายการดำเนินการ",
+        "description": "เปลี่ยนเธรดแชทแบบไม่เป็นทางการให้เป็นรายการ TODO",
+        "prompt": "อ่านข้อความ 50 รายการล่าสุดในแชททีมของฉันและสกัดรายการดำเนินการใดๆ สำหรับแต่ละการดำเนินการ ระบุผู้รับผิดชอบ เส้นตายหากกล่าวถึง และคำอธิบายหนึ่งบรรทัด",
+        "category": "extract"
+      },
+      "topMembers": {
+        "title": "สมาชิกชุมชนที่กระตือรือร้นที่สุด",
+        "description": "ค้นหาผู้ช่วยและผู้นำในกลุ่มชุมชน",
+        "prompt": "ในกลุ่มชุมชน Telegram ของเรา แสดงรายการสมาชิก 10 อันดับแรกที่กระตือรือร้นที่สุดในช่วง 30 วันที่ผ่านมา สำหรับแต่ละคน แสดงจำนวนข้อความที่ส่งและข้อความล่าสุดที่เป็นตัวแทนหนึ่งข้อความ",
+        "category": "people"
+      },
+      "whoMentioned": {
+        "title": "ใครกล่าวถึงฉัน",
+        "description": "ค้นหาข้อความที่ส่งถึงคุณโดยตรง",
+        "prompt": "แสดงข้อความทั้งหมดจาก 7 วันที่ผ่านมาที่มีคนกล่าวถึงฉันด้วย @username หรือตอบกลับโดยตรงไปยังข้อความหนึ่งของฉัน จัดกลุ่มตามแชท",
+        "category": "people"
+      },
+      "chatActivity": {
+        "title": "กิจกรรมแชทตามช่วงเวลา",
+        "description": "ดูว่าแชทยุ่งและเงียบเมื่อใด",
+        "prompt": "สำหรับแชท \"Engineering Team\" ของฉัน แสดงจำนวนข้อความต่อวันในช่วง 14 วันที่ผ่านมา บอกฉันว่าวันใดมีจำนวนพุ่งสูงหรือเงียบผิดปกติ",
+        "category": "analytics"
+      },
+      "unreadByChat": {
+        "title": "ที่ยังไม่ได้อ่านแยกตามแชท",
+        "description": "จัดลำดับความสำคัญของกล่องขาเข้าด้วยพรอมต์เดียว",
+        "prompt": "แสดงรายการแชท Telegram ทั้งหมดของฉันที่มีข้อความยังไม่ได้อ่านในขณะนี้ เรียงตามจำนวนที่ยังไม่ได้อ่านจากมากไปน้อย สำหรับแต่ละแชท แสดงชื่อแชทและข้อความที่ยังไม่ได้อ่าน 3 ข้อความแรก",
+        "category": "analytics"
+      },
+      "photosFamily": {
+        "title": "ภาพถ่ายครอบครัวล่าสุด",
+        "description": "ดึงภาพถ่ายที่แชร์ล่าสุดและดูแบบอินไลน์",
+        "prompt": "แสดงภาพถ่ายที่ส่งในแชท Telegram \"Family\" ในช่วง 3 วันที่ผ่านมา แสดงแบบอินไลน์พร้อมวันที่และผู้ส่งของแต่ละภาพ",
+        "category": "media"
+      },
+      "voiceTranscripts": {
+        "title": "การถอดเสียงข้อความเสียง",
+        "description": "ดูข้อความเสียงยาวอย่างคร่าวๆ โดยอ่านเป็นข้อความ",
+        "prompt": "ค้นหาข้อความเสียงทั้งหมดที่ส่งในแชทกลุ่ม \"Coworking\" ของฉันสัปดาห์นี้ ถอดเสียงแต่ละข้อความและนำเสนอเป็นรายการตามลำดับเวลาพร้อมผู้ส่งและ timestamp",
+        "category": "media"
+      }
+    }
+  },
+  "quickstart": {
+    "metaTitle": "Quickstart — เชื่อมต่อ Telegram กับ Claude AI หรือ ChatGPT",
+    "metaDescription": "คู่มือทีละขั้นตอนเพื่อเชื่อมต่อบัญชี Telegram ของคุณกับ Claude AI หรือ ChatGPT ใน 30 วินาที ล็อกอินด้วยรหัส QR ไม่ต้องใช้ API key",
+    "heading": "Quickstart",
+    "subheading": "เชื่อมต่อ Telegram ของคุณภายในเวลาไม่ถึงหนึ่งนาที เลือกผู้ช่วย AI ของคุณด้านล่าง",
+    "tabClaudeTitle": "สำหรับ Claude AI",
+    "tabClaudeDesc": "เพิ่ม connector ใน claude.ai · 5 ขั้นตอน · ~30 วินาที",
+    "tabClaudeCta": "เปิดคู่มือ Claude",
+    "tabChatGPTTitle": "สำหรับ ChatGPT",
+    "tabChatGPTDesc": "เพิ่มเป็นแอปใน ChatGPT · 3 ขั้นตอน · Plus, Pro, Team, Enterprise",
+    "tabChatGPTCta": "เปิดคู่มือ ChatGPT",
+    "needAccount": "คุณจะต้องมีบัญชี Telegram บนโทรศัพท์ของคุณพร้อมไคลเอนต์ Telegram ล่าสุด (เพื่อให้ตัวเลือกล็อกอินด้วย QR พร้อมใช้งาน)",
+    "claudeMetaTitle": "Claude AI Quickstart — เชื่อมต่อ Telegram",
+    "claudeMetaDescription": "เชื่อมต่อ Telegram กับ Claude.ai ใน 5 ขั้นตอนผ่านเมนู Connectors อ่านข้อความ ค้นหาแชท รับรายชื่อผู้ติดต่อ",
+    "claudeHeading": "เชื่อมต่อ Telegram กับ Claude AI",
+    "claudeIntro": "ห้าขั้นตอน ประมาณสามสิบวินาที ไม่ต้องใช้ API key",
+    "claudeStep1Title": "เปิดการตั้งค่า Claude.ai",
+    "claudeStep1Desc": "เข้าสู่ระบบ claude.ai และเปิด Settings แพ็กเกจ Free, Pro, Max และ Team ทั้งหมดรองรับ connector",
+    "claudeStep2Title": "ไปที่ Connectors",
+    "claudeStep2Desc": "ใน Settings ค้นหาส่วน Connectors และคลิก \"Add custom connector\"",
+    "claudeStep3Title": "วาง MCP URL",
+    "claudeStep3Desc": "ป้อน URL ด้านล่างในกล่องโต้ตอบ connector และคลิก Connect",
+    "claudeStep4Title": "อนุมัติ OAuth + สแกน QR",
+    "claudeStep4Desc": "Claude.ai เปลี่ยนเส้นทางไปยังหน้าจอยินยอม OAuth ของเรา คลิก Approve จากนั้นรหัส QR จะปรากฏขึ้น เปิด Telegram → การตั้งค่า → อุปกรณ์ → เชื่อมต่ออุปกรณ์เดสก์ท็อป → สแกนรหัส QR",
+    "claudeStep5Title": "เริ่มถามคำถาม",
+    "claudeStep5Desc": "Claude.ai เปลี่ยนเส้นทางกลับ คุณจะเห็นสถานะ \"Connected\" สีเขียว ขอให้อ่านแชทของคุณ: \"สรุปข้อความที่ยังไม่ได้อ่านของฉัน\" ใช้งานได้ดีเป็นพรอมต์แรก",
+    "claudeTroubleshootHeading": "การแก้ไขปัญหา",
+    "claudeTroubleshootQRTitle": "รหัส QR หมดอายุหรือสแกนไม่ได้",
+    "claudeTroubleshootQRDesc": "รหัส QR มีอายุประมาณ 30 วินาที รีเฟรชกล่องโต้ตอบ connector และลองอีกครั้ง ตรวจสอบว่าโทรศัพท์ของคุณมีการเข้าถึงอินเทอร์เน็ตขณะสแกน",
+    "claudeTroubleshootDisconnectedTitle": "Connector แสดง \"disconnected\"",
+    "claudeTroubleshootDisconnectedDesc": "เปิด connector ใน Claude.ai และคลิก Reconnect — คุณจะได้รับ QR ใหม่ เซสชันยังสามารถเพิกถอนได้จาก Telegram → การตั้งค่า → อุปกรณ์",
+    "claudeTroubleshootChatsTitle": "รายการแชทว่างเปล่า",
+    "claudeTroubleshootChatsDesc": "หาก Claude บอกว่าคุณไม่มีแชท เซสชัน Telegram ของคุณน่าจะต้องเปิดใช้งานใหม่ ยกเลิกการเชื่อมต่อและเชื่อมต่อใหม่จาก claude.ai → Settings → Connectors",
+    "chatgptMetaTitle": "ChatGPT Quickstart — เชื่อมต่อ Telegram",
+    "chatgptMetaDescription": "เชื่อมต่อ Telegram กับ ChatGPT ใน 3 ขั้นตอนผ่าน Apps Directory รองรับแพ็กเกจ Plus, Pro, Team และ Enterprise",
+    "chatgptHeading": "เชื่อมต่อ Telegram กับ ChatGPT",
+    "chatgptIntro": "สามขั้นตอน ต้องใช้ ChatGPT Plus, Pro, Team หรือ Enterprise (ฟีเจอร์ Apps)",
+    "chatgptStep1Title": "เปิดใช้งาน Developer Mode",
+    "chatgptStep1Desc": "ใน ChatGPT Settings → Connectors → Advanced เปิด Developer Mode สิ่งนี้ช่วยให้คุณเพิ่มแอป MCP แบบกำหนดเองได้",
+    "chatgptStep2Title": "เพิ่ม URL แอป",
+    "chatgptStep2Desc": "ใน Settings → Connectors → Create เลือก I trust this application วาง URL ด้านล่าง และคลิก Create",
+    "chatgptStep3Title": "OAuth + สแกน QR",
+    "chatgptStep3Desc": "ChatGPT เปลี่ยนเส้นทางไปยังหน้าจอ OAuth ของเรา อนุมัติ จากนั้นสแกน QR ด้วย Telegram → การตั้งค่า → อุปกรณ์ → เชื่อมต่ออุปกรณ์เดสก์ท็อป ChatGPT เปลี่ยนเส้นทางกลับและแอปก็พร้อมใช้งาน",
+    "chatgptTroubleshootHeading": "การแก้ไขปัญหา",
+    "chatgptTroubleshootDoubleQRTitle": "ปรากฏรหัส QR สองรหัส",
+    "chatgptTroubleshootDoubleQRDesc": "ChatGPT บางครั้งเปิดสองโฟลว์ OAuth ขนานกันในการเชื่อมต่อครั้งแรก สแกน QR ใดก็ได้ — โฟลว์ที่สองจะเปลี่ยนเส้นทางอัตโนมัติไปยังเซสชันแรก การปิดแท็บที่ซ้ำกันก็ไม่เป็นไร",
+    "chatgptTroubleshootLinkNotFoundTitle": "\"Link not found\" หลังจากการรีสตาร์ท",
+    "chatgptTroubleshootLinkNotFoundDesc": "ChatGPT ไม่เชื่อมต่อใหม่อัตโนมัติหลังจากเซิร์ฟเวอร์รีสตาร์ท ยกเลิกการเชื่อมต่อและเชื่อมต่อแอปใหม่ใน ChatGPT Settings → Apps เพื่อสร้างสตรีม SSE ใหม่",
+    "urlLabel": "URL ของ connector",
+    "copyLabel": "คัดลอก",
+    "copiedLabel": "คัดลอกแล้ว!",
+    "backToOverview": "กลับไปที่ Quickstart",
+    "oauthDocsHint": "กำลังสร้างไคลเอ็นต์ MCP ของคุณเอง?",
+    "oauthDocsLink": "ดูเอกสารอ้างอิง OAuth สำหรับนักพัฒนา →"
+  },
+  "oauthDocs": {
+    "metaTitle": "เอกสารอ้างอิง OAuth สำหรับนักพัฒนา — MCP Telegram",
+    "metaDescription": "สร้าง MCP client ของคุณเองสำหรับ mcp-telegram.com — OAuth ตาม RFC 6749/7591/7636/8252 พร้อม PKCE และรองรับ redirect แบบ loopback",
+    "backToQuickstart": "กลับไปที่ Quickstart",
+    "heading": "OAuth สำหรับ MCP client ของคุณเอง",
+    "lead": "หากคุณกำลังสร้าง MCP client ของตัวเอง (CLI, SDK, ปลั๊กอิน IDE) หน้านี้จะอธิบายการ implement OAuth ของเรา: มาตรฐานที่เรารองรับ, endpoint, กฎของ redirect_uri และวิธี debug ข้อผิดพลาดที่พบบ่อย ผู้ใช้ Claude.ai และ ChatGPT ไม่จำเป็นต้องอ่านหน้านี้ — ใช้ Quickstart แทน",
+    "rfcHeading": "มาตรฐานที่เรา implement",
+    "rfcLead": "mcp-telegram.com ปฏิบัติตามข้อกำหนด OAuth ที่ระบบนิเวศ MCP พึ่งพาอย่างครบถ้วน — ไม่มีส่วนขยายแบบ proprietary และไม่มี shared secret ที่ฝังอยู่ใน client",
+    "rfc6749": "OAuth 2.0 Authorization Framework — authorization code grant พื้นฐานพร้อม refresh token",
+    "rfc7591": "Dynamic Client Registration — client ใดก็ตามสามารถลงทะเบียนตัวเองที่ /oauth/register ได้โดยไม่ต้องประสานล่วงหน้า",
+    "rfc7636": "PKCE (Proof Key for Code Exchange) — challenge แบบ S256 จำเป็นสำหรับ public client",
+    "rfc8252": "OAuth 2.0 for Native Apps — redirect URI แบบ loopback IP พร้อมความยืดหยุ่นของ ephemeral port",
+    "rfc8414": "OAuth 2.0 Authorization Server Metadata — เอกสาร discovery ที่ /.well-known/oauth-authorization-server",
+    "rfc9728": "OAuth 2.0 Protected Resource Metadata — discovery ขอบเขตของ MCP resource",
+    "endpointsHeading": "Endpoint",
+    "endpointMetadata": "Metadata ของ authorization server (RFC 8414)",
+    "endpointRegister": "Dynamic client registration (RFC 7591)",
+    "endpointAuthorize": "Authorization endpoint",
+    "endpointToken": "Token endpoint",
+    "endpointMcp": "MCP resource (Streamable HTTP)",
+    "copyLabel": "คัดลอก",
+    "copiedLabel": "คัดลอกแล้ว",
+    "flowHeading": "Authorization code flow ด้วย PKCE",
+    "flowLead": "Flow มาตรฐาน RFC 6749 §4.1 + RFC 7636 ไม่มีอะไรซับซ้อน — หากไลบรารี OAuth ของคุณรองรับ \"authorization code + PKCE\" ก็จะใช้งานได้ทันที",
+    "flowStep1Title": "ลงทะเบียน client ของคุณ",
+    "flowStep1Desc": "POST /oauth/register ด้วย { redirect_uris: [\"http://127.0.0.1:<port>/callback\"], client_name: \"ชื่อ-client-ของคุณ\" } เซิร์ฟเวอร์จะคืน client_id + client_secret (secret เป็นทางเลือกสำหรับ public PKCE client แต่การได้รับมาก็ไม่เสียหาย)",
+    "flowStep2Title": "สร้างคู่ PKCE",
+    "flowStep2Desc": "สร้าง code_verifier แบบสุ่มขนาด 43–128 ตัวอักษร จากนั้นคำนวณ code_challenge = BASE64URL(SHA256(code_verifier)) เก็บ verifier ไว้ใน local เพื่อใช้ในขั้นตอนที่ 4",
+    "flowStep3Title": "เปิด /oauth/authorize ในเบราว์เซอร์",
+    "flowStep3Desc": "Redirect ผู้ใช้ไปที่ /oauth/authorize?response_type=code&client_id=...&redirect_uri=...&state=...&code_challenge=...&code_challenge_method=S256 เซิร์ฟเวอร์จะแสดง QR code; ผู้ใช้สแกนใน Telegram เพื่อยืนยันตัวตน",
+    "flowStep4Title": "รับ authorization code",
+    "flowStep4Desc": "หลังจากสแกน QR แล้ว เซิร์ฟเวอร์จะ redirect ไปยัง redirect_uri ของคุณพร้อม ?code=...&state=.... ตรวจสอบว่าพารามิเตอร์ state ตรงกับที่คุณส่งไป",
+    "flowStep5Title": "แลก code เป็น token",
+    "flowStep5Desc": "POST /oauth/token ด้วย grant_type=authorization_code, code, redirect_uri, code_verifier, client_id คุณจะได้รับ access_token (TTL 10 ปี — ดู Token Lifetime ด้านล่าง) และ refresh_token ใช้ access_token เป็น Authorization: Bearer ... ในการเรียกใช้ /mcp",
+    "redirectUriHeading": "กฎการ matching ของ redirect_uri",
+    "redirectUriLead": "เราปฏิบัติตาม RFC 8252 §7.3 และ §8.4 อย่างเคร่งครัด อัลกอริทึม matching ขึ้นอยู่กับว่า URI ที่ลงทะเบียนเป็น literal IP แบบ loopback หรือไม่",
+    "redirectUriLoopbackTitle": "Loopback (http://127.0.0.1 หรือ http://[::1])",
+    "redirectUriLoopbackDesc": "หากคุณลงทะเบียน URI แบบ loopback ไว้ redirect_uri ขณะ authorize ต้องตรงกันทุกประการในส่วนของ scheme, host, path และ query — แต่ port สามารถต่างกันได้ RFC 8252 §7.3 กำหนดเช่นนี้เพราะ native client จะ bind กับ ephemeral port ที่ OS กำหนดให้ ซึ่งอาจเปลี่ยนแปลงไปในแต่ละครั้งที่รัน",
+    "redirectUriLoopbackRule1": "ที่ลงทะเบียน http://127.0.0.1:36201/callback ตรงกับ authorize-time http://127.0.0.1:50000/callback ✅",
+    "redirectUriLoopbackRule2": "ที่ลงทะเบียน http://127.0.0.1:36201/callback ไม่ตรงกับ http://127.0.0.1:50000/different-path — path ต้องตรงกันทุกประการ",
+    "redirectUriLoopbackRule3": "ที่ลงทะเบียน http://[::1]:36201/cb ไม่ตรงกับ http://127.0.0.1:36201/cb — loopback แบบ IPv4 และ IPv6 ถือเป็นตัวระบุที่แยกกัน",
+    "redirectUriHttpsTitle": "HTTPS (https://your-domain.example/...)",
+    "redirectUriHttpsDesc": "ต้องตรงกันทุก byte รวมถึง path, query และ port (RFC 6749 §3.1.2) ไม่มีความยืดหยุ่น",
+    "redirectUriLocalhostTitle": "localhost (ไม่แนะนำ)",
+    "redirectUriLocalhostDesc": "เราถือว่า http://localhost เป็น hostname ปกติ — ต้องตรงกันทุกประการ ไม่มีความยืดหยุ่นของ port RFC 8252 §8.3 แนะนำให้ใช้ literal IP (127.0.0.1 / [::1]) แทน localhost เพราะการ resolve DNS ขึ้นอยู่กับการ implement",
+    "pkceHeading": "PKCE เป็นข้อบังคับ",
+    "pkceDesc": "code_challenge_method=S256 ต้องระบุในทุก authorize request หากใช้ method แบบ plain จะถูกปฏิเสธ หากคุณไม่ใส่ code_challenge เลย การแลกเปลี่ยน /token จะล้มเหลวที่ขั้นตอนการตรวจสอบ code_verifier",
+    "tokenLifetimeHeading": "อายุของ token",
+    "tokenLifetimeDesc": "TTL ของ access_token ถูกตั้งให้ยาวโดยตั้งใจ (10 ปี) เพราะ MCP client บางตัวไม่สามารถเก็บ refresh_token ได้อย่างน่าเชื่อถือ แต่ refresh_token ก็ยังถูกออกให้และหมุนใหม่ทุกครั้งที่ refresh (RFC 6819 §5.2.2.3) ผู้ใช้สามารถเพิกถอน token ทั้งหมดได้ตลอดเวลาที่ /my/sessions หรือโดยการ logout ออกจาก Telegram และผู้ใช้ยังสามารถ POST ไปที่ /oauth/revoke (RFC 7009) อย่างชัดเจนเพื่อสิ้นสุด session ได้",
+    "troubleshootHeading": "ข้อผิดพลาดที่พบบ่อย",
+    "troubleshootInvalidRedirectTitle": "HTTP 400 \"Invalid redirect_uri\" ที่ /oauth/authorize",
+    "troubleshootInvalidRedirectDesc": "พารามิเตอร์ query redirect_uri ไม่ตรงกับ URI ใด ๆ ที่ลงทะเบียนไว้สำหรับ client_id นี้ สำหรับ loopback client: ตรวจสอบให้แน่ใจว่า scheme + host + path + query ตรงกันทุกประการ (มีแต่ port ที่ยืดหยุ่นได้) สำหรับ HTTPS client: ต้องเท่ากันทุก byte — ระวังเครื่องหมาย slash ท้าย URL และความแตกต่างของ URL-encoding",
+    "troubleshootUnknownClientTitle": "HTTP 400 \"Unknown client\"",
+    "troubleshootUnknownClientDesc": "client_id ไม่มีอยู่ในฐานข้อมูลของเรา อาจเป็นเพราะคุณข้ามขั้นตอน /oauth/register, response ของการลงทะเบียนสูญหายก่อนที่คุณจะบันทึก client_id หรือ client ถูกผู้ใช้เพิกถอนผ่าน /my/clients",
+    "troubleshootNeedsAuthTitle": "Client แสดง \"Needs Auth\" ซ้ำ ๆ",
+    "troubleshootNeedsAuthDesc": "หาก client ของคุณเก็บ access_token แต่ไม่เก็บ refresh_token คุณจะเจอปัญหานี้เมื่อ access_token หมดอายุ Access token ของเรามี TTL 10 ปีก็เพื่อบรรเทาปัญหานี้โดยเฉพาะ แต่หาก client ของคุณทำให้ token หมดอายุที่ฝั่ง client หลังช่วงเวลาที่สั้นกว่านี้ คุณจะต้องเก็บ refresh_token หรือเรียก /oauth/revoke แล้ว re-auth ตามที่ต้องการ",
+    "testedClientsHeading": "Client ที่ได้รับการทดสอบแล้ว",
+    "testedClientsLead": "ยืนยันว่าใช้งานร่วมกับเซิร์ฟเวอร์ของเราได้ หากคุณสร้างอะไรใหม่ขึ้นมาแล้วใช้งานได้ ส่ง PR มาเพื่อเพิ่มในรายการนี้ได้เลย",
+    "testedClientClaude": "Claude.ai web — ผ่าน MCP connector ในตัว",
+    "testedClientChatGPT": "ChatGPT Apps — ผ่าน MCP connector ในตัว",
+    "testedClientHermes": "Hermes Agent — CLI MCP client แบบโอเพนซอร์ส (RFC 8252 loopback flow)",
+    "testedClientCursor": "Cursor MCP — ปลั๊กอิน IDE (RFC 8252 loopback flow)",
+    "testedClientGeneric": "Client ใดก็ตามที่ปฏิบัติตาม RFC 6749 + RFC 7591 + RFC 7636 + RFC 8252 จะทำงานได้โดยไม่ต้องเปลี่ยนแปลงโค้ดในฝั่งของเรา",
+    "multiAccountHeading": "หลายบัญชี Telegram บนการเชื่อมต่อ OAuth เดียว",
+    "multiAccountLead": "ตั้งแต่ v2.32.0 เป็นต้นมา การเชื่อมต่อ OAuth เดียวสามารถเก็บหลายตัวตน Telegram และสลับระหว่างกันได้ด้วยการเรียก tool เพียงครั้งเดียว — ไม่ต้องวนรอบ Disconnect/Connect ไม่ต้องลงทะเบียน client ใหม่",
+    "multiAccountStep1Title": "ดูบัญชีที่ผูกอยู่",
+    "multiAccountStep1Desc": "เรียก telegram-accounts-list คุณจะเห็นบัญชี primary (ที่ผูกกับ OAuth) ของคุณถูกทำเครื่องหมายด้วย ⭐ หากกำลังใช้งานอยู่ พร้อมด้วยบัญชีรองทุกบัญชีที่คุณเพิ่มเข้ามา",
+    "multiAccountStep2Title": "ผูกบัญชีอื่นเพิ่ม",
+    "multiAccountStep2Desc": "เรียก telegram-accounts-add พร้อม label ที่เลือกได้ (เช่น \"testing\") Tool จะคืน URL แบบใช้ครั้งเดียว (TTL 10 นาที) — เปิด URL นั้นบนอุปกรณ์ใดก็ได้และสแกน QR ด้วยบัญชี Telegram ที่คุณต้องการเพิ่ม",
+    "multiAccountStep3Title": "สลับบัญชีที่กำลังใช้งาน",
+    "multiAccountStep3Desc": "เรียก telegram-accounts-switch ด้วย identifier=label, @username, account_id, หรือ 'primary' การเรียก tool telegram-* ครั้งถัดไปจะใช้บัญชีนั้นทันที ไม่ต้อง reconnect",
+    "multiAccountStep4Title": "ถอดบัญชีรองออก",
+    "multiAccountStep4Desc": "เรียก telegram-accounts-remove identifier=… บนบัญชีรอง ตัวบัญชี Telegram เองจะ ไม่ ถูก log out — มีเพียงการผูกที่นี่เท่านั้นที่ถูกลบ ไม่สามารถลบบัญชี primary ด้วยวิธีนี้ได้ ให้ใช้ขั้นตอน Disconnect ของ client เพื่อออกจากระบบโดยสมบูรณ์",
+    "multiAccountSecurityNote": "การเชื่อมต่อ OAuth แต่ละครั้งถูกแยกออกจากกัน: บัญชีที่คุณผูกผ่าน Hermes จะมองไม่เห็นจาก Claude.ai หรือ ChatGPT แม้ว่าจะเป็นตัวตน Telegram เดียวกันก็ตาม หากต้องการเชื่อมต่อบัญชีที่ต่างกันกับ MCP client ที่ต่างกัน ให้ลงทะเบียน client แต่ละตัวแยกกัน และใช้ telegram-accounts-add ภายใน session ของตัวเอง"
+  },
+  "featureGuides": {
+    "discover": {
+      "heading": "สำรวจฟีเจอร์",
+      "lead": "เมื่อเชื่อมต่อแล้ว คู่มือเหล่านี้แสดงวิธีขอให้ AI ใช้เครื่องมือที่ได้รับความนิยมมากที่สุด",
+      "cta": "เปิดคู่มือ →",
+      "multiAccountTitle": "หลายบัญชี",
+      "multiAccountDesc": "เพิ่มบัญชี Telegram หลายบัญชีในตัวเชื่อมต่อเดียวและสลับได้ด้วยคำสั่งเดียว",
+      "storiesTitle": "สตอรี่",
+      "storiesDesc": "อ่านฟีดของคุณ ดูว่าใครชมของคุณ โพสต์ และปักหมุดไฮไลต์",
+      "uploadsTitle": "ไฟล์และเสียง",
+      "uploadsDesc": "ส่งเอกสาร รูปภาพ ข้อความเสียง และอัลบั้ม — จากคอมพิวเตอร์ของคุณหรือจาก URL"
+    },
+    "multiAccount": {
+      "metaTitle": "เชื่อมต่อหลายบัญชี Telegram กับ Claude AI และ ChatGPT",
+      "metaDescription": "เพิ่มหลายบัญชี Telegram ใน AI connector เดียวและสลับด้วยคำสั่งเดียว — ไม่ต้อง disconnect/reconnect ส่วนตัว + งาน + ทดสอบในแชทเดียว",
+      "backToOverview": "กลับไปที่ Quickstart",
+      "heading": "หลายบัญชี Telegram ใน AI เดียว",
+      "intro": "เชื่อมต่อหนึ่งครั้งผ่าน Quickstart จากนั้นผูกบัญชี Telegram เพิ่มเติม (ส่วนตัว งาน ทดสอบ) เข้ากับ Claude AI หรือ ChatGPT connector ตัวเดียวกัน สลับว่าการเรียก tool ครั้งถัดไปจะใช้บัญชีใดด้วยคำสั่งเดียว — ไม่ต้องวนรอบ Disconnect/Connect",
+      "step1Title": "เชื่อมต่อบัญชีแรกของคุณ",
+      "step1Desc": "ทำ Quickstart ของ Claude AI หรือ ChatGPT ให้เสร็จ บัญชีที่คุณใช้สแกน QR จะกลายเป็นบัญชี primary — เป็นบัญชีที่ผูกกับ OAuth ทำเครื่องหมายด้วย ⭐ ในรายการบัญชี",
+      "step2Title": "ขอให้ AI เพิ่มบัญชีอื่น",
+      "step2Desc": "พูดว่า: \"เพิ่มบัญชี Telegram ที่สอง ตั้ง label เป็น 'work'\" AI จะเรียก telegram-accounts-add และตอบกลับมาด้วย URL แบบใช้ครั้งเดียว URL ใช้ได้ 10 นาทีและใช้บนอุปกรณ์ใดก็ได้ — เปิดในเบราว์เซอร์เพื่อดู QR code",
+      "step3Title": "สแกน QR ด้วยบัญชีใหม่",
+      "step3Desc": "เปิด Telegram บนโทรศัพท์ที่มีบัญชีที่ต้องการเพิ่ม Settings → Devices → Link Desktop Device → สแกน QR บัญชีจะถูกผูก ได้ label ที่คุณเลือก และกลายเป็นบัญชีที่ใช้งานอยู่ทันที",
+      "step4Title": "สลับระหว่างบัญชี",
+      "step4Desc": "พูดว่า: \"สลับไปบัญชี primary ของฉัน\" หรือ \"สลับไปบัญชี 'work'\" AI จะเรียก telegram-accounts-switch และการเรียก tool ครั้งถัดไปจะใช้บัญชีนั้น ใช้ \"แสดงรายการบัญชี Telegram ของฉัน\" เพื่อดูว่ามีอะไรผูกอยู่บ้าง",
+      "step5Title": "ถอดบัญชีเมื่อเสร็จแล้ว",
+      "step5Desc": "พูดว่า: \"ลบบัญชี Telegram 'work'\" AI จะเรียก telegram-accounts-remove มีเพียงการผูกที่นี่เท่านั้นที่ถูกลบ — ตัวบัญชี Telegram เองจะ ไม่ ถูก log out บัญชี primary ของคุณไม่สามารถลบด้วยวิธีนี้ได้ ให้ใช้ขั้นตอน Disconnect ใน AI client ของคุณ",
+      "promptsHeading": "ลอง prompts เหล่านี้",
+      "prompt1": "แสดงรายการบัญชี Telegram ของฉันและบอกว่าบัญชีไหนกำลังใช้งานอยู่",
+      "prompt2": "เพิ่มบัญชี Telegram ใหม่ ตั้ง label เป็น 'testing'",
+      "prompt3": "สลับไป @my_work_username แล้วสรุปข้อความที่ยังไม่ได้อ่าน",
+      "troubleshootHeading": "การแก้ปัญหา",
+      "troubleshoot1Title": "\"This URL has expired\"",
+      "troubleshoot1Desc": "URL สำหรับเพิ่มบัญชีเป็นแบบใช้ครั้งเดียวและหมดอายุหลัง 10 นาที ขอให้ AI สร้างใหม่ด้วย telegram-accounts-add",
+      "troubleshoot2Title": "พยายามเพิ่มบัญชี primary ของฉันเป็นบัญชีรอง",
+      "troubleshoot2Desc": "ขั้นตอนการเพิ่มบัญชีจะปฏิเสธการผูกตัวตน Telegram เดียวกันเป็นทั้ง primary และ secondary — จะทำให้เกิดการซ้ำ ให้ใช้บัญชี Telegram อื่นสแกน หรือใช้ primary ที่มีอยู่โดยตรง (มีให้ใช้ได้เสมอ)",
+      "troubleshoot3Title": "สลับแล้วแต่การตอบกลับครั้งถัดไปยังใช้บัญชีผิด",
+      "troubleshoot3Desc": "ยืนยันด้วย \"ตอนนี้บัญชี Telegram ไหนกำลังใช้งานอยู่?\" — AI จะเรียก telegram-accounts-current และแสดงสถานะปัจจุบัน หากการสลับไม่ติด อาจเป็นเพราะ identifier ตรงกับบัญชีผิด ลองใช้ account_id ที่เป็นตัวเลขจากรายการบัญชีแทน"
+    },
+    "stories": {
+      "metaTitle": "อ่านและโพสต์ Telegram Stories ด้วย Claude AI และ ChatGPT",
+      "metaDescription": "อ่าน stories จากผู้ติดต่อและช่อง ดูว่าใครดู stories ของคุณ โพสต์ใหม่ และปักหมุด highlights — ทั้งหมดผ่าน Claude AI หรือ ChatGPT",
+      "backToOverview": "กลับไปที่ Quickstart",
+      "heading": "Telegram Stories ใน AI ของคุณ",
+      "intro": "Stories ที่ผู้ติดต่อและช่องที่คุณติดตามได้โพสต์ รายการผู้ชม stories ที่คุณโพสต์ และ tools สำหรับโพสต์ ปักหมุด แก้ไข และลบของตัวเอง — ทั้งหมดมีให้ในรูปแบบ AI tools",
+      "step1Title": "อ่าน stories จาก feed ของคุณ",
+      "step1Desc": "พูดว่า: \"แสดง stories ที่ยังใช้งานอยู่ของคนที่ฉันติดตาม\" AI จะเรียก telegram-get-all-stories และคืนค่า metadata แบบกระชับ (id, date, expire date, caption, ประเภท media, counters) สำหรับแต่ละ story ที่อยู่ใน feed ของคุณ รองรับ pagination — ขอเพิ่มเพื่อโหลด items ที่เก่ากว่า",
+      "step2Title": "ดูว่าใครดู story ของคุณ",
+      "step2Desc": "พูดว่า: \"แสดงรายการผู้ชม story ล่าสุดของฉัน\" AI จะเรียก telegram-get-story-views และคืนค่าผู้ชมพร้อม reaction emoji (ถ้ามี) และวันที่ดู รวมถึงยอดรวมของ views, forwards และ reactions หมายเหตุ: บัญชีที่ไม่ใช่ Premium อาจไม่ได้รับรายการผู้ชมแบบเต็ม และ stories ที่เก่ามากอาจสูญเสียข้อมูลผู้ชมไปแล้ว",
+      "step3Title": "โพสต์ story ใหม่",
+      "step3Desc": "อัปโหลด image หรือ video สั้นๆ ก่อน (เปิด mcp-telegram.com/my/upload วางไฟล์ คัดลอก uploadId) หรือส่ง URL แบบ https:// ที่ cloud จะ fetch ได้ จากนั้นพูดว่า: \"โพสต์ story ใหม่ในโปรไฟล์ของฉันจาก uploadId นี้\" AI จะเรียก telegram-send-story กฎความเป็นส่วนตัว (everyone / contacts / close friends) จะถูกส่งอย่างชัดเจน",
+      "step4Title": "ปักหมุด highlights หรือแก้ไข captions",
+      "step4Desc": "พูดว่า: \"ปักหมุด story 12345 บนโปรไฟล์ของฉัน\" AI จะเรียก telegram-toggle-story-pinned (ปักหมุดได้สูงสุด 3 stories) สำหรับแก้ไข caption: \"เปลี่ยน caption ของ story 12345 เป็น 'New caption'\" — AI จะเรียก telegram-edit-story การแทนที่ media file ไม่รองรับใน cloud ให้โพสต์ story ใหม่แทน",
+      "promptsHeading": "ลอง prompts เหล่านี้",
+      "prompt1": "แสดง stories ที่ยังใช้งานอยู่ของผู้ติดต่อ แล้วอ่านออกเสียงให้ฉันฟัง",
+      "prompt2": "ใครดู story ล่าสุดของฉัน? จัดกลุ่มผู้ชมตาม reaction emoji",
+      "prompt3": "แสดงรายการ stories ที่ปักหมุดของฉันและถามว่าฉันต้องการเลิกปักหมุดอันไหนหรือไม่",
+      "troubleshootHeading": "การแก้ปัญหา",
+      "troubleshoot1Title": "รายการผู้ชมว่างเปล่าใน story ของฉัน",
+      "troubleshoot1Desc": "สองสาเหตุที่พบบ่อย: (1) Telegram เก็บรายการผู้ชมแบบเต็มไว้เพียงระยะเวลาจำกัด และ stories ที่เก่ามากอาจสูญเสียไปแล้ว; (2) บางบัญชี (ที่ไม่ใช่ Premium) ไม่ได้รับรายการแบบเต็มเลย ยอดรวม (viewsCount, reactionsCount) ยังคงถูกส่งกลับมา",
+      "troubleshoot2Title": "ไม่สามารถเปลี่ยน media file ใน story ที่มีอยู่",
+      "troubleshoot2Desc": "telegram-edit-story สามารถอัปเดต caption และกฎความเป็นส่วนตัวได้ แต่ cloud ปฏิเสธการแทนที่ media file อย่างชัดเจน (จะต้อง re-upload bytes ผ่าน filesystem) ลบ story เก่าและโพสต์ใหม่แทน"
+    },
+    "uploads": {
+      "metaTitle": "ส่ง files, voice notes และ albums จาก Claude AI และ ChatGPT ไป Telegram",
+      "metaDescription": "ส่ง documents, photos, voice notes และ albums ไปยังแชท Telegram ใดก็ได้ผ่าน Claude AI หรือ ChatGPT — จากคอมพิวเตอร์ของคุณหรือโดยตรงจาก URL",
+      "backToOverview": "กลับไปที่ Quickstart",
+      "heading": "ส่ง files และ voice ไปยัง Telegram",
+      "intro": "Documents, photos, voice notes, video notes, albums แม้กระทั่ง stories และรูปโปรไฟล์ใหม่ — อะไรก็ตามที่มี bytes ติดอยู่ AI ส่งในนามของคุณ ทั้งจากไฟล์ที่คุณอัปโหลดครั้งเดียว หรือโดยตรงจาก URL แบบ https:// ที่เป็นสาธารณะ",
+      "step1Title": "เลือกว่า bytes จะเข้ามาอย่างไร",
+      "step1Desc": "สองเส้นทาง: (1) อัปโหลดไฟล์ครั้งเดียวที่ mcp-telegram.com/my/upload คัดลอก uploadId ที่คืนมา และอ้างถึงใน prompts ของคุณ; หรือ (2) ให้ AI ดู URL แบบ https:// ที่ชี้ไปยังไฟล์ — cloud จะ fetch (มี SSRF protection ดังนั้นที่อยู่ local/internal จะถูกบล็อก) ขนาดไฟล์สูงสุดประมาณ 50 MB",
+      "step2Title": "ส่งไฟล์เดียวหรือ voice note",
+      "step2Desc": "พูดว่า: \"ส่ง PDF นี้ให้ @friend\" พร้อม uploadId หรือ URL AI จะเรียก telegram-send-file สำหรับ voice messages (แนะนำ OGG/Opus, M4A/MP3 ก็ใช้ได้) ให้ใช้ telegram-send-voice สำหรับ round video messages ให้ใช้ telegram-send-video-note",
+      "step3Title": "ส่ง album ของ photos หรือ videos 1–10 รายการ",
+      "step3Desc": "พูดว่า: \"ส่ง photos 5 รูปนี้ไปแชทครอบครัวเป็น album พร้อม captions\" AI จะเรียก telegram-send-album แต่ละ item มี uploadId-หรือ-URL ของตัวเองและ caption ที่เลือกได้ Caption ของ item แรกจะปรากฏเป็น caption ของ album ใน Telegram",
+      "step4Title": "ตั้งรูปโปรไฟล์ใหม่",
+      "step4Desc": "พูดว่า: \"ตั้งสิ่งนี้เป็นรูปโปรไฟล์ Telegram ของฉัน\" พร้อม uploadId หรือ URL AI จะเรียก telegram-set-profile-photo Images และ MP4s สั้นๆ ใช้ได้ทั้งคู่ ใช้ fallback:true หากต้องการให้รูปปรากฏเมื่อบัญชีของคุณเป็นแบบส่วนตัว",
+      "promptsHeading": "ลอง prompts เหล่านี้",
+      "prompt1": "ส่งไฟล์ที่ https://example.com/contract.pdf ให้ @lawyer",
+      "prompt2": "ทำ album จาก photos 4 รูปที่ฉันอัปโหลดและโพสต์ไปแชทครอบครัวพร้อม caption 'Weekend trip'",
+      "prompt3": "ตั้งรูปโปรไฟล์ใหม่ของฉันจาก uploadId abc123",
+      "troubleshootHeading": "การแก้ปัญหา",
+      "troubleshoot1Title": "URL fetch ล้มเหลวด้วย \"address not allowed\"",
+      "troubleshoot1Desc": "SSRF guard บล็อก URLs ที่ resolve ไปยังที่อยู่ IP แบบ private, link-local, loopback หรือ metadata ใช้ URL แบบ https:// ที่เป็นสาธารณะ หรืออัปโหลดไฟล์ก่อนผ่าน /my/upload และอ้างถึง uploadId",
+      "troubleshoot2Title": "ไฟล์ใหญ่เกินไป",
+      "troubleshoot2Desc": "Cloud uploads ถูกจำกัดประมาณ 50 MB สำหรับไฟล์ขนาดใหญ่กว่า ให้ host บน server สาธารณะและส่ง URL แบบ https:// — ตัว Telegram เองรองรับสูงสุด 2 GB ขีดจำกัดของ cloud อยู่ที่ขั้นตอน upload เท่านั้น",
+      "troubleshoot3Title": "uploadId หมดอายุหรือไม่พบ",
+      "troubleshoot3Desc": "Pending uploads จะถูกเก็บไว้เป็นเวลาสั้นๆ หลังจาก /my/upload หากใช้ช้าเกินไป ให้อัปโหลดอีกครั้งและใช้ uploadId ใหม่"
+    }
+  },
+  "consent": {
+    "title": "เราใช้ Analytics",
+    "text": "เราใช้ Yandex.Metrika และ Google Analytics เพื่อทำความเข้าใจวิธีการใช้งานเว็บไซต์ จะไม่มีการติดตามใดๆ จนกว่าคุณจะยอมรับ",
+    "accept": "ยอมรับ",
+    "decline": "ปฏิเสธ",
+    "privacyLink": "นโยบายความเป็นส่วนตัว"
+  },
+  "privacyPage": {
+    "title": "นโยบายความเป็นส่วนตัว",
+    "metaDescription": "นโยบายความเป็นส่วนตัวสำหรับ {brand} ตัวเชื่อมต่อ Telegram MCP แบบโฮสต์",
+    "lastUpdated": "อัปเดตล่าสุด: {date}",
+    "updatedDate": "2 มิถุนายน 2026",
+    "overview": {
+      "heading": "ภาพรวม",
+      "body": "{brand} (<host>{hostLabel}</host>) เป็นตัวเชื่อมต่อแบบโฮสต์ที่ช่วยให้ผู้ช่วย AI (Claude, ChatGPT) เข้าถึงบัญชี Telegram ของคุณผ่านโปรโตคอล MCP ความเป็นส่วนตัวของคุณมีความสำคัญต่อเรา นโยบายนี้อธิบายว่าเราเก็บข้อมูลอะไรบ้าง เรานำไปใช้อย่างไร และสิทธิ์ของคุณมีอะไรบ้าง"
+    },
+    "collect": {
+      "heading": "ข้อมูลที่เราเก็บ",
+      "items": {
+        "0": {
+          "term": "ข้อมูลเซสชัน Telegram",
+          "desc": "โทเค็นเซสชันที่เข้ารหัสจะถูกจัดเก็บไว้บนเซิร์ฟเวอร์ของเราเพื่อให้คุณยังคงเชื่อมต่ออยู่ระหว่างคำขอ โทเค็นนี้จะถูกลบเมื่อคุณตัดการเชื่อมต่อ"
+        },
+        "1": {
+          "term": "บันทึกการใช้งาน",
+          "desc": "เราบันทึกว่ามีการเรียกใช้เครื่องมือ MCP ใดบ้าง (เช่น \"list-chats\", \"read-messages\") พร้อมเวลาที่บันทึก และรหัสผู้ใช้ Telegram ของคุณ เรา<em>ไม่</em>บันทึกเนื้อหาข้อความ ชื่อแชท หรือข้อมูลส่วนบุคคลใด ๆ จากแชทของคุณ"
+        },
+        "2": {
+          "term": "โทเค็น OAuth",
+          "desc": "โทเค็นชั่วคราวสำหรับยืนยันตัวตนไคลเอนต์ AI ของคุณ (Claude/ChatGPT) กับเซิร์ฟเวอร์ของเรา จัดเก็บไว้ในหน่วยความจำ ไม่มีการบันทึกแบบถาวร"
+        }
+      }
+    },
+    "analytics": {
+      "heading": "การวิเคราะห์เว็บไซต์",
+      "body": "เว็บไซต์สาธารณะของเรา (ไม่ใช่ตัวเชื่อมต่อ MCP เอง) ใช้ <metrikaHref>Yandex.Metrika</metrikaHref> และ <gaHref>Google Analytics</gaHref> เพื่อทำความเข้าใจว่าผู้เยี่ยมชมใช้เว็บไซต์อย่างไร เครื่องมือเหล่านี้ตั้งค่าคุกกี้และอาจบันทึกการใช้งานแบบไม่ระบุตัวตน <strong>เครื่องมือเหล่านี้จะทำงานหลังจากที่คุณยอมรับแบนเนอร์ความยินยอมเท่านั้น</strong> — หากคุณปฏิเสธ จะไม่มีการโหลดสคริปต์วิเคราะห์และไม่มีการตั้งค่าคุกกี้",
+      "items": {
+        "0": {
+          "term": "ครอบคลุมอะไรบ้าง",
+          "desc": "เฉพาะเว็บไซต์การตลาด/เอกสารเท่านั้น ข้อมูล Telegram และคำขอ MCP ของคุณจะไม่ถูกส่งไปยังบริการวิเคราะห์ใด ๆ"
+        },
+        "1": {
+          "term": "Yandex.Metrika",
+          "desc": "รวมถึง Webvisor (การเล่นซ้ำเซสชันแบบไม่ระบุตัวตนของการโต้ตอบบนหน้าเว็บ) และแผนที่การคลิก ช่องในแบบฟอร์มจะถูกปิดบังโดยค่าเริ่มต้น หน้าเว็บของเราไม่มีแบบฟอร์มกรอกข้อมูลที่มีข้อมูลส่วนบุคคล"
+        },
+        "2": {
+          "term": "การเลือกไม่เข้าร่วม",
+          "desc": "ปฏิเสธแบนเนอร์ความยินยอม ล้างคุกกี้/localStorage <strong>mcpt-consent</strong> เพื่อให้ระบบถามอีกครั้ง หรือบล็อกโดเมนวิเคราะห์ในเบราว์เซอร์ของคุณ"
+        }
+      }
+    },
+    "notCollect": {
+      "heading": "สิ่งที่เราไม่เก็บ",
+      "items": {
+        "0": "เนื้อหาข้อความ ไฟล์สื่อ หรือประวัติแชท",
+        "1": "หมายเลขโทรศัพท์ รายชื่อผู้ติดต่อ หรือข้อมูลโปรไฟล์",
+        "2": "รหัสผ่านหรือรหัส 2FA ของ Telegram"
+      },
+      "twoFactorNote": "หากบัญชีของคุณใช้รหัสผ่านบนคลาวด์ของ Telegram (2FA) รหัสผ่านนั้นจะถูกใช้<strong>เพียง</strong>เพื่อทำการเข้าสู่ระบบให้เสร็จสมบูรณ์เท่านั้น — โดยจะผ่านเซิร์ฟเวอร์ของเราในหน่วยความจำระหว่างการตรวจสอบ และ<strong>จะไม่ถูกจัดเก็บหรือบันทึกไว้</strong>"
+    },
+    "dataFlow": {
+      "heading": "ข้อมูลของคุณไหลเวียนอย่างไร",
+      "body": "เมื่อคุณขอให้ Claude หรือ ChatGPT อ่านข้อความ Telegram ของคุณ ไคลเอนต์ AI จะส่งคำขอไปยังเซิร์ฟเวอร์ของเรา เซิร์ฟเวอร์ของเราดึงข้อมูลจาก API ของ Telegram โดยใช้เซสชันของคุณ ส่งกลับไปยังไคลเอนต์ AI และไม่เก็บข้อมูลนั้นไว้ เนื้อหาข้อความผ่านเซิร์ฟเวอร์ของเราแต่<strong>ไม่ถูกจัดเก็บหรือบันทึก</strong>"
+    },
+    "retention": {
+      "heading": "การเก็บรักษาข้อมูล",
+      "items": {
+        "0": {
+          "term": "โทเค็นเซสชัน",
+          "desc": "ถูกลบเมื่อคุณตัดการเชื่อมต่อหรือหลังจากไม่มีการใช้งาน"
+        },
+        "1": {
+          "term": "บันทึกการใช้งาน",
+          "desc": "เก็บไว้เพื่อการวิเคราะห์และจำกัดอัตราการใช้งาน ไม่มีเนื้อหาส่วนบุคคล"
+        },
+        "2": {
+          "term": "ข้อมูล OAuth",
+          "desc": "อยู่ในหน่วยความจำเท่านั้น ถูกล้างเมื่อเซิร์ฟเวอร์รีสตาร์ท"
+        }
+      }
+    },
+    "thirdParties": {
+      "heading": "บุคคลที่สาม",
+      "body": "เราไม่ขาย แบ่งปัน หรือถ่ายโอนข้อมูล Telegram ของคุณให้แก่บุคคลที่สาม ข้อมูล Telegram ของคุณถูกเข้าถึงผ่าน API MTProto อย่างเป็นทางการของ Telegram ในนามของคุณเท่านั้น ไคลเอนต์ AI (Anthropic/OpenAI) จะได้รับข้อมูล Telegram ของคุณเป็นส่วนหนึ่งของบทสนทนา — นโยบายความเป็นส่วนตัวของพวกเขามีผลกับการประมวลผลนั้น ผู้ให้บริการวิเคราะห์เว็บไซต์ (Yandex, Google) จะได้รับเฉพาะข้อมูลการใช้งานเว็บไซต์แบบไม่ระบุตัวตนเท่านั้น ไม่ใช่ข้อมูล Telegram ของคุณ"
+    },
+    "security": {
+      "heading": "ความปลอดภัย",
+      "body": "การเชื่อมต่อทั้งหมดใช้ TLS (HTTPS) เซสชัน Telegram ถูกเข้ารหัส เซิร์ฟเวอร์ทำงานบนโครงสร้างพื้นฐานเฉพาะที่จำกัดการเข้าถึงไว้สำหรับผู้ดำเนินการเท่านั้น เราปฏิบัติตามแนวทางปฏิบัติที่ดีที่สุดด้านความปลอดภัยสำหรับการจัดการเซสชันและการจัดเก็บข้อมูลรับรอง"
+    },
+    "rights": {
+      "heading": "สิทธิ์ของคุณ",
+      "items": {
+        "0": {
+          "term": "ตัดการเชื่อมต่อได้ทุกเมื่อ",
+          "desc": "ลบตัวเชื่อมต่อในการตั้งค่าของ Claude/ChatGPT เซสชันของคุณจะถูกลบทันที"
+        },
+        "1": {
+          "term": "การลบข้อมูล",
+          "desc": "ติดต่อเราเพื่อขอลบข้อมูลที่จัดเก็บไว้ทั้งหมด"
+        },
+        "2": {
+          "term": "ตัวเลือกโฮสต์เอง",
+          "desc": "ใช้<repo>เวอร์ชันโอเพนซอร์ส</repo>เพื่อเรียกใช้ทุกอย่างบนเครื่องของคุณเองโดยไม่มีข้อมูลใดออกจากอุปกรณ์ของคุณ"
+        }
+      }
+    },
+    "openSource": {
+      "heading": "โอเพนซอร์ส",
+      "body": "เซิร์ฟเวอร์เป็นโอเพนซอร์สภายใต้สัญญาอนุญาต MIT ที่ <repo>{repoLabel}</repo> คุณสามารถตรวจสอบได้อย่างชัดเจนว่ามีการเข้าถึงข้อมูลใดและอย่างไร"
+    },
+    "contact": {
+      "heading": "ติดต่อ",
+      "body": "มีคำถามเกี่ยวกับนโยบายนี้ใช่ไหม ติดต่อเราผ่าน <issues>{issuesLabel}</issues>",
+      "telegram": "หรือทาง Telegram <tg>@{handle}</tg>",
+      "email": "หรืออีเมล <mail>{address}</mail>"
+    }
+  }
+}
