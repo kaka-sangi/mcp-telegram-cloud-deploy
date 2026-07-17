@@ -1,5 +1,5 @@
 import { ArrowLeft, Inbox, MessageSquare, RefreshCw } from "lucide-react";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { type DashboardChat, type DashboardMessage, getChats, getMessages } from "../../dashboard/api-client";
 
 function MessagesViewInner() {
@@ -11,7 +11,7 @@ function MessagesViewInner() {
   const [error, setError] = useState<string | null>(null);
   const [mobileView, setMobileView] = useState<"list" | "messages">("list");
 
-  const loadChats = async () => {
+  const loadChats = useCallback(async () => {
     setLoadingChats(true);
     setError(null);
     try {
@@ -25,7 +25,7 @@ function MessagesViewInner() {
     } finally {
       setLoadingChats(false);
     }
-  };
+  }, [activeId]);
 
   useEffect(() => {
     void loadChats();
@@ -98,6 +98,7 @@ function MessagesViewInner() {
               <p className="mt-1 text-red-400/80">{error}</p>
             </div>
             <button
+              type="button"
               onClick={() => setError(null)}
               className="shrink-0 text-red-400 hover:text-red-300"
               aria-label="Dismiss"
@@ -116,6 +117,7 @@ function MessagesViewInner() {
           <div className="flex items-center justify-between border-b border-border px-4 py-3">
             <span className="text-sm font-semibold">Chats</span>
             <button
+              type="button"
               onClick={() => void loadChats()}
               className="rounded-lg p-1.5 text-muted transition-colors hover:bg-border/50"
               aria-label="Refresh chats"
@@ -146,7 +148,8 @@ function MessagesViewInner() {
                 {chats.map((chat, i) => (
                   <React.Fragment key={chat.id}>
                     {i > 0 && <div className="dash-separator mx-3" />}
-                    <div
+                    <button
+                      type="button"
                       onClick={() => selectChat(chat.id)}
                       className={`dash-chat-item ${chat.id === activeId ? "active" : ""}`}
                     >
@@ -169,7 +172,7 @@ function MessagesViewInner() {
                           </span>
                         )}
                       </div>
-                    </div>
+                    </button>
                   </React.Fragment>
                 ))}
               </div>
@@ -184,6 +187,7 @@ function MessagesViewInner() {
           >
             <div className="flex items-center gap-3 border-b border-border px-4 py-3">
               <button
+                type="button"
                 onClick={() => setMobileView("list")}
                 className="rounded-lg p-1.5 text-muted transition-colors hover:bg-border/50 lg:hidden"
                 aria-label="Back to chats"
