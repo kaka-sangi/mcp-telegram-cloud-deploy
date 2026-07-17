@@ -1,6 +1,6 @@
-import { AlertDialog, Badge, Banner, Button, Card, EmptyState, Skeleton, StatusDot } from "@astryxdesign/core";
+import { AlertDialog, Badge, Banner, Button, EmptyState, StatusDot } from "@astryxdesign/core";
 import { Edit3, Loader2, LogOut, Plus, RefreshCw, Trash2, UserRound, Wifi } from "lucide-react";
-import React, { useCallback, useEffect, useState } from "react";
+import React, { Fragment, useCallback, useEffect, useState } from "react";
 import {
   createAddAccountLink,
   type DashboardAccount,
@@ -144,7 +144,7 @@ function AccountsViewInner({ onChanged }: AccountsViewProps = {}) {
       </div>
 
       {/* New-account label / quick-create */}
-      <Card padding={3} variant="muted" className="border border-border">
+      <div className="dash-card p-4">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end">
           <div className="flex-1">
             <label className="mb-1 block text-xs font-medium uppercase tracking-wide text-muted">
@@ -166,38 +166,42 @@ function AccountsViewInner({ onChanged }: AccountsViewProps = {}) {
             onClick={() => void openAddDialog(addLabel)}
           />
         </div>
-      </Card>
+      </div>
 
       {/* Error banner */}
       {error ? (
-        <Banner status="error" title="Failed to load accounts" description={error} endContent={<Button label="Retry" variant="ghost" onClick={() => void load()} />} />
+        <Banner
+          status="error"
+          title="Failed to load accounts"
+          description={error}
+          endContent={<Button label="Retry" variant="ghost" onClick={() => void load()} />}
+        />
       ) : null}
 
       {/* Loading state */}
       {loading ? (
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
           {[1, 2, 3].map((i) => (
-            <Card key={i} padding={4} className="border border-border">
+            <div key={i} className="dash-card p-4">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex-1 space-y-2">
-                    <Skeleton className="h-5 w-48 rounded-md" />
-                    <Skeleton className="h-3 w-32 rounded-md" />
+                    <div className="dash-loading-pulse" style={{ width: "12rem", height: "1.25rem", borderRadius: "0.375rem" }} />
+                    <div className="dash-loading-pulse" style={{ width: "8rem", height: "0.75rem", borderRadius: "0.25rem" }} />
                   </div>
-                  <Skeleton className="h-9 w-9 rounded-full" />
+                  <div className="dash-loading-pulse" style={{ width: "2.25rem", height: "2.25rem", borderRadius: "9999px" }} />
                 </div>
                 <div className="flex gap-2">
-                  <Skeleton className="h-9 w-20 rounded-xl" />
-                  <Skeleton className="h-9 w-16 rounded-xl" />
-                  <Skeleton className="h-9 w-20 rounded-xl" />
+                  <div className="dash-loading-pulse" style={{ width: "5rem", height: "2.25rem", borderRadius: "0.75rem" }} />
+                  <div className="dash-loading-pulse" style={{ width: "4rem", height: "2.25rem", borderRadius: "0.75rem" }} />
+                  <div className="dash-loading-pulse" style={{ width: "5rem", height: "2.25rem", borderRadius: "0.75rem" }} />
                 </div>
               </div>
-            </Card>
+            </div>
           ))}
         </div>
       ) : accounts.length === 0 ? (
-        /* Empty state */
-        <Card padding={6} className="border border-border">
+        <div className="dash-card p-6">
           <EmptyState
             title="No linked accounts yet"
             description="Add a Telegram account to get started."
@@ -211,129 +215,131 @@ function AccountsViewInner({ onChanged }: AccountsViewProps = {}) {
               />
             }
           />
-        </Card>
-      ) : (
-        /* Account cards grid */
-        <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
-          {accounts.map((account) => {
-            const isBusy = busy(account.accountId);
-            const displayName = account.label || `Account #${account.accountId}`;
-            const cardClasses = [
-              "border border-border",
-              account.isActive ? "ring-1 ring-accent/40" : "",
-              account.isPrimary ? "border-l-2 border-l-purple-500 bg-purple-500/[0.03]" : "",
-            ]
-              .filter(Boolean)
-              .join(" ");
-            return (
-              <Card key={account.accountId} padding={4} className={cardClasses}>
-                {/* Account identity row */}
-                <div className="flex items-start justify-between gap-3">
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="truncate text-base font-semibold">{displayName}</h3>
-                      {account.isPrimary ? <Badge variant="purple" label="Primary" /> : null}
-                      {account.isActive ? <Badge variant="success" label="Active" /> : null}
-                    </div>
-                    <p className="mt-1 dash-mono text-xs text-muted">tg:{account.telegramUserId}</p>
-                    <p className="mt-0.5 dash-mono text-[11px] text-muted/80">id:{account.accountId}</p>
-                    {account.hasProxy ? (
-                      <div className="mt-1.5 flex items-center gap-1.5">
-                        <Badge variant="info" icon={<Wifi size={12} />} label="Proxy" />
-                        <span className="text-[11px] text-muted/70">Configured</span>
-                      </div>
-                    ) : null}
-                  </div>
-                  <StatusDot
-                    variant={account.isActive ? "success" : "neutral"}
-                    label={account.isActive ? "Connected" : "Inactive"}
-                    isPulsing={account.isActive}
-                    tooltip={account.isActive ? "Active Telegram session" : "Not the active session"}
-                  />
-                </div>
-
-                {/* Separator */}
-                <hr className="my-3 border-border" />
-
-                {/* Action buttons */}
-                <div className="flex flex-wrap gap-2">
-                  <Button
-                    label={account.isActive ? "In use" : "Switch"}
-                    variant="primary"
-                    icon={isBusy ? <Loader2 size={14} className="animate-spin" /> : <LogOut size={14} />}
-                    isDisabled={account.isActive || isBusy}
-                    onClick={() => void handleSwitch(account)}
-                  />
-                  <Button
-                    label="Edit"
-                    variant="secondary"
-                    icon={<Edit3 size={14} />}
-                    isDisabled={isBusy}
-                    onClick={() => {
-                      setEditAccount(account);
-                      setEditOpen(true);
-                    }}
-                  />
-                  <Button
-                    label="Remove"
-                    variant="destructive"
-                    icon={<Trash2 size={14} />}
-                    isDisabled={account.isPrimary || isBusy}
-                    {...(account.isPrimary ? { tooltip: "Primary account cannot be removed" } : {})}
-                    onClick={() =>
-                      setRemoveTarget({
-                        account,
-                        label: displayName,
-                      })
-                    }
-                  />
-                </div>
-              </Card>
-            );
-          })}
         </div>
-      )}
+      )
+  : (
+  <div>
+    {accounts.map((account, idx) => {
+      const isBusy = busy(account.accountId);
+      const displayName = account.label || `Account #${account.accountId}`;
+      return (
+        <Fragment key={account.accountId}>
+          {idx > 0 && <div className="dash-separator my-5" />}
+          <div
+            className={
+              "dash-card dash-card-hover p-5" +
+              (account.isActive ? " ring-1 ring-inset ring-[var(--dash-accent,#6366F1)]/50" : "") +
+              (account.isPrimary
+                ? " border-l-[3px] border-l-[var(--dash-accent,#6366F1)] bg-[var(--dash-accent,#6366F1)]/[0.04]"
+                : "")
+            }
+          >
+            {/* Account identity row */}
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <h3 className="truncate text-base font-semibold">{displayName}</h3>
+                  {account.isPrimary ? <Badge variant="purple" label="Primary" /> : null}
+                  {account.isActive ? <Badge variant="success" label="Active" /> : null}
+                </div>
+                <p className="mt-1 dash-mono text-xs text-muted">tg:{account.telegramUserId}</p>
+                <p className="mt-0.5 dash-mono text-[11px] text-muted/80">id:{account.accountId}</p>
+                {account.hasProxy ? (
+                  <div className="mt-1.5 flex items-center gap-1.5">
+                    <Badge variant="info" icon={<Wifi size={12} />} label="Proxy" />
+                    <span className="text-[11px] text-muted/70">Configured</span>
+                  </div>
+                ) : null}
+              </div>
+              <StatusDot
+                variant={account.isActive ? "success" : "neutral"}
+                label={account.isActive ? "Connected" : "Inactive"}
+                isPulsing={account.isActive}
+                tooltip={account.isActive ? "Active Telegram session" : "Not the active session"}
+              />
+            </div>
 
-      {/* Remove confirmation dialog */}
-      <AlertDialog
-        isOpen={removeTarget !== null}
-        onOpenChange={(v) => {
-          if (!v) setRemoveTarget(null);
-        }}
-        title={`Remove account ${removeTarget?.label ?? ""}?`}
-        description={`This will unlink the Telegram account ${removeTarget?.account.telegramUserId ?? ""}. The account will no longer be accessible through this control plane.`}
-        actionLabel={removing ? "Removing\u2026" : "Remove"}
-        actionVariant="destructive"
-        isActionLoading={removing}
-        onAction={() => void handleRemoveConfirm()}
-      />
+            {/* Separator */}
+            <div className="dash-separator my-4" />
 
-      {/* Add account dialog */}
-      <AddAccountDialog
-        open={dialogOpen}
-        onOpenChange={setDialogOpen}
-        url={addUrl}
-        expiresInSeconds={expiresIn}
-        initialLabel={addLabel}
-        onRecreate={(label) => {
-          setAddLabel(label);
-          void openAddDialog(label);
-        }}
-      />
-
-      {/* Edit account dialog */}
-      <AccountEditDialog
-        open={editOpen}
-        onOpenChange={(v) => {
-          setEditOpen(v);
-          if (!v) setEditAccount(null);
-        }}
-        account={editAccount}
-        onSaved={handleEditSaved}
-      />
+            {/* Action buttons */}
+            <div className="flex flex-wrap gap-2">
+              <Button
+                label={account.isActive ? "In use" : "Switch"}
+                variant={account.isActive ? "ghost" : "primary"}
+                icon={isBusy ? <Loader2 size={14} className="animate-spin" /> : <LogOut size={14} />}
+                isDisabled={account.isActive || isBusy}
+                onClick={() => void handleSwitch(account)}
+              />
+              <Button
+                label="Edit"
+                variant="secondary"
+                icon={<Edit3 size={14} />}
+                isDisabled={isBusy}
+                onClick={() => {
+                  setEditAccount(account);
+                  setEditOpen(true);
+                }}
+              />
+              <Button
+                label="Remove"
+                variant="destructive"
+                icon={<Trash2 size={14} />}
+                isDisabled={account.isPrimary || isBusy}
+                {...(account.isPrimary ? { tooltip: "Primary account cannot be removed" } : {})}
+                onClick={() =>
+                  setRemoveTarget({
+                    account,
+                    label: displayName,
+                  })
+                }
+              />
+            </div>
+          </div>
+        </Fragment>
+      );
+    })}
     </div>
-  );
-}
+
+  {/* Remove confirmation dialog */}
+  <AlertDialog
+    isOpen={removeTarget !== null}
+    onOpenChange={(v) => {
+      if (!v) setRemoveTarget(null);
+    }}
+    title={`Remove account ${removeTarget?.label ?? ""}?`}
+    description={`This will unlink the Telegram account ${removeTarget?.account.telegramUserId ?? ""}. The account will no longer be accessible through this control plane.`}
+    actionLabel={removing ? "Removing\u2026" : "Remove"}
+    actionVariant="destructive"
+    isActionLoading={removing}
+    onAction={() => void handleRemoveConfirm()}
+  />
+
+  {/* Add account dialog */}
+  <AddAccountDialog
+    open={dialogOpen}
+    onOpenChange={setDialogOpen}
+    url={addUrl}
+    expiresInSeconds={expiresIn}
+    initialLabel={addLabel}
+    onRecreate={(label) => {
+      setAddLabel(label);
+      void openAddDialog(label);
+    }}
+  />
+
+  {/* Edit account dialog */}
+  <AccountEditDialog
+    open={editOpen}
+    onOpenChange={(v) => {
+      setEditOpen(v);
+      if (!v) setEditAccount(null);
+    }}
+    account={editAccount}
+    onSaved={handleEditSaved}
+  />
+</div>
+);
 
 export const AccountsView = React.memo(AccountsViewInner);
 export default AccountsView;

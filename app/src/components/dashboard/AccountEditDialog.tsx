@@ -256,7 +256,7 @@ function AccountEditDialogInner({ open, onOpenChange, account, onSaved }: Accoun
         <div className="flex justify-end gap-2">
           <Button label="Cancel" variant="ghost" isDisabled={saving} onClick={() => onOpenChange(false)} />
           <Button
-            label={saving ? "Savingâ€¦" : "Save"}
+            label={saving ? "Saving…" : "Save"}
             variant="primary"
             isLoading={saving}
             isDisabled={!isValid()}

@@ -2,7 +2,6 @@ import {
   ArrowDownToLine,
   ClipboardList,
   LayoutDashboard,
-  LogOut,
   MessageSquare,
   Settings,
   ShieldCheck,

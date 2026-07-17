@@ -30,7 +30,7 @@ function MessagesViewInner() {
   useEffect(() => {
     void loadChats();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [loadChats]);
 
   useEffect(() => {
     if (!activeId) {

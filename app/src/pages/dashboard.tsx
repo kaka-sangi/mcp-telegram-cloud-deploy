@@ -79,10 +79,13 @@ export default function Dashboard() {
     }
   }, []);
 
-  const onAccountsChanged = useCallback((list: DashboardAccount[]) => {
-    setAccountCount(list.length);
-    void refresh();
-  }, []);
+  const onAccountsChanged = useCallback(
+    (list: DashboardAccount[]) => {
+      setAccountCount(list.length);
+      void refresh();
+    },
+    [refresh],
+  );
 
   const onSettingsChanged = useCallback((next: Partial<DashboardSession>) => {
     setSession((s) => (s ? { ...s, ...next } : s));

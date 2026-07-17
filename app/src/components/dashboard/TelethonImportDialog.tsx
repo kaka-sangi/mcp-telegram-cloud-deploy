@@ -1,5 +1,5 @@
 import { AlertCircle, ArrowRightLeft, Check, CheckCircle, Copy, Info, Upload, X } from "lucide-react";
-import React, { useState } from "react";
+import { useState } from "react";
 import { type ConvertResult, convertTelethonSession, importSession } from "../../dashboard/api-client";
 
 export function TelethonImportDialog() {
@@ -71,7 +71,7 @@ export function ImportView() {
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText(preview!.sessionString);
+      await navigator.clipboard.writeText(preview?.sessionString ?? "");
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {}
@@ -239,7 +239,7 @@ export function ImportView() {
                       {showFullSession
                         ? preview.sessionString
                         : preview.sessionString.length > 16
-                          ? preview.sessionString.slice(0, 8) + "\u2026" + preview.sessionString.slice(-8)
+                          ? `${preview.sessionString.slice(0, 8)}\u2026${preview.sessionString.slice(-8)}`
                           : preview.sessionString}
                     </code>
                   </pre>

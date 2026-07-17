@@ -70,7 +70,7 @@ function AddAccountDialogInner({
                 className="dash-input dash-mono flex-1 text-xs"
                 readOnly
                 value={url || ""}
-                placeholder="Generatingâ€¦"
+                placeholder="Generating…"
                 aria-label="Login URL"
               />
               <IconButton
@@ -88,7 +88,7 @@ function AddAccountDialogInner({
 
           <div>
             <label className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-muted">
-              Optional label Â· recreate link
+              Optional label · recreate link
             </label>
             <div className="flex gap-2">
               <TextInput

@@ -1,5 +1,5 @@
 import { AlertTriangle, Shield, ShieldOff } from "lucide-react";
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { patchSettings } from "../../dashboard/api-client";
 
 const DEFAULT_TOOLS = [
