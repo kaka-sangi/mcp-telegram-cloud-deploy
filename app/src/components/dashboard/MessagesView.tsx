@@ -10,6 +10,8 @@ function MessagesViewInner() {
   const [loadingMsgs, setLoadingMsgs] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [mobileView, setMobileView] = useState<"list" | "messages">("list");
+  const activeIdRef = useRef(activeId);
+  activeIdRef.current = activeId;
 
   const loadChats = useCallback(async () => {
     setLoadingChats(true);
@@ -17,7 +19,8 @@ function MessagesViewInner() {
     try {
       const list = await getChats(50);
       setChats(list);
-      if (activeId && !list.some((c) => c.id === activeId)) {
+      const currentId = activeIdRef.current;
+      if (currentId && !list.some((c) => c.id === currentId)) {
         setActiveId(null);
       }
     } catch (e) {
@@ -25,11 +28,10 @@ function MessagesViewInner() {
     } finally {
       setLoadingChats(false);
     }
-  }, [activeId]);
+  }, []);
 
   useEffect(() => {
     void loadChats();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [loadChats]);
 
   useEffect(() => {
